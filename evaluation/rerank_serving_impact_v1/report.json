@@ -1,0 +1,1944 @@
+{
+  "records": [
+    {
+      "case_id": "R10-001",
+      "mode": "known_fields",
+      "source_ids_before": [
+        "BJ001:materials"
+      ],
+      "source_ids_after": [
+        "BJ001:materials"
+      ],
+      "full_sources_equal": true,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": false,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-001",
+      "mode": "empty_fields_control",
+      "source_ids_before": [
+        "BJ001:materials",
+        "BJ001:notes",
+        "BJ001:eligibility",
+        "BJ001:handling_method",
+        "BJ001:processing_time",
+        "BJ001:fees"
+      ],
+      "source_ids_after": [
+        "BJ001:materials",
+        "BJ001:notes",
+        "BJ001:eligibility",
+        "BJ001:handling_method",
+        "BJ001:processing_time",
+        "BJ001:fees"
+      ],
+      "full_sources_equal": true,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": false,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-002",
+      "mode": "known_fields",
+      "source_ids_before": [
+        "BJ001:eligibility"
+      ],
+      "source_ids_after": [
+        "BJ001:eligibility"
+      ],
+      "full_sources_equal": true,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": false,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-002",
+      "mode": "empty_fields_control",
+      "source_ids_before": [
+        "BJ001:eligibility",
+        "BJ001:materials",
+        "BJ001:notes",
+        "BJ001:handling_method",
+        "BJ001:channels",
+        "BJ001:fees"
+      ],
+      "source_ids_after": [
+        "BJ001:eligibility",
+        "BJ001:materials",
+        "BJ001:notes",
+        "BJ001:handling_method",
+        "BJ001:channels",
+        "BJ001:fees"
+      ],
+      "full_sources_equal": true,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": false,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-003",
+      "mode": "known_fields",
+      "source_ids_before": [
+        "BJ001:fees"
+      ],
+      "source_ids_after": [
+        "BJ001:fees"
+      ],
+      "full_sources_equal": true,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-003",
+      "mode": "empty_fields_control",
+      "source_ids_before": [
+        "BJ001:fees",
+        "BJ001:materials",
+        "BJ001:handling_method",
+        "BJ001:eligibility",
+        "BJ001:notes",
+        "BJ001:channels"
+      ],
+      "source_ids_after": [
+        "BJ001:fees",
+        "BJ001:materials",
+        "BJ001:notes",
+        "BJ001:handling_method",
+        "BJ001:eligibility",
+        "BJ001:channels"
+      ],
+      "full_sources_equal": false,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-004",
+      "mode": "known_fields",
+      "source_ids_before": [
+        "BJ001:processing_time",
+        "BJ001:fees"
+      ],
+      "source_ids_after": [
+        "BJ001:processing_time",
+        "BJ001:fees"
+      ],
+      "full_sources_equal": true,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-004",
+      "mode": "empty_fields_control",
+      "source_ids_before": [
+        "BJ001:fees",
+        "BJ001:eligibility",
+        "BJ001:materials",
+        "BJ001:notes",
+        "BJ001:handling_method",
+        "BJ001:processing_time"
+      ],
+      "source_ids_after": [
+        "BJ001:fees",
+        "BJ001:materials",
+        "BJ001:processing_time",
+        "BJ001:eligibility",
+        "BJ001:notes",
+        "BJ001:handling_method"
+      ],
+      "full_sources_equal": false,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-005",
+      "mode": "known_fields",
+      "source_ids_before": [
+        "BJ002:offline_materials"
+      ],
+      "source_ids_after": [
+        "BJ002:offline_materials"
+      ],
+      "full_sources_equal": true,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-005",
+      "mode": "empty_fields_control",
+      "source_ids_before": [
+        "BJ002:offline_materials",
+        "BJ002:fees",
+        "BJ002:notes",
+        "BJ002:channels",
+        "BJ002:endorsement_channels",
+        "BJ002:eligibility"
+      ],
+      "source_ids_after": [
+        "BJ002:offline_materials",
+        "BJ002:endorsement_channels",
+        "BJ002:eligibility",
+        "BJ002:notes",
+        "BJ002:channels",
+        "BJ002:fees"
+      ],
+      "full_sources_equal": false,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-006",
+      "mode": "known_fields",
+      "source_ids_before": [
+        "BJ002:offline_materials"
+      ],
+      "source_ids_after": [
+        "BJ002:offline_materials"
+      ],
+      "full_sources_equal": true,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-006",
+      "mode": "empty_fields_control",
+      "source_ids_before": [
+        "BJ002:offline_materials",
+        "BJ002:handling_method",
+        "BJ002:endorsement_channels",
+        "BJ002:eligibility",
+        "BJ002:fees",
+        "BJ002:channels"
+      ],
+      "source_ids_after": [
+        "BJ002:offline_materials",
+        "BJ002:endorsement_channels",
+        "BJ002:eligibility",
+        "BJ002:handling_method",
+        "BJ002:channels",
+        "BJ002:fees"
+      ],
+      "full_sources_equal": false,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-007",
+      "mode": "known_fields",
+      "source_ids_before": [
+        "BJ002:endorsement_channels"
+      ],
+      "source_ids_after": [
+        "BJ002:endorsement_channels"
+      ],
+      "full_sources_equal": true,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-007",
+      "mode": "empty_fields_control",
+      "source_ids_before": [
+        "BJ002:endorsement_channels",
+        "BJ002:offline_materials",
+        "BJ002:handling_method",
+        "BJ002:channels",
+        "BJ002:notes",
+        "BJ002:eligibility"
+      ],
+      "source_ids_after": [
+        "BJ002:endorsement_channels",
+        "BJ002:channels",
+        "BJ002:notes",
+        "BJ002:offline_materials",
+        "BJ002:handling_method",
+        "BJ002:eligibility"
+      ],
+      "full_sources_equal": false,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-008",
+      "mode": "known_fields",
+      "source_ids_before": [
+        "BJ002:processing_time"
+      ],
+      "source_ids_after": [
+        "BJ002:processing_time"
+      ],
+      "full_sources_equal": true,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-008",
+      "mode": "empty_fields_control",
+      "source_ids_before": [
+        "BJ002:processing_time",
+        "BJ002:notes",
+        "BJ002:offline_materials",
+        "BJ002:eligibility",
+        "BJ002:endorsement_channels",
+        "BJ002:handling_method"
+      ],
+      "source_ids_after": [
+        "BJ002:processing_time",
+        "BJ002:notes",
+        "BJ002:eligibility",
+        "BJ002:endorsement_channels",
+        "BJ002:offline_materials",
+        "BJ002:handling_method"
+      ],
+      "full_sources_equal": false,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-009",
+      "mode": "known_fields",
+      "source_ids_before": [
+        "BJ002:fees",
+        "BJ002:validity"
+      ],
+      "source_ids_after": [
+        "BJ002:fees",
+        "BJ002:validity"
+      ],
+      "full_sources_equal": true,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-009",
+      "mode": "empty_fields_control",
+      "source_ids_before": [
+        "BJ002:fees",
+        "BJ002:notes",
+        "BJ002:eligibility",
+        "BJ002:validity",
+        "BJ002:processing_time",
+        "BJ002:offline_materials"
+      ],
+      "source_ids_after": [
+        "BJ002:fees",
+        "BJ002:processing_time",
+        "BJ002:notes",
+        "BJ002:eligibility",
+        "BJ002:validity",
+        "BJ002:offline_materials"
+      ],
+      "full_sources_equal": false,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-010",
+      "mode": "known_fields",
+      "source_ids_before": [
+        "BJ003:materials"
+      ],
+      "source_ids_after": [
+        "BJ003:materials"
+      ],
+      "full_sources_equal": true,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-010",
+      "mode": "empty_fields_control",
+      "source_ids_before": [
+        "BJ003:materials",
+        "BJ003:eligibility",
+        "BJ003:channels",
+        "BJ003:consultation",
+        "BJ003:processing_time",
+        "BJ003:handling_method"
+      ],
+      "source_ids_after": [
+        "BJ003:materials",
+        "BJ003:consultation",
+        "BJ003:eligibility",
+        "BJ003:channels",
+        "BJ003:processing_time",
+        "BJ003:handling_method"
+      ],
+      "full_sources_equal": false,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-011",
+      "mode": "known_fields",
+      "source_ids_before": [
+        "BJ003:materials"
+      ],
+      "source_ids_after": [
+        "BJ003:materials"
+      ],
+      "full_sources_equal": true,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": false,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-011",
+      "mode": "empty_fields_control",
+      "source_ids_before": [
+        "BJ003:materials",
+        "BJ003:eligibility",
+        "BJ003:channels",
+        "BJ003:consultation",
+        "BJ003:processing_time",
+        "BJ003:handling_method"
+      ],
+      "source_ids_after": [
+        "BJ003:materials",
+        "BJ003:eligibility",
+        "BJ003:channels",
+        "BJ003:consultation",
+        "BJ003:processing_time",
+        "BJ003:handling_method"
+      ],
+      "full_sources_equal": true,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": false,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-012",
+      "mode": "known_fields",
+      "source_ids_before": [
+        "BJ003:eligibility"
+      ],
+      "source_ids_after": [
+        "BJ003:eligibility"
+      ],
+      "full_sources_equal": true,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-012",
+      "mode": "empty_fields_control",
+      "source_ids_before": [
+        "BJ003:eligibility",
+        "BJ003:materials",
+        "BJ003:channels",
+        "BJ003:consultation",
+        "BJ003:processing_time",
+        "BJ003:handling_method"
+      ],
+      "source_ids_after": [
+        "BJ003:eligibility",
+        "BJ003:consultation",
+        "BJ003:channels",
+        "BJ003:materials",
+        "BJ003:handling_method",
+        "BJ003:processing_time"
+      ],
+      "full_sources_equal": false,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-013",
+      "mode": "known_fields",
+      "source_ids_before": [
+        "BJ003:fees",
+        "BJ003:processing_time"
+      ],
+      "source_ids_after": [
+        "BJ003:fees",
+        "BJ003:processing_time"
+      ],
+      "full_sources_equal": true,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-013",
+      "mode": "empty_fields_control",
+      "source_ids_before": [
+        "BJ003:processing_time",
+        "BJ003:materials",
+        "BJ003:fees",
+        "BJ003:channels",
+        "BJ003:eligibility",
+        "BJ003:consultation"
+      ],
+      "source_ids_after": [
+        "BJ003:processing_time",
+        "BJ003:fees",
+        "BJ003:eligibility",
+        "BJ003:consultation",
+        "BJ003:materials",
+        "BJ003:channels"
+      ],
+      "full_sources_equal": false,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-014",
+      "mode": "known_fields",
+      "source_ids_before": [
+        "ID001:materials"
+      ],
+      "source_ids_after": [
+        "ID001:materials"
+      ],
+      "full_sources_equal": true,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-014",
+      "mode": "empty_fields_control",
+      "source_ids_before": [
+        "ID001:materials",
+        "ID001:procedure",
+        "ID001:eligibility",
+        "ID001:office_hours",
+        "ID001:validity",
+        "ID001:fees"
+      ],
+      "source_ids_after": [
+        "ID001:materials",
+        "ID001:eligibility",
+        "ID001:procedure",
+        "ID001:fees",
+        "ID001:validity",
+        "ID001:office_hours"
+      ],
+      "full_sources_equal": false,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-015",
+      "mode": "known_fields",
+      "source_ids_before": [
+        "ID001:fees"
+      ],
+      "source_ids_after": [
+        "ID001:fees"
+      ],
+      "full_sources_equal": true,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-015",
+      "mode": "empty_fields_control",
+      "source_ids_before": [
+        "ID001:fees",
+        "ID001:eligibility",
+        "ID001:procedure",
+        "ID001:materials",
+        "ID001:processing_time",
+        "ID001:legal_basis"
+      ],
+      "source_ids_after": [
+        "ID001:fees",
+        "ID001:eligibility",
+        "ID001:procedure",
+        "ID001:legal_basis",
+        "ID001:materials",
+        "ID001:processing_time"
+      ],
+      "full_sources_equal": false,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-016",
+      "mode": "known_fields",
+      "source_ids_before": [
+        "ID001:locations"
+      ],
+      "source_ids_after": [
+        "ID001:locations"
+      ],
+      "full_sources_equal": true,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-016",
+      "mode": "empty_fields_control",
+      "source_ids_before": [
+        "ID001:locations",
+        "ID001:office_hours",
+        "ID001:materials",
+        "ID001:procedure",
+        "ID001:eligibility",
+        "ID001:processing_time"
+      ],
+      "source_ids_after": [
+        "ID001:locations",
+        "ID001:office_hours",
+        "ID001:materials",
+        "ID001:eligibility",
+        "ID001:procedure",
+        "ID001:processing_time"
+      ],
+      "full_sources_equal": false,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-017",
+      "mode": "known_fields",
+      "source_ids_before": [
+        "ID001:processing_time",
+        "ID001:validity"
+      ],
+      "source_ids_after": [
+        "ID001:processing_time",
+        "ID001:validity"
+      ],
+      "full_sources_equal": true,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-017",
+      "mode": "empty_fields_control",
+      "source_ids_before": [
+        "ID001:validity",
+        "ID001:processing_time",
+        "ID001:procedure",
+        "ID001:office_hours",
+        "ID001:materials",
+        "ID001:eligibility"
+      ],
+      "source_ids_after": [
+        "ID001:processing_time",
+        "ID001:validity",
+        "ID001:procedure",
+        "ID001:office_hours",
+        "ID001:eligibility",
+        "ID001:materials"
+      ],
+      "full_sources_equal": false,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-018",
+      "mode": "known_fields",
+      "source_ids_before": [
+        "ID002:materials"
+      ],
+      "source_ids_after": [
+        "ID002:materials"
+      ],
+      "full_sources_equal": true,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-018",
+      "mode": "empty_fields_control",
+      "source_ids_before": [
+        "ID002:materials",
+        "ID002:procedure",
+        "ID002:delivery",
+        "ID002:eligibility",
+        "ID002:locations",
+        "ID002:processing_time"
+      ],
+      "source_ids_after": [
+        "ID002:materials",
+        "ID002:delivery",
+        "ID002:procedure",
+        "ID002:eligibility",
+        "ID002:locations",
+        "ID002:processing_time"
+      ],
+      "full_sources_equal": false,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-019",
+      "mode": "known_fields",
+      "source_ids_before": [
+        "ID002:materials"
+      ],
+      "source_ids_after": [
+        "ID002:materials"
+      ],
+      "full_sources_equal": true,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-019",
+      "mode": "empty_fields_control",
+      "source_ids_before": [
+        "ID002:materials",
+        "ID002:procedure",
+        "ID002:eligibility",
+        "ID002:locations",
+        "ID002:delivery",
+        "ID002:processing_time"
+      ],
+      "source_ids_after": [
+        "ID002:materials",
+        "ID002:procedure",
+        "ID002:delivery",
+        "ID002:eligibility",
+        "ID002:locations",
+        "ID002:processing_time"
+      ],
+      "full_sources_equal": false,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-020",
+      "mode": "known_fields",
+      "source_ids_before": [
+        "ID002:processing_time"
+      ],
+      "source_ids_after": [
+        "ID002:processing_time"
+      ],
+      "full_sources_equal": true,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-020",
+      "mode": "empty_fields_control",
+      "source_ids_before": [
+        "ID002:processing_time",
+        "ID002:eligibility",
+        "ID002:locations",
+        "ID002:procedure",
+        "ID002:materials",
+        "ID002:delivery"
+      ],
+      "source_ids_after": [
+        "ID002:processing_time",
+        "ID002:procedure",
+        "ID002:delivery",
+        "ID002:materials",
+        "ID002:eligibility",
+        "ID002:locations"
+      ],
+      "full_sources_equal": false,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-021",
+      "mode": "known_fields",
+      "source_ids_before": [
+        "ID002:delivery"
+      ],
+      "source_ids_after": [
+        "ID002:delivery"
+      ],
+      "full_sources_equal": true,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-021",
+      "mode": "empty_fields_control",
+      "source_ids_before": [
+        "ID002:locations",
+        "ID002:materials",
+        "ID002:eligibility",
+        "ID002:delivery",
+        "ID002:procedure",
+        "ID002:processing_time"
+      ],
+      "source_ids_after": [
+        "ID002:delivery",
+        "ID002:materials",
+        "ID002:locations",
+        "ID002:eligibility",
+        "ID002:processing_time",
+        "ID002:procedure"
+      ],
+      "full_sources_equal": false,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-022",
+      "mode": "known_fields",
+      "source_ids_before": [
+        "ID002:locations"
+      ],
+      "source_ids_after": [
+        "ID002:locations"
+      ],
+      "full_sources_equal": true,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-022",
+      "mode": "empty_fields_control",
+      "source_ids_before": [
+        "ID002:locations",
+        "ID002:eligibility",
+        "ID002:procedure",
+        "ID002:materials",
+        "ID002:delivery",
+        "ID002:processing_time"
+      ],
+      "source_ids_after": [
+        "ID002:locations",
+        "ID002:eligibility",
+        "ID002:materials",
+        "ID002:procedure",
+        "ID002:delivery",
+        "ID002:processing_time"
+      ],
+      "full_sources_equal": false,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-023",
+      "mode": "known_fields",
+      "source_ids_before": [
+        "ID003:fees"
+      ],
+      "source_ids_after": [
+        "ID003:fees"
+      ],
+      "full_sources_equal": true,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-023",
+      "mode": "empty_fields_control",
+      "source_ids_before": [
+        "ID003:fees",
+        "ID003:notes",
+        "ID003:eligibility",
+        "ID003:validity",
+        "ID003:office_hours",
+        "ID003:materials"
+      ],
+      "source_ids_after": [
+        "ID003:fees",
+        "ID003:notes",
+        "ID003:eligibility",
+        "ID003:materials",
+        "ID003:validity",
+        "ID003:office_hours"
+      ],
+      "full_sources_equal": false,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-024",
+      "mode": "known_fields",
+      "source_ids_before": [
+        "ID003:materials"
+      ],
+      "source_ids_after": [
+        "ID003:materials"
+      ],
+      "full_sources_equal": true,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-024",
+      "mode": "empty_fields_control",
+      "source_ids_before": [
+        "ID003:procedure",
+        "ID003:materials",
+        "ID003:eligibility",
+        "ID003:validity",
+        "ID003:processing_time",
+        "ID003:fees"
+      ],
+      "source_ids_after": [
+        "ID003:procedure",
+        "ID003:materials",
+        "ID003:processing_time",
+        "ID003:eligibility",
+        "ID003:fees",
+        "ID003:validity"
+      ],
+      "full_sources_equal": false,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-025",
+      "mode": "known_fields",
+      "source_ids_before": [
+        "ID003:notes"
+      ],
+      "source_ids_after": [
+        "ID003:notes"
+      ],
+      "full_sources_equal": true,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-025",
+      "mode": "empty_fields_control",
+      "source_ids_before": [
+        "ID003:notes",
+        "ID003:fees",
+        "ID003:eligibility",
+        "ID003:office_hours",
+        "ID003:validity",
+        "ID003:materials"
+      ],
+      "source_ids_after": [
+        "ID003:notes",
+        "ID003:fees",
+        "ID003:eligibility",
+        "ID003:materials",
+        "ID003:validity",
+        "ID003:office_hours"
+      ],
+      "full_sources_equal": false,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-026",
+      "mode": "known_fields",
+      "source_ids_before": [
+        "ID003:fees",
+        "ID003:processing_time"
+      ],
+      "source_ids_after": [
+        "ID003:fees",
+        "ID003:processing_time"
+      ],
+      "full_sources_equal": true,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-026",
+      "mode": "empty_fields_control",
+      "source_ids_before": [
+        "ID003:fees",
+        "ID003:procedure",
+        "ID003:processing_time",
+        "ID003:validity",
+        "ID003:office_hours",
+        "ID003:eligibility"
+      ],
+      "source_ids_after": [
+        "ID003:fees",
+        "ID003:processing_time",
+        "ID003:procedure",
+        "ID003:office_hours",
+        "ID003:validity",
+        "ID003:eligibility"
+      ],
+      "full_sources_equal": false,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-027",
+      "mode": "known_fields",
+      "source_ids_before": [
+        "ID004:materials"
+      ],
+      "source_ids_after": [
+        "ID004:materials"
+      ],
+      "full_sources_equal": true,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 1,
+      "backfill_queries_after": 1,
+      "backfill_rows_before": 1,
+      "backfill_rows_after": 1
+    },
+    {
+      "case_id": "R10-027",
+      "mode": "empty_fields_control",
+      "source_ids_before": [
+        "ID004:eligibility",
+        "ID004:validity",
+        "ID004:procedure",
+        "ID004:notes",
+        "ID004:legal_basis",
+        "ID004:processing_time"
+      ],
+      "source_ids_after": [
+        "ID004:procedure",
+        "ID004:notes",
+        "ID004:eligibility",
+        "ID004:legal_basis",
+        "ID004:processing_time",
+        "ID004:validity"
+      ],
+      "full_sources_equal": false,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-028",
+      "mode": "known_fields",
+      "source_ids_before": [
+        "ID004:fees"
+      ],
+      "source_ids_after": [
+        "ID004:fees"
+      ],
+      "full_sources_equal": true,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-028",
+      "mode": "empty_fields_control",
+      "source_ids_before": [
+        "ID004:fees",
+        "ID004:eligibility",
+        "ID004:fee_basis",
+        "ID004:office_hours",
+        "ID004:legal_basis",
+        "ID004:locations"
+      ],
+      "source_ids_after": [
+        "ID004:fees",
+        "ID004:fee_basis",
+        "ID004:eligibility",
+        "ID004:legal_basis",
+        "ID004:locations",
+        "ID004:office_hours"
+      ],
+      "full_sources_equal": false,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-029",
+      "mode": "known_fields",
+      "source_ids_before": [
+        "ID004:procedure",
+        "ID004:processing_time"
+      ],
+      "source_ids_after": [
+        "ID004:procedure",
+        "ID004:processing_time"
+      ],
+      "full_sources_equal": true,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-029",
+      "mode": "empty_fields_control",
+      "source_ids_before": [
+        "ID004:procedure",
+        "ID004:processing_time",
+        "ID004:office_hours",
+        "ID004:legal_basis",
+        "ID004:eligibility",
+        "ID004:materials"
+      ],
+      "source_ids_after": [
+        "ID004:processing_time",
+        "ID004:procedure",
+        "ID004:office_hours",
+        "ID004:legal_basis",
+        "ID004:materials",
+        "ID004:eligibility"
+      ],
+      "full_sources_equal": false,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-030",
+      "mode": "known_fields",
+      "source_ids_before": [
+        "ID004:locations"
+      ],
+      "source_ids_after": [
+        "ID004:locations"
+      ],
+      "full_sources_equal": true,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-030",
+      "mode": "empty_fields_control",
+      "source_ids_before": [
+        "ID004:locations",
+        "ID004:eligibility",
+        "ID004:office_hours",
+        "ID004:procedure",
+        "ID004:legal_basis",
+        "ID004:materials"
+      ],
+      "source_ids_after": [
+        "ID004:locations",
+        "ID004:office_hours",
+        "ID004:procedure",
+        "ID004:eligibility",
+        "ID004:materials",
+        "ID004:legal_basis"
+      ],
+      "full_sources_equal": false,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-031",
+      "mode": "known_fields",
+      "source_ids_before": [
+        "ID005:materials"
+      ],
+      "source_ids_after": [
+        "ID005:materials"
+      ],
+      "full_sources_equal": true,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-031",
+      "mode": "empty_fields_control",
+      "source_ids_before": [
+        "ID005:materials",
+        "ID005:procedure",
+        "ID005:locations",
+        "ID005:notes",
+        "ID005:eligibility",
+        "ID005:office_hours"
+      ],
+      "source_ids_after": [
+        "ID005:procedure",
+        "ID005:materials",
+        "ID005:locations",
+        "ID005:eligibility",
+        "ID005:notes",
+        "ID005:office_hours"
+      ],
+      "full_sources_equal": false,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-032",
+      "mode": "known_fields",
+      "source_ids_before": [
+        "ID005:fees"
+      ],
+      "source_ids_after": [
+        "ID005:fees"
+      ],
+      "full_sources_equal": true,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-032",
+      "mode": "empty_fields_control",
+      "source_ids_before": [
+        "ID005:fees",
+        "ID005:procedure",
+        "ID005:notes",
+        "ID005:materials",
+        "ID005:eligibility",
+        "ID005:processing_time"
+      ],
+      "source_ids_after": [
+        "ID005:fees",
+        "ID005:eligibility",
+        "ID005:procedure",
+        "ID005:notes",
+        "ID005:materials",
+        "ID005:processing_time"
+      ],
+      "full_sources_equal": false,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-033",
+      "mode": "known_fields",
+      "source_ids_before": [
+        "ID005:notes"
+      ],
+      "source_ids_after": [
+        "ID005:notes"
+      ],
+      "full_sources_equal": true,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": false,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-033",
+      "mode": "empty_fields_control",
+      "source_ids_before": [
+        "ID005:notes",
+        "ID005:eligibility",
+        "ID005:materials",
+        "ID005:procedure",
+        "ID005:locations",
+        "ID005:legal_basis"
+      ],
+      "source_ids_after": [
+        "ID005:notes",
+        "ID005:eligibility",
+        "ID005:materials",
+        "ID005:procedure",
+        "ID005:locations",
+        "ID005:legal_basis"
+      ],
+      "full_sources_equal": true,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": false,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-034",
+      "mode": "known_fields",
+      "source_ids_before": [
+        "ID005:processing_time"
+      ],
+      "source_ids_after": [
+        "ID005:processing_time"
+      ],
+      "full_sources_equal": true,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-034",
+      "mode": "empty_fields_control",
+      "source_ids_before": [
+        "ID005:procedure",
+        "ID005:processing_time",
+        "ID005:notes",
+        "ID005:materials",
+        "ID005:fees",
+        "ID005:validity"
+      ],
+      "source_ids_after": [
+        "ID005:procedure",
+        "ID005:processing_time",
+        "ID005:notes",
+        "ID005:validity",
+        "ID005:fees",
+        "ID005:materials"
+      ],
+      "full_sources_equal": false,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-035",
+      "mode": "known_fields",
+      "source_ids_before": [
+        "ID006:materials"
+      ],
+      "source_ids_after": [
+        "ID006:materials"
+      ],
+      "full_sources_equal": true,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-035",
+      "mode": "empty_fields_control",
+      "source_ids_before": [
+        "ID006:materials",
+        "ID006:eligibility",
+        "ID006:procedure",
+        "ID006:legal_basis",
+        "ID006:office_hours",
+        "ID006:locations"
+      ],
+      "source_ids_after": [
+        "ID006:materials",
+        "ID006:eligibility",
+        "ID006:legal_basis",
+        "ID006:procedure",
+        "ID006:locations",
+        "ID006:office_hours"
+      ],
+      "full_sources_equal": false,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-036",
+      "mode": "known_fields",
+      "source_ids_before": [
+        "ID006:fees"
+      ],
+      "source_ids_after": [
+        "ID006:fees"
+      ],
+      "full_sources_equal": true,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-036",
+      "mode": "empty_fields_control",
+      "source_ids_before": [
+        "ID006:fees",
+        "ID006:eligibility",
+        "ID006:fee_basis",
+        "ID006:materials",
+        "ID006:legal_basis",
+        "ID006:procedure"
+      ],
+      "source_ids_after": [
+        "ID006:fees",
+        "ID006:fee_basis",
+        "ID006:eligibility",
+        "ID006:legal_basis",
+        "ID006:procedure",
+        "ID006:materials"
+      ],
+      "full_sources_equal": false,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-037",
+      "mode": "known_fields",
+      "source_ids_before": [
+        "ID006:procedure",
+        "ID006:processing_time"
+      ],
+      "source_ids_after": [
+        "ID006:procedure",
+        "ID006:processing_time"
+      ],
+      "full_sources_equal": true,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-037",
+      "mode": "empty_fields_control",
+      "source_ids_before": [
+        "ID006:procedure",
+        "ID006:processing_time",
+        "ID006:legal_basis",
+        "ID006:office_hours",
+        "ID006:materials",
+        "ID006:locations"
+      ],
+      "source_ids_after": [
+        "ID006:processing_time",
+        "ID006:procedure",
+        "ID006:office_hours",
+        "ID006:materials",
+        "ID006:locations",
+        "ID006:legal_basis"
+      ],
+      "full_sources_equal": false,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-038",
+      "mode": "known_fields",
+      "source_ids_before": [
+        "ID006:locations"
+      ],
+      "source_ids_after": [
+        "ID006:locations"
+      ],
+      "full_sources_equal": true,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-038",
+      "mode": "empty_fields_control",
+      "source_ids_before": [
+        "ID006:procedure",
+        "ID006:eligibility",
+        "ID006:legal_basis",
+        "ID006:materials",
+        "ID006:locations",
+        "ID006:office_hours"
+      ],
+      "source_ids_after": [
+        "ID006:locations",
+        "ID006:materials",
+        "ID006:procedure",
+        "ID006:office_hours",
+        "ID006:eligibility",
+        "ID006:legal_basis"
+      ],
+      "full_sources_equal": false,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-039",
+      "mode": "known_fields",
+      "source_ids_before": [
+        "ID007:materials"
+      ],
+      "source_ids_after": [
+        "ID007:materials"
+      ],
+      "full_sources_equal": true,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-039",
+      "mode": "empty_fields_control",
+      "source_ids_before": [
+        "ID007:materials",
+        "ID007:notes",
+        "ID007:procedure",
+        "ID007:legal_basis",
+        "ID007:locations",
+        "ID007:fees"
+      ],
+      "source_ids_after": [
+        "ID007:materials",
+        "ID007:procedure",
+        "ID007:notes",
+        "ID007:legal_basis",
+        "ID007:locations",
+        "ID007:fees"
+      ],
+      "full_sources_equal": false,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-040",
+      "mode": "known_fields",
+      "source_ids_before": [
+        "ID007:fees"
+      ],
+      "source_ids_after": [
+        "ID007:fees"
+      ],
+      "full_sources_equal": true,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-040",
+      "mode": "empty_fields_control",
+      "source_ids_before": [
+        "ID007:fees",
+        "ID007:fee_basis",
+        "ID007:procedure",
+        "ID007:materials",
+        "ID007:legal_basis",
+        "ID007:locations"
+      ],
+      "source_ids_after": [
+        "ID007:fees",
+        "ID007:fee_basis",
+        "ID007:materials",
+        "ID007:procedure",
+        "ID007:legal_basis",
+        "ID007:locations"
+      ],
+      "full_sources_equal": false,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-041",
+      "mode": "known_fields",
+      "source_ids_before": [
+        "ID007:processing_time"
+      ],
+      "source_ids_after": [
+        "ID007:processing_time"
+      ],
+      "full_sources_equal": true,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-041",
+      "mode": "empty_fields_control",
+      "source_ids_before": [
+        "ID007:processing_time",
+        "ID007:procedure",
+        "ID007:office_hours",
+        "ID007:notes",
+        "ID007:materials",
+        "ID007:locations"
+      ],
+      "source_ids_after": [
+        "ID007:processing_time",
+        "ID007:procedure",
+        "ID007:notes",
+        "ID007:office_hours",
+        "ID007:locations",
+        "ID007:materials"
+      ],
+      "full_sources_equal": false,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-042",
+      "mode": "known_fields",
+      "source_ids_before": [
+        "ID007:notes"
+      ],
+      "source_ids_after": [
+        "ID007:notes"
+      ],
+      "full_sources_equal": true,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-042",
+      "mode": "empty_fields_control",
+      "source_ids_before": [
+        "ID007:notes",
+        "ID007:procedure",
+        "ID007:processing_time",
+        "ID007:legal_basis",
+        "ID007:materials",
+        "ID007:office_hours"
+      ],
+      "source_ids_after": [
+        "ID007:notes",
+        "ID007:processing_time",
+        "ID007:procedure",
+        "ID007:office_hours",
+        "ID007:materials",
+        "ID007:legal_basis"
+      ],
+      "full_sources_equal": false,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-043",
+      "mode": "known_fields",
+      "source_ids_before": [
+        "ID007:locations"
+      ],
+      "source_ids_after": [
+        "ID007:locations"
+      ],
+      "full_sources_equal": true,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    },
+    {
+      "case_id": "R10-043",
+      "mode": "empty_fields_control",
+      "source_ids_before": [
+        "ID007:locations",
+        "ID007:office_hours",
+        "ID007:procedure",
+        "ID007:legal_basis",
+        "ID007:materials",
+        "ID007:eligibility"
+      ],
+      "source_ids_after": [
+        "ID007:locations",
+        "ID007:office_hours",
+        "ID007:procedure",
+        "ID007:eligibility",
+        "ID007:materials",
+        "ID007:legal_basis"
+      ],
+      "full_sources_equal": false,
+      "section_sets_equal": true,
+      "raw_candidate_order_changed": true,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    }
+  ],
+  "errors": [],
+  "model_loaded": false,
+  "generation_called": false,
+  "index_mutated": false,
+  "hybrid_search_replayed": true,
+  "backfill_queries_live": true,
+  "actual_router_evaluated": false,
+  "oracle_matter_and_topics": true,
+  "independent_evaluation": false,
+  "candidate_count_before_and_after": 6,
+  "summary": {
+    "known_fields": {
+      "cases": 43,
+      "full_sources_equal": 43,
+      "section_sets_equal": 43,
+      "raw_order_changed": 39,
+      "backfill_queries_before": 1,
+      "backfill_queries_after": 1,
+      "backfill_rows_before": 1,
+      "backfill_rows_after": 1
+    },
+    "empty_fields_control": {
+      "cases": 43,
+      "full_sources_equal": 4,
+      "section_sets_equal": 43,
+      "raw_order_changed": 39,
+      "backfill_queries_before": 0,
+      "backfill_queries_after": 0,
+      "backfill_rows_before": 0,
+      "backfill_rows_after": 0
+    }
+  },
+  "completed": true,
+  "frozen_inputs_unchanged": true
+}

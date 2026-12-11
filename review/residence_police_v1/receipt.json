@@ -1,0 +1,39 @@
+{
+  "all_passed": true,
+  "counts": {
+    "active_guides": 17,
+    "supplemental_records": 51,
+    "unique_registered_urls": 60
+  },
+  "original_three_sources_unchanged": true,
+  "active_pointer_sha256": "573e0a33c5c6f06c8506f89a2cae84a0618de236ba9dc62b37a545cf84bf835b",
+  "active_pointer_unchanged": true,
+  "related_offline_tests": 54,
+  "real_api_cases": 3,
+  "mysql_exact": true,
+  "request_recovery_exact": true,
+  "cloud_extraction_called": true,
+  "bge_loaded": false,
+  "hybrid_tested": false,
+  "independent_accuracy_measurement": false,
+  "current_full_suite_rerun": false,
+  "raw_html_available": false,
+  "production_ready": false,
+  "artifact_sha256": {
+    "README.md": "a809daa10bffd588afdbdb686f69e9833124a116f6df0d45f70940b64cc5cd75",
+    "docs/阶段进度.md": "429c133b011857e9a09f58733c41e336213271e0a7a2c63bfe957a214d568284",
+    "residence_parts.py": "5516c0447ea36771e4b8414518ee62c2362cd07032771997217a73a5da7d3afe",
+    "test_address_partial.py": "aaefb50cea393ecb4c1d6b1f3eec7657cdae360286447c3954adcf9f65feec1e",
+    "test_residence_flow.py": "a80b89b5697a2f33a36270578a2d87f7dc2aed1b1a9d5086732a809c5222f5ff",
+    "build_coverage.py": "4e44db7a067b9f75bc119638fa5aa3f39fa6251d966a835c382e402ad6d1b7ef",
+    "build_residence_flow.py": "4a4f3ca09fdf3dc699e6f08bc483bbd262bb324070b2f5c14f1c60ed469426eb",
+    "review/residence_flow/sources.json": "0eb67f434f706ed4bee14b28e192b48d06c05d5ca2641e9b578ce3757bca5e62",
+    "review/residence_flow/evidence/POLICE2026.txt": "68f5bd5a505e14db77629bfcb6423270b7ae1b62ea4815e2a6174c6f35c441e5",
+    "run/residence_police_expiry_tests.log": "13952fa2ee1c0002a347e9ce550e5957e3c48ab41c2157890c472bc5c64205e5",
+    "review/residence_police_v1/acquisition.json": "c6aec236da146dbffa89ad82146843ca8c5442b991b6f58b68ba95a175db95d3",
+    "review/residence_police_v1/live_receipt.json": "b241888657ea90ed8d135898009e6a848c07438560d646f9a8ce0e2fbe5bfab5",
+    "review/residence_police_v1/fixed_v1/live_receipt.json": "be043bcba145a3bb2e8a55a8bf0075b40246be5963320ea33f31f207b5ff0648",
+    "review/residence_police_v1/资料与接入说明.md": "ec8d82a0e506c9bac454ba32a604006b696bb40cc90a8be99f4e467da48ac691",
+    "evaluation/maintenance_service_v1/receipt_residence_police_fixed_retry.json": "ebeca7cb7559d1a55d95e2a7f89114de72ac1e8b47404228cfbd5a5b29169f25"
+  }
+}

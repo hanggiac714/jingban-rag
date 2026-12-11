@@ -1,0 +1,23 @@
+{
+  "acquisition_method": "web_tool_selected_text_excerpts",
+  "checked_on": "2026-10-29",
+  "complete_page": false,
+  "excerpts": [
+    {
+      "partial_line": true,
+      "quote": "复印件或者电子扫描图片",
+      "source_line": 78
+    },
+    {
+      "partial_line": true,
+      "quote": "监护人或者监护人委托他人陪同",
+      "source_line": 156
+    }
+  ],
+  "live_dynamic_expansion_verified": false,
+  "observation": "单独申领本证的身份证件复制与未成年人陪同要求有国家指南对照；不据此消除北京场景额外材料、免交条件或现行性缺口。",
+  "raw_html_available": false,
+  "source_id": "NATIONAL",
+  "title": "国家移民管理局港澳通行证和签注指南（仅核对本证字段）",
+  "url": "https://www.nia.gov.cn/n741445/n741604/n1787214/c1817874/content.html"
+}

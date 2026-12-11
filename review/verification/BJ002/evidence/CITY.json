@@ -1,0 +1,47 @@
+{
+  "acquisition_method": "web_tool_selected_text_excerpts",
+  "checked_on": "2026-10-29",
+  "complete_page": false,
+  "excerpts": [
+    {
+      "partial_line": true,
+      "quote": "日期：2025-11-04 14:19",
+      "source_line": 7
+    },
+    {
+      "partial_line": true,
+      "quote": "居住证已满11个月尚不满18个月",
+      "source_line": 15
+    },
+    {
+      "partial_line": true,
+      "quote": "“京通”小程序进行网上签注",
+      "source_line": 25
+    },
+    {
+      "partial_line": true,
+      "quote": "线下办理材料",
+      "source_line": 27
+    },
+    {
+      "partial_line": true,
+      "quote": "申请人身份信息和现住地址均未发生变化",
+      "source_line": 44
+    },
+    {
+      "partial_line": true,
+      "quote": "审核通过的，8个工作日内",
+      "source_line": 55
+    },
+    {
+      "partial_line": true,
+      "quote": "已归档",
+      "source_line": 82
+    }
+  ],
+  "live_dynamic_expansion_verified": false,
+  "raw_html_available": false,
+  "source_id": "CITY",
+  "title": "居住证签注指南重点字段重查",
+  "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/blzn/201806/t20180622_1857737.html"
+}

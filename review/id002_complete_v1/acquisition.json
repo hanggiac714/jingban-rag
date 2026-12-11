@@ -1,0 +1,27 @@
+{
+  "production_ready": false,
+  "sources": [
+    {
+      "attempted_at": "2026-10-29T14:33:45.779946+00:00",
+      "content_type": "",
+      "error_type": "HTTPError",
+      "http_status": 403,
+      "method": "requests_with_existing_environment_proxy",
+      "source_id": "ID002",
+      "success": false,
+      "tls_verification": true,
+      "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/sfz/blzn/202609/t20260923_4878113.html"
+    },
+    {
+      "attempted_at": "2026-10-29T14:33:46.004535+00:00",
+      "content_type": "",
+      "error_type": "HTTPError",
+      "http_status": 403,
+      "method": "requests_with_existing_environment_proxy",
+      "source_id": "IFEE2018",
+      "success": false,
+      "tls_verification": true,
+      "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/201905/t20190522_61140.html"
+    }
+  ]
+}

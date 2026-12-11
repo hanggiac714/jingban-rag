@@ -1,0 +1,72 @@
+{
+  "checked_on": "2026-10-27",
+  "purpose": "采集核验进度；草稿可用字段与正式发布分别记录，不自动批准",
+  "candidates": [
+    {
+      "id": "HK_HD_OFFICE_CANDIDATE",
+      "title": "海淀区申办往来港澳通行证",
+      "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110108000000/7e73038b-d6c4-413b-9a2a-8ef86dacd97a.html?locationCode=110108000000&serverType=1001",
+      "acquisition_method": "web_tool_extracted_text",
+      "draft_office_reference_ready": true,
+      "source_id": "BJHMHD_OFFICE",
+      "registry_path": "review/hk_locations/sources.json",
+      "approved_for_published_answers": false,
+      "production_ready": false,
+      "completed": [
+        "保存完整156行页面提取及hash",
+        "核对标题、事项编码与分局首次/换补发范围",
+        "建立独立本证办公引用，仅抽取99、100行"
+      ],
+      "checks_needed": [
+        "获取并核对原始HTML",
+        "核对本证与签注及派出所受理范围限制",
+        "确认办公信息当前有效及个人受理适用条件",
+        "核实动态材料与环节时限后再考虑新增业务字段"
+      ]
+    },
+    {
+      "id": "BJHMCY_OFFICE_CANDIDATE",
+      "title": "朝阳区申办往来港澳通行证",
+      "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110105000000/9afb92f3-dd8f-4e92-a68d-fe79d0351fae.html?locationCode=110105000000&serverType=1001",
+      "acquisition_method": "web_tool_extracted_text",
+      "draft_office_reference_ready": true,
+      "source_id": "BJHMCY_OFFICE",
+      "registry_path": "review/hk_locations/sources.json",
+      "approved_for_published_answers": false,
+      "production_ready": false,
+      "completed": [
+        "保存完整156行网页提取及hash",
+        "核对标题、事项编码及分局本证范围",
+        "仅抽取99、100行办公信息"
+      ],
+      "checks_needed": [
+        "原始HTML",
+        "现行办公安排及个人受理范围",
+        "本证与签注、受理层级限制",
+        "动态材料与环节时限"
+      ]
+    },
+    {
+      "id": "BJHMTZ_OFFICE_CANDIDATE",
+      "title": "通州区申办往来港澳通行证",
+      "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110112000000/3e1ee740-2226-4aad-b523-07ff42b992bf.html?locationCode=110112000000&serverType=1001",
+      "acquisition_method": "web_tool_extracted_text",
+      "draft_office_reference_ready": true,
+      "source_id": "BJHMTZ_OFFICE",
+      "registry_path": "review/hk_locations/sources.json",
+      "approved_for_published_answers": false,
+      "production_ready": false,
+      "completed": [
+        "保存完整156行网页提取及hash",
+        "核对标题、事项编码及分局本证范围",
+        "仅抽取99、100行办公信息"
+      ],
+      "checks_needed": [
+        "原始HTML",
+        "现行办公安排及个人受理范围",
+        "本证与签注、受理层级限制",
+        "动态材料与环节时限"
+      ]
+    }
+  ]
+}

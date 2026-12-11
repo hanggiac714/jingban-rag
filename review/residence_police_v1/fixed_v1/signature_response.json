@@ -1,0 +1,220 @@
+{
+  "http_status": 200,
+  "response": {
+    "answer": "根据目前收录的待核验指南：\n- 北京居住证签注可选择网上办理，渠道为“北京市居住证”微信公众号或“京通”小程序。 [1]\n- 2026年官方转载的北京警方信息明确将电子居住证签注列入符合条件时可网办的业务。共同入口与提交步骤参考：微信搜索“北京警务”小程序并登录；依次选择“办事”“户政”；在业务列表选择拟办理的业务类型；录入个人资料并上传资料照片；提交后等待系统审核。这仅是共同入口和提交环节，尚未收录该事项完整现行逐屏流程、分情形材料、补正和领取安排，不据此判断个人资格或承诺办理日期。原文后续“下载打印”针对户籍类证明，不能套用为居住证的领取方法。 [2]",
+    "status": "needs_review",
+    "sources": [
+      {
+        "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/blzn/201806/t20180622_1857737.html",
+        "text": "通过“北京市居住证”微信公众号、“京通”小程序进行网上签注，或到属地派出所办理居住证签注业务。",
+        "title": "居住证签注",
+        "doc_id": "BJ002",
+        "heading": "签注方式：",
+        "page_date": "2025-11-04",
+        "source_id": "S1",
+        "section_id": "BJ002:endorsement_channels",
+        "version_id": "extracted-7dbef720d8776524",
+        "review_state": "draft",
+        "section_kind": "endorsement_channels",
+        "snapshot_path": "evidence/BJ002.txt",
+        "evidence_lines": [
+          25
+        ],
+        "citation_number": 1
+      },
+      {
+        "url": "https://www.bjwmb.gov.cn/wmdt/sjsq/10124339.html",
+        "text": "目前，本市户籍居民丢失补领、损坏换领身份证，申请领取临时身份证，八类高频户籍证明；非本市户籍居民电子居住证申领、签注、地址变更等30项业务，均可在符合条件的情况下全程在网上办理。\n●打开微信，搜索“北京警务”小程序并完成登录；\n●登录后依次选择“办事”、“户政”；\n●在业务列表里面选择要办理的业务类型；\n●录入个人资料并上传资料照片；\n●提交申请后耐心等待系统审核；",
+        "scope": "仅居住证签注、地址变更的北京警务共同入口、填报上传及提交审核参考；不是完整现行逐屏流程，不确认个人资格、材料清单或领取时限。原文下载打印结果仅指户籍类证明，不适用于居住证。",
+        "title": "北京警务居住证签注、地址变更共同入口与提交参考",
+        "doc_id": "RCENTRY2026",
+        "heading": "仅居住证签注、地址变更的北京警务共同入口、填报上传及提交审核参考；不是完整现行逐屏流程，不确认个人资格、材料清单或领取时限。原文下载打印结果仅指户籍类证明，不适用于居住证。",
+        "page_date": "2026-04-15",
+        "source_id": "RCENTRY2026",
+        "checked_on": "2026-10-30",
+        "section_id": "RCENTRY2026:procedure",
+        "version_id": "68f5bd5a505e14db77629bfcb6423270b7ae1b62ea4815e2a6174c6f35c441e5",
+        "review_state": "procedure_reference",
+        "section_kind": "procedure",
+        "snapshot_path": "review/residence_flow/evidence/POLICE2026.txt",
+        "evidence_lines": [
+          106,
+          112,
+          114,
+          115,
+          117,
+          119
+        ],
+        "citation_number": 2,
+        "production_ready": false
+      }
+    ],
+    "timings": {
+      "total_seconds": 17.584971810000752,
+      "retrieval_seconds": 0.6790761339998426,
+      "generation_seconds": 1.5943151800001942,
+      "understanding_seconds": 15.153447794000384
+    },
+    "turn_id": "ab7ee285-6032-495e-8b95-5750e6e7281a",
+    "data_mode": "draft",
+    "telemetry": {
+      "scope": "dialogue_before_commit",
+      "events": [
+        {
+          "task": "extraction",
+          "model": "qwen-plus",
+          "stage": "model",
+          "repair": false,
+          "outcome": "ok",
+          "seconds": 15.12596239800041,
+          "total_tokens": 1801,
+          "prompt_tokens": 1756,
+          "usage_available": true,
+          "completion_tokens": 45
+        },
+        {
+          "stage": "registry_read",
+          "outcome": "ok",
+          "seconds": 0.15029870400030632,
+          "registry": "residence_flow"
+        },
+        {
+          "count": 1,
+          "kinds": [
+            "endorsement_channels"
+          ],
+          "stage": "direct_fetch",
+          "doc_id": "BJ002",
+          "outcome": "ok",
+          "seconds": 0.31178064399955474
+        },
+        {
+          "kinds": [
+            "endorsement_channels"
+          ],
+          "stage": "retrieval",
+          "doc_id": "BJ002",
+          "policy": "direct_fields",
+          "outcome": "ok",
+          "seconds": 0.3118365330001325
+        },
+        {
+          "stage": "registry_read",
+          "outcome": "ok",
+          "seconds": 0.3669883469992783,
+          "registry": "identity"
+        },
+        {
+          "task": "generation",
+          "model": "qwen-plus",
+          "stage": "model",
+          "repair": false,
+          "outcome": "ok",
+          "seconds": 1.5935870490002344,
+          "total_tokens": 1142,
+          "prompt_tokens": 1092,
+          "usage_available": true,
+          "completion_tokens": 50
+        },
+        {
+          "stage": "decision",
+          "status": "needs_review",
+          "outcome": "ok",
+          "seconds": 0.0,
+          "clarification_field": null
+        },
+        {
+          "count": 1,
+          "stage": "reference_evidence",
+          "outcome": "ok",
+          "seconds": 0.0
+        },
+        {
+          "stage": "dialogue",
+          "outcome": "ok",
+          "seconds": 17.585010656000122
+        }
+      ],
+      "request_id": "ab7ee285-6032-495e-8b95-5750e6e7281a",
+      "model_calls": 2,
+      "repair_calls": 0,
+      "stage_seconds": {
+        "model": 16.719549447000645,
+        "decision": 0.0,
+        "dialogue": 17.585010656000122,
+        "retrieval": 0.3118365330001325,
+        "direct_fetch": 0.31178064399955474,
+        "registry_read": 0.5172870509995846,
+        "reference_evidence": 0.0
+      },
+      "dropped_events": 0,
+      "schema_version": 1,
+      "started_at_utc": "2026-10-30T09:12:58.030777+00:00",
+      "counts_complete": true,
+      "paths_attempted": [
+        "direct_fields",
+        "scoped_reference"
+      ],
+      "observed_seconds": 17.58510545900026,
+      "known_token_totals": {
+        "total_tokens": 2943,
+        "prompt_tokens": 2848,
+        "completion_tokens": 95
+      },
+      "model_calls_by_task": {
+        "extraction": 1,
+        "generation": 1
+      },
+      "usage_missing_calls": 0,
+      "token_totals_complete": true,
+      "usage_incomplete_calls": 0,
+      "stage_seconds_are_additive": false
+    },
+    "request_id": "ab7ee285-6032-495e-8b95-5750e6e7281a",
+    "session_id": "288c7c9b-6ad4-5d4a-bfc5-14b2caf152eb",
+    "topic_results": {
+      "channels": {
+        "status": "answer",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      "procedure": {
+        "status": "needs_review",
+        "source_ids": [
+          "RCENTRY2026"
+        ]
+      }
+    },
+    "evidence_items": [
+      {
+        "text": "北京居住证签注可选择网上办理，渠道为“北京市居住证”微信公众号或“京通”小程序。",
+        "evidence": [
+          {
+            "quote": "通过“北京市居住证”微信公众号、“京通”小程序进行网上签注，或到属地派出所办理居住证签注业务。",
+            "source_id": "S1",
+            "passage_id": "P1"
+          }
+        ]
+      },
+      {
+        "text": "2026年官方转载的北京警方信息明确将电子居住证签注列入符合条件时可网办的业务。共同入口与提交步骤参考：微信搜索“北京警务”小程序并登录；依次选择“办事”“户政”；在业务列表选择拟办理的业务类型；录入个人资料并上传资料照片；提交后等待系统审核。这仅是共同入口和提交环节，尚未收录该事项完整现行逐屏流程、分情形材料、补正和领取安排，不据此判断个人资格或承诺办理日期。原文后续“下载打印”针对户籍类证明，不能套用为居住证的领取方法。",
+        "evidence": [
+          {
+            "quote": "目前，本市户籍居民丢失补领、损坏换领身份证，申请领取临时身份证，八类高频户籍证明；非本市户籍居民电子居住证申领、签注、地址变更等30项业务，均可在符合条件的情况下全程在网上办理。\n●打开微信，搜索“北京警务”小程序并完成登录；\n●登录后依次选择“办事”、“户政”；\n●在业务列表里面选择要办理的业务类型；\n●录入个人资料并上传资料照片；\n●提交申请后耐心等待系统审核；",
+            "source_id": "RCENTRY2026"
+          }
+        ]
+      }
+    ],
+    "retrieval_policy": "direct_fields",
+    "unresolved_topics": [
+      "procedure"
+    ],
+    "confirmed_conditions": {
+      "city": "北京市",
+      "matter": "endorsement",
+      "channel": "online"
+    }
+  }
+}

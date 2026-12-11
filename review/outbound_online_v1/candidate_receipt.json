@@ -1,0 +1,44 @@
+{
+  "candidate_id": "edcbd0047448d15724162fc3e16ec66a1ad86ae154803ffb7a312f735bc83594",
+  "preview_id": "37f1ad8c36f81105210a7b4d6ee09742b344c10bf9ff78df6aae51114b64a075",
+  "candidate_document_count": 18,
+  "candidate_section_count": 141,
+  "added_document": "OUTNET2026",
+  "added_sections": 5,
+  "retained_existing_documents_content_metadata": 17,
+  "evidence_paths": "Catalog copies evidence to candidate; copied bytes verified unchanged",
+  "retained_existing_chunks_exactly": 136,
+  "protected_before": {
+    "run\\active_index.json": "573e0a33c5c6f06c8506f89a2cae84a0618de236ba9dc62b37a545cf84bf835b",
+    "index\\f798f177ba3f8bf5\\documents.json": "91869f14f8c8bb85a8fe80c42841f382b5a9385d15975890de0e24e5edd5e4db",
+    "index\\f798f177ba3f8bf5\\sections.jsonl": "f798f177ba3f8bf5601e2e1a862cff2dabc4a60d5951d03d39f049419f910f93"
+  },
+  "protected_after": {
+    "run\\active_index.json": "573e0a33c5c6f06c8506f89a2cae84a0618de236ba9dc62b37a545cf84bf835b",
+    "index\\f798f177ba3f8bf5\\documents.json": "91869f14f8c8bb85a8fe80c42841f382b5a9385d15975890de0e24e5edd5e4db",
+    "index\\f798f177ba3f8bf5\\sections.jsonl": "f798f177ba3f8bf5601e2e1a862cff2dabc4a60d5951d03d39f049419f910f93"
+  },
+  "active_unchanged": true,
+  "approved": false,
+  "indexed": false,
+  "published": false,
+  "documents_path": "catalog/candidates/edcbd0047448d15724162fc3e16ec66a1ad86ae154803ffb7a312f735bc83594/documents.json",
+  "checks": [
+    "preview headings/content",
+    "candidate full hash/structure validation",
+    "existing documents/chunks unchanged",
+    "five section groups",
+    "draft/publication gates",
+    "active pointer/data hashes unchanged"
+  ],
+  "blockers": [
+    "parser_preview_requires_review",
+    "current_applicability_unverified",
+    "archive_visibility_unverified",
+    "materials_completeness_unverified",
+    "applicable_scope_unverified"
+  ],
+  "warnings": [
+    "未识别全部业务标题，请检查正文分组"
+  ]
+}

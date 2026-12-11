@@ -1,0 +1,52 @@
+{
+  "checked_on": "2026-10-27",
+  "original_issue_registry": "candidates/identity/review_issues.json",
+  "production_ready": false,
+  "decisions": [
+    {
+      "original_issue": "ID-ISSUE-001",
+      "status": "field_supported_by_independent_policy",
+      "sources": [
+        "IFEE2018"
+      ],
+      "scope": "首次申领居民身份证工本费；原ID002费用段落仍然缺失，未改写原指南，不涉及寄递等其他服务费用。"
+    },
+    {
+      "original_issue": "ID-ISSUE-002",
+      "status": "additional_evidence_conflict_unresolved",
+      "sources": [
+        "IHUBTIME",
+        "ITIMECHA"
+      ],
+      "scope": "专题首页作为全市提示补充；朝阳区15工作日仅作为审查对照，不进入默认全市答案。"
+    },
+    {
+      "original_issue": "ID-ISSUE-004",
+      "status": "unresolved",
+      "scope": "两次本机HTML下载仍失败，不能核实归档标记实际可见性。"
+    },
+    {
+      "field": "nonlocal_id_temporary_service_availability",
+      "status": "service_path_fee_and_normative_time_supported_materials_unresolved",
+      "sources": [
+        "IXTEMP2023",
+        "ITEMPFEE",
+        "IXNORM2021"
+      ],
+      "excluded_current_answer_sources": [
+        "IOLDTEMP2019"
+      ],
+      "scope": "支持办理路径、工本费与全国规范签发时限；完整材料清单及北京具体窗口承诺时限仍待核对。"
+    },
+    {
+      "field": "nonlocal_id_temporary_materials",
+      "status": "unresolved_material_names_and_dynamic_table",
+      "sources": [
+        "IXTEMP2023",
+        "IXNORM2021",
+        "IHRDYNAMIC"
+      ],
+      "scope": "领取凭证与异地受理登记表不能直接合并为两项必需；动态页面免材料文字不进入当前答案。"
+    }
+  ]
+}

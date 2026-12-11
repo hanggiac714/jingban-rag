@@ -1,0 +1,63 @@
+{
+  "checked_on": "2026-10-29",
+  "decisions": [
+    {
+      "candidate_id": "27039137af788fd1ef3e66c19adf84707bf45e7b8422e1f927e34d82ac5cfab7",
+      "cannot_support": [
+        "具体就业/就学/居住证明细目",
+        "完整材料清单",
+        "个人受理资格"
+      ],
+      "decision": "staged_review_only",
+      "raw_html_available": true,
+      "source_id": "HD_ID_FAQ",
+      "url": "https://www.bjhd.gov.cn/ztzx/2025/webIdCard/cjwt/202508/t20250826_4784249.shtml",
+      "use": "办理地点的一般条款与非京籍首次例外的对照"
+    },
+    {
+      "cannot_support": [
+        "将20个工作日覆盖ID002审核签发通过后20天",
+        "将一般任意派出所推广到非京籍首次",
+        "证明材料细目"
+      ],
+      "decision": "quarantine_not_imported",
+      "raw_html_available": true,
+      "reason": "混合初领/换领/补领/临时证，专题有宽泛语句，具体问答另有首次例外；日期不从URL推定",
+      "source_id": "HD_ID_TOPIC",
+      "url": "https://www.bjhd.gov.cn/ztzx/2025/webIdCard/",
+      "use": "区级专题对照线索"
+    },
+    {
+      "decision": "exclude_from_default_answers",
+      "observed_via": "web_tool_text",
+      "raw_html_available": false,
+      "reason": "页面仍描述特定京津冀地区试点及其他省市暂不受理，不能用于当前全市一般首次申领；不能将试点10个工作日替换ID002时限，未断言整页正式废止",
+      "source_id": "JJJ_PILOT",
+      "source_lines": [
+        28,
+        30,
+        32,
+        59
+      ],
+      "url": "https://www.beijing.gov.cn/ywdt/zwzt/jjjxtfz/cjfw/grfw/slsfz/"
+    },
+    {
+      "decision": "not_a_source_for_ID002_proof_examples",
+      "reason": "其材料细目针对居住证，不等于居民身份证首次申领",
+      "source_id": "RESIDENCE_RULES",
+      "url": "https://gaj.beijing.gov.cn/wsgs/2024zcwj/xzgfxwj/202407/t20240701_3734654.html"
+    },
+    {
+      "decision": "exclude_from_beijing_requirements",
+      "reason": "可作其他城市研究线索，不能确认北京认可具体文件",
+      "source_id": "NON_BEIJING_GUIDES",
+      "urls": [
+        "https://ga.sz.gov.cn/ZT/BLSFZ/SFZBL/content/post_12636159.html",
+        "https://gaj.benxi.gov.cn/publicity/hjgl/jmsfzgl/138751"
+      ]
+    }
+  ],
+  "exhaustive_search": false,
+  "grants_approval": false,
+  "result": "No sufficient Beijing official evidence found in this bounded search for specific proof acceptance"
+}

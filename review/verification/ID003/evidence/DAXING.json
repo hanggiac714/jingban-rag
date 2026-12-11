@@ -1,0 +1,29 @@
+{
+  "acquisition_method": "web_tool_selected_text_excerpts",
+  "checked_on": "2026-10-27",
+  "complete_page": false,
+  "excerpts": [
+    {
+      "partial_line": true,
+      "quote": "北京市公安局大兴区公安分局",
+      "source_line": 6
+    },
+    {
+      "partial_line": true,
+      "quote": "承诺时限为办理流程中“审查与决定”环节的计时时限",
+      "source_line": 86
+    },
+    {
+      "partial_line": true,
+      "quote": "请选择情形",
+      "source_line": 113
+    },
+    {
+      "partial_line": true,
+      "quote": "该事项无需提交申请材料",
+      "source_line": 123
+    }
+  ],
+  "raw_html_available": false,
+  "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110115000000/997e82c1-a8dd-4451-935b-a0675b72515f.html?locationCode=110115000000"
+}

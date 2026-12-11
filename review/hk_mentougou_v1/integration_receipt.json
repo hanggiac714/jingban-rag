@@ -1,0 +1,122 @@
+{
+  "all_passed": true,
+  "current_office_districts": 6,
+  "new_source": {
+    "source_id": "BJHMMTG_OFFICE",
+    "doc_id": "BJHMMTG_OFFICE",
+    "section_id": "BJHMMTG_OFFICE:office_reference",
+    "section_kind": "office_reference",
+    "heading": "仅展示该港澳通行证官方事项页所列办公信息；不确认个人、签注或具体办理类型可在该窗口受理，出发前须核对官方预约与当前办公安排。",
+    "title": "门头沟区往来港澳通行证：办公信息参考",
+    "text": "办理时间和地点  | 门头沟分局出入境接待大厅 工作日9:00-16:30(法定节假日除外)(延时服务时间：周一至周六9:00-16:30) 北京市门头沟区新桥大街45号查看详情\n咨询方式  | 咨询电话：(010)12367〖展开〗 咨询窗口地址：北京市门头沟区新桥大街45号〖展开〗",
+    "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110109000000/3db196db-180d-474f-9f01-8542a1eae9a8.html?locationCode=110109000000&serverType=1001",
+    "page_date": null,
+    "review_state": "office_reference",
+    "snapshot_path": "review/hk_mentougou_v1/evidence/BJHMMTG_OFFICE.txt",
+    "evidence_lines": [
+      103,
+      104
+    ],
+    "version_id": "f0582d388d2d50f62bda0873d20c903ff2b113686309be7c07b917cba94094f4",
+    "scope": "仅展示该港澳通行证官方事项页所列办公信息；不确认个人、签注或具体办理类型可在该窗口受理，出发前须核对官方预约与当前办公安排。",
+    "checked_on": "2026-10-30",
+    "production_ready": false
+  },
+  "mixed_question_response": {
+    "status": "needs_review",
+    "answer": "根据目前收录的待核验指南：\n- 资料中的对应说明。 [1]\n- 以下仅是收录页面的办公信息参考，不代表已确认本次业务可在该窗口受理；请先核对官方预约与当前办公安排。\n办理时间和地点  | 门头沟分局出入境接待大厅 工作日9:00-16:30(法定节假日除外)(延时服务时间：周一至周六9:00-16:30) 北京市门头沟区新桥大街45号查看详情\n咨询方式  | 咨询电话：(010)12367〖展开〗 咨询窗口地址：北京市门头沟区新桥大街45号〖展开〗 [2]",
+    "sources": [
+      {
+        "source_id": "S1",
+        "doc_id": "HM001",
+        "section_id": "HM001:fees",
+        "section_kind": "fees",
+        "title": "往来港澳通行证首次申领办理材料",
+        "heading": "收费标准",
+        "text": "往来港澳通行证每证60元，一次有效签注每件15元，二次有效签注每件30元，短期（不超过一年）多次有效签注每件80元，一年以上（不含一年）两年以下（含两年）多次有效签注每件120元，两年以上三年以下（不含三年）多次有效签注每件160元，长期（三年以上，含三年）3多次有效签注每件240元。",
+        "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/ga/blzn/201905/t20190522_1845653.html",
+        "page_date": "2025-11-24",
+        "citation_number": 1
+      },
+      {
+        "source_id": "BJHMMTG_OFFICE",
+        "doc_id": "BJHMMTG_OFFICE",
+        "section_id": "BJHMMTG_OFFICE:office_reference",
+        "section_kind": "office_reference",
+        "heading": "仅展示该港澳通行证官方事项页所列办公信息；不确认个人、签注或具体办理类型可在该窗口受理，出发前须核对官方预约与当前办公安排。",
+        "title": "门头沟区往来港澳通行证：办公信息参考",
+        "text": "办理时间和地点  | 门头沟分局出入境接待大厅 工作日9:00-16:30(法定节假日除外)(延时服务时间：周一至周六9:00-16:30) 北京市门头沟区新桥大街45号查看详情\n咨询方式  | 咨询电话：(010)12367〖展开〗 咨询窗口地址：北京市门头沟区新桥大街45号〖展开〗",
+        "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110109000000/3db196db-180d-474f-9f01-8542a1eae9a8.html?locationCode=110109000000&serverType=1001",
+        "page_date": null,
+        "review_state": "office_reference",
+        "snapshot_path": "review/hk_mentougou_v1/evidence/BJHMMTG_OFFICE.txt",
+        "evidence_lines": [
+          103,
+          104
+        ],
+        "version_id": "f0582d388d2d50f62bda0873d20c903ff2b113686309be7c07b917cba94094f4",
+        "scope": "仅展示该港澳通行证官方事项页所列办公信息；不确认个人、签注或具体办理类型可在该窗口受理，出发前须核对官方预约与当前办公安排。",
+        "checked_on": "2026-10-30",
+        "production_ready": false,
+        "citation_number": 2
+      }
+    ],
+    "confirmed_conditions": {
+      "city": "北京市",
+      "district": "门头沟区",
+      "matter": "hk_initial"
+    },
+    "timings": {
+      "understanding_seconds": 0.008770299999014242,
+      "retrieval_seconds": 0.02185549999921932,
+      "generation_seconds": 0.0007882000027166214,
+      "total_seconds": 0.040607299997645896
+    },
+    "data_mode": "draft",
+    "evidence_items": [
+      {
+        "text": "资料中的对应说明。",
+        "evidence": [
+          {
+            "source_id": "S1",
+            "quote": "往来港澳通行证每证60元，一次有效签注每件15元，二次有效签注每件30"
+          }
+        ]
+      },
+      {
+        "text": "以下仅是收录页面的办公信息参考，不代表已确认本次业务可在该窗口受理；请先核对官方预约与当前办公安排。\n办理时间和地点  | 门头沟分局出入境接待大厅 工作日9:00-16:30(法定节假日除外)(延时服务时间：周一至周六9:00-16:30) 北京市门头沟区新桥大街45号查看详情\n咨询方式  | 咨询电话：(010)12367〖展开〗 咨询窗口地址：北京市门头沟区新桥大街45号〖展开〗",
+        "evidence": [
+          {
+            "source_id": "BJHMMTG_OFFICE",
+            "quote": "办理时间和地点  | 门头沟分局出入境接待大厅 工作日9:00-16:30(法定节假日除外)(延时服务时间：周一至周六9:00-16:30) 北京市门头沟区新桥大街45号查看详情\n咨询方式  | 咨询电话：(010)12367〖展开〗 咨询窗口地址：北京市门头沟区新桥大街45号〖展开〗"
+          }
+        ]
+      }
+    ],
+    "unresolved_topics": [],
+    "topic_results": {
+      "channels": {
+        "status": "reference",
+        "source_ids": [
+          "BJHMMTG_OFFICE"
+        ]
+      },
+      "fees": {
+        "status": "answer",
+        "source_ids": [
+          "S1"
+        ]
+      }
+    }
+  },
+  "rejected_identity_scope_lines": [
+    10,
+    106,
+    111
+  ],
+  "original_pointer_and_registry_unchanged": true,
+  "real_model_called": false,
+  "database_access": false,
+  "related_regression_tests": 53,
+  "live_http_verified": false
+}

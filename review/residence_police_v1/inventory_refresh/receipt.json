@@ -1,0 +1,29 @@
+{
+  "active_pointer_unchanged": true,
+  "baseline_updated": false,
+  "counts": {
+    "documents": 17,
+    "references": 51,
+    "sections": 136,
+    "unverified_documents": 17,
+    "unverified_references": 51
+  },
+  "current_report_sha256": {
+    "docs/业务覆盖盘点.md": "8f9fef727bd7274a6558cded9a2e922d8721761eb4d4ce4ab6ffbe523e6335e7",
+    "docs/资料缺口清单.md": "72d05428f570d67e48f96d33357a2ad380ee17d3d70428c6a09cb95ab139f71b",
+    "evaluation/business_coverage.json": "540246a90804540dfe8d001e89934ca06ceffe05af208992c971d98977aaceb3",
+    "evaluation/knowledge_coverage.json": "0a27d467630224fcce533fb1ab6b82ee6bc6d7944e38281af0cbc1ca881d6c09"
+  },
+  "database_access": false,
+  "grants_approval": false,
+  "model_called": false,
+  "official_sites_fetched": false,
+  "previous_report_sha256": {
+    "docs/业务覆盖盘点.md": "4051a7ac5db744f1447e733333b0dcd5419cd75bd8dc1c59d51579d067d2aa19",
+    "docs/资料缺口清单.md": "1450bc455040f0b9ce7db6991124d5fb21dc80e3beb4e0bc4cd3bf7671925e9b",
+    "evaluation/business_coverage.json": "3ffe607cb9217792245aeac2ced06676e1949c952ab011822bbeb889ed473722",
+    "evaluation/knowledge_coverage.json": "8c8553eefd3735182adbe337d0eaed364517251c3708d76806e0c40fcd92d331"
+  },
+  "reports_refreshed": true,
+  "status": "refreshed"
+}

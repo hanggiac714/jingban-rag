@@ -1,0 +1,13 @@
+{
+  "kind": "github_upload_ready",
+  "manifest_files_verified": 478,
+  "known_configured_credential_matches": 0,
+  "markdown_links_missing": 0,
+  "fresh_dependency_install_verified": true,
+  "live_services_verified": false,
+  "ready_for_github_upload": true,
+  "github_uploaded": false,
+  "code_provenance": "author_confirmed_new_project_code; legacy project used only for config/models",
+  "code_license": "All rights reserved; see LICENSE",
+  "note": "Known-value scan is not a complete secret or privacy audit; runtime outputs and private configs excluded by manifest."
+}

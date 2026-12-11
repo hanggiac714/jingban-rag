@@ -1,0 +1,346 @@
+{
+  "checked_on": "2026-10-29",
+  "production_ready": false,
+  "sources": [
+    {
+      "source_id": "IXNORM2021",
+      "title": "户口居民身份证管理工作规范（试行）第八十七条",
+      "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202211/t20221116_2860246.html",
+      "publisher": "公安部",
+      "page_date": "2021-07-30",
+      "role": "field_support",
+      "section_kind": "processing_time",
+      "supports_docs": [
+        "nonlocal_id_temporary"
+      ],
+      "validity_label": "是",
+      "validity_evidence_line": 12,
+      "effective_from": "2021-10-01",
+      "scope": "全国异地申领临时居民身份证的规范依据；自居民身份证签发后三日内制作、发放，不改成申请日起或三工作日，不代替北京窗口承诺时限。",
+      "checked_on": "2026-10-27",
+      "snapshot_path": "review/identity/evidence/IXNORM2021.txt",
+      "snapshot_sha256": "dd5a9546d45d32635563a7dd6490a63f93190cc6191c47026d9e9f9a9691522d",
+      "acquisition_method": "web_tool_line_excerpt",
+      "raw_html_available": false,
+      "evidence_lines": [
+        316
+      ],
+      "production_ready": false,
+      "text": "第八十七条　公民异地申请领取、换领、补领居民身份证期间急需使用居民身份证的，可以凭《居民身份证异地受理登记表》向现居住地公安派出所申领临时居民身份证，公安机关应当在居民身份证签发后三日内制作、发放临时居民身份证。",
+      "validity_label_text": "9. [有效性] 是"
+    },
+    {
+      "source_id": "ITEMPFEE",
+      "title": "北京市实用价格和缴费标准查询：临时第二代居民身份证费",
+      "url": "https://www.beijing.gov.cn/fwcj/jiage/hzfw1/65e593f911a82834a86397f6.html",
+      "publisher": "首都之窗（来源依据：北京市公安局行政事业性收费项目）",
+      "page_date": null,
+      "role": "field_support",
+      "section_kind": "fees",
+      "supports_docs": [
+        "nonlocal_id_temporary"
+      ],
+      "validity_label": null,
+      "scope": "只取临时第二代居民身份证工本费10元一项，不推广该表其他收费字段，不包括寄递等服务费用。",
+      "checked_on": "2026-10-27",
+      "snapshot_path": "review/identity/evidence/ITEMPFEE.txt",
+      "snapshot_sha256": "98d28269ca51f440137d8d08ba5987a69dd0ce04498da209b956c62d518320f7",
+      "acquisition_method": "web_tool_line_excerpt",
+      "raw_html_available": false,
+      "evidence_lines": [
+        14,
+        15
+      ],
+      "production_ready": false,
+      "text": "临时第二代居民身份\n证费 10元 居民 北京市公安局人口管理和基层工作总队 京发改[2004]511号"
+    },
+    {
+      "source_id": "IHRDYNAMIC",
+      "title": "对公民申请领取临时居民身份证进行办理（怀柔区事项页）",
+      "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110116000000/ad991b35-dd8e-4c3c-9eae-de1cd743454d.html?locationCode=110116000000",
+      "publisher": "北京市公安局怀柔区公安分局",
+      "page_date": null,
+      "role": "review_only",
+      "section_kind": "materials",
+      "supports_docs": [
+        "nonlocal_id_temporary"
+      ],
+      "validity_label": null,
+      "scope": "动态情形表含无需提交材料占位文本；未完成情形选择，不能据此断言免材料或取得完整清单；区级和渠道时限不外推全市非京籍。",
+      "checked_on": "2026-10-27",
+      "snapshot_path": "review/identity/evidence/IHRDYNAMIC.txt",
+      "snapshot_sha256": "5fe444ada5885b25579097b83810b976c3d0821b399ecebc9eec5ea149150ab9",
+      "acquisition_method": "web_tool_line_excerpt",
+      "raw_html_available": false,
+      "evidence_lines": [
+        86,
+        115,
+        123,
+        130
+      ],
+      "production_ready": false,
+      "text": "办件承诺办结时限说明：线下窗口受理两个工作小时内领取证件，线上受理3个工作日内领取证件。（承诺时限为办理流程中“审查与决定”环节的计时时限）（承诺时限为办理流程中“审查与决定”环节的计时时限）〖查看详情〗\n提示：通过情形选择可引导出您办理该事项所需的材料，若要查看全部材料，请点击\"查看全部材料\"\n该事项无需提交申请材料\n申请材料总要求  | 告知：告知申领人凭《居民身份证领取凭证》领取临时居民身份证及领取证件时间。同时，告知申领人在领取居民身份证时应当交回临时居民身份证。 年满十六岁的公民在申请领取、换领、补领居民身份证期间，急需使用居民身份证的，可以申请领取临时居民身份证；未满十六周岁的公民，由监护人代为办理."
+    },
+    {
+      "source_id": "IFEE2018",
+      "title": "北京市财政局 北京市发展和改革委员会关于停征首次申领居民身份证工本费有关事项的通知",
+      "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/201905/t20190522_61140.html",
+      "publisher": "北京市财政局、北京市发展和改革委员会",
+      "page_date": "2018-05-29",
+      "role": "field_support",
+      "section_kind": "fees",
+      "supports_docs": [
+        "ID002"
+      ],
+      "validity_label": "是",
+      "validity_evidence_line": 12,
+      "effective_from": "2018-04-01",
+      "scope": "北京市首次申领居民身份证工本费，不延伸至寄递等其他服务费用。",
+      "checked_on": "2026-10-27",
+      "snapshot_path": "review/identity/evidence/IFEE2018.txt",
+      "snapshot_sha256": "90e9ff5e3b723512a8feaaa42a8144d3bd2e34dd476397af076bad66451c00d9",
+      "acquisition_method": "web_tool_line_excerpt",
+      "raw_html_available": false,
+      "evidence_lines": [
+        28
+      ],
+      "production_ready": false,
+      "text": "一、自2018年4月1日起，在全市范围内停征“第二代居民身份证费”(收费编码：171006006)中首次申领居民身份证工本费。",
+      "validity_label_text": "9. [有效性] 是"
+    },
+    {
+      "source_id": "IXTEMP2023",
+      "title": "五项户政业务实现“跨省通办”",
+      "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202312/t20231212_3496096.html",
+      "publisher": "首都之窗（来源：北京日报）",
+      "page_date": "2023-12-12",
+      "role": "supplementary_reference",
+      "section_kind": "procedure",
+      "supports_docs": [
+        "nonlocal_id_temporary"
+      ],
+      "validity_label": null,
+      "scope": "外省市户籍居民在京申领、换领、补领正式证期间急需用证的临时证办理路径；不是完整材料、费用、时限指南。",
+      "checked_on": "2026-10-27",
+      "snapshot_path": "review/identity/evidence/IXTEMP2023.txt",
+      "snapshot_sha256": "5721d40329a4a035da6ef6bf7c556f9f335e6599c86de66f369a67d711243ce4",
+      "acquisition_method": "web_tool_line_excerpt",
+      "raw_html_available": false,
+      "evidence_lines": [
+        36
+      ],
+      "production_ready": false,
+      "text": "外省市户籍居民在京办理居民身份证申领、换领、补领期间，急需用证的，申领人可以向窗口提出预申请并登记手机号码。原籍审核签发通过后将推送短信提示，持《居民身份证领取凭证》就近到任意一个临时居民身份证窗口申请办理。（孙莹）"
+    },
+    {
+      "source_id": "IHUBTIME",
+      "title": "身份证办理服务指南（专题首页）",
+      "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/sfz/index.html",
+      "publisher": "首都之窗",
+      "page_date": null,
+      "role": "conflict_reference",
+      "section_kind": "processing_time",
+      "supports_docs": [
+        "ID004",
+        "ID006"
+      ],
+      "validity_label": null,
+      "scope": "全市专题的异地补领、换领提示；20日内从原籍审核签发通过后计，不自行换算工作日。",
+      "checked_on": "2026-10-27",
+      "snapshot_path": "review/identity/evidence/IHUBTIME.txt",
+      "snapshot_sha256": "49c4dc9fdb7926ff4f56f0dbd68805206c4d70fa3d94765f36ee266a5acea8ba",
+      "acquisition_method": "web_tool_line_excerpt",
+      "raw_html_available": false,
+      "evidence_lines": [
+        8
+      ],
+      "production_ready": false,
+      "text": "异地补领、换领身份证，在原籍公安机关审核签发通过后20日内发放居民身份证。"
+    },
+    {
+      "source_id": "ITIMECHA",
+      "title": "申请异地换领《居民身份证》（朝阳区事项页）",
+      "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110105000000/25b12375-9565-11e9-8300-507b9d3e4710_app.html",
+      "publisher": "北京市公安局朝阳分局",
+      "page_date": null,
+      "role": "review_only",
+      "section_kind": "processing_time",
+      "supports_docs": [
+        "ID004"
+      ],
+      "validity_label": null,
+      "scope": "仅朝阳区该实施事项；法定43工作日、承诺15工作日，说明限于审查与决定环节，不覆盖全市。",
+      "checked_on": "2026-10-27",
+      "snapshot_path": "review/identity/evidence/ITIMECHA.txt",
+      "snapshot_sha256": "de296a15c2dd24848c2772af5b52fe65088d44ee729a48e76d82e7b1fbb52fac",
+      "acquisition_method": "web_tool_line_excerpt",
+      "raw_html_available": false,
+      "evidence_lines": [
+        94,
+        96,
+        98,
+        100,
+        102,
+        104
+      ],
+      "production_ready": false,
+      "text": "法定办结时限：\n43（工作日）\n承诺办结时限：\n15（工作日）\n承诺办结时限说明： 【6†Image】\n原籍审核签发通过的，15个工作日内领取证件。（承诺时限为办理流程中“审查与决定”环节的计时时限）"
+    },
+    {
+      "source_id": "IOLDTEMP2019",
+      "title": "外省市户籍公民是否可以在京办理临时居民身份证？（2019年答复）",
+      "url": "https://gaj.beijing.gov.cn/hudong/rddf/202003/t20200331_1771779.html",
+      "publisher": "北京市公安局人口基层管理总队",
+      "page_date": "2019-06-10",
+      "date_basis": "正文答复时间，不使用URL年份充当答复日期",
+      "role": "excluded_history",
+      "section_kind": "eligibility",
+      "supports_docs": [
+        "nonlocal_id_temporary"
+      ],
+      "validity_label": null,
+      "scope": "历史答复在业务开通前称不可办理；不用于当前临时证办理结论，与2023年开通信息建立字段级版本关系。",
+      "checked_on": "2026-10-27",
+      "snapshot_path": "review/identity/evidence/IOLDTEMP2019.txt",
+      "snapshot_sha256": "f547fb83b4a8737b8d5462848104bb75025639a09f74b93ebc809867452e8ba0",
+      "acquisition_method": "web_tool_line_excerpt",
+      "raw_html_available": false,
+      "evidence_lines": [
+        12,
+        13
+      ],
+      "production_ready": false,
+      "text": "答复内容：外省市户籍公民，均不可以在京申请办理临时居民身份证。对因丢失、被盗或忘记携带居民身份证急需登机、乘火车、住旅馆人员，机场、火车站派出所和旅馆辖区派出所通过查询全国人口信息系统核准人员身份，及时为其开具临时身份证明，用于当天乘机、乘火车和入住旅馆。\n答复单位：北京市公安局人口基层管理总队答复时间：2019-06-10"
+    },
+    {
+      "source_id": "IDNETDAM",
+      "title": "北京警方推行居民身份证“全程网办”服务（限定流程参考）",
+      "url": "https://gaj.beijing.gov.cn/xxfb/jwbd/202501/t20250102_3979560.html",
+      "publisher": "北京市公安局",
+      "page_date": null,
+      "checked_on": "2026-10-29",
+      "role": "field_support",
+      "section_kind": "procedure",
+      "supports_docs": [
+        "ID003"
+      ],
+      "requires_facts": {
+        "channel": "online",
+        "hukou": "beijing",
+        "renewal_reason": "damaged"
+      },
+      "validity_label": null,
+      "scope": "仅京籍损坏换领明确线上流程咨询；同时保留年龄、近期办理/采像和指纹条件，不确认个人资格。1工作日为审核提示，非制证寄递总时限；材料及实时界面未核实。",
+      "snapshot_path": "review/identity/evidence/IDNETDAM.txt",
+      "snapshot_sha256": "4bce0d1564793e84a089a046184f6adccae2ec7fe9701d0e85941d710045be26",
+      "acquisition_method": "web_tool_line_excerpt",
+      "raw_html_available": false,
+      "evidence_lines": [
+        7,
+        10,
+        11,
+        12,
+        13
+      ],
+      "production_ready": false,
+      "text": "居民身份证损坏换领：本市户籍居民，16周岁以上，5年之内办理过居民身份证，5年之内采集过居民身份证照片，至少有一枚指纹注册成功。\n网上申请办理居民身份证共分为三个步骤。\n第一步：使用电脑终端登录北京市政务服务网，通过搜索关键字“身份证”，查找政务服务事项，选择您要办理的类型，点击“网上办理”，提交个人申请，并等待公安机关审核，1个工作日内以短信方式推送审核结果。\n第二步：收到审核通过的短信提示后，使用电脑终端再次登录北京市政务服务网进入“个人空间--我的办件”，点击“查看回执”，使用微信或支付宝扫描二维码进行支付。支付成功后，等待公安机关制作证件。\n第三步：公安机关制作证件完成后，交邮政速递送证上门，邮费到付。"
+    },
+    {
+      "source_id": "IDNETLOST",
+      "title": "北京警方推行居民身份证“全程网办”服务（限定流程参考）",
+      "url": "https://gaj.beijing.gov.cn/xxfb/jwbd/202501/t20250102_3979560.html",
+      "publisher": "北京市公安局",
+      "page_date": null,
+      "checked_on": "2026-10-29",
+      "role": "field_support",
+      "section_kind": "procedure",
+      "supports_docs": [
+        "ID005"
+      ],
+      "requires_facts": {
+        "channel": "online",
+        "hukou": "beijing"
+      },
+      "validity_label": null,
+      "scope": "仅京籍丢失补领明确线上流程咨询；同时保留年龄、近期办理/采像和指纹条件，不确认个人资格。1工作日为审核提示，非制证寄递总时限；材料及实时界面未核实。",
+      "snapshot_path": "review/identity/evidence/IDNETLOST.txt",
+      "snapshot_sha256": "4bce0d1564793e84a089a046184f6adccae2ec7fe9701d0e85941d710045be26",
+      "acquisition_method": "web_tool_line_excerpt",
+      "raw_html_available": false,
+      "evidence_lines": [
+        6,
+        10,
+        11,
+        12,
+        13
+      ],
+      "production_ready": false,
+      "text": "居民身份证丢失补领：本市户籍居民，16周岁以上，5年之内办理过居民身份证，5年之内采集过居民身份证照片，至少有一枚指纹注册成功。\n网上申请办理居民身份证共分为三个步骤。\n第一步：使用电脑终端登录北京市政务服务网，通过搜索关键字“身份证”，查找政务服务事项，选择您要办理的类型，点击“网上办理”，提交个人申请，并等待公安机关审核，1个工作日内以短信方式推送审核结果。\n第二步：收到审核通过的短信提示后，使用电脑终端再次登录北京市政务服务网进入“个人空间--我的办件”，点击“查看回执”，使用微信或支付宝扫描二维码进行支付。支付成功后，等待公安机关制作证件。\n第三步：公安机关制作证件完成后，交邮政速递送证上门，邮费到付。"
+    },
+    {
+      "source_id": "IDNETTEMP",
+      "title": "北京警方全程网办：非京籍临时居民身份证限定参考",
+      "url": "https://gaj.beijing.gov.cn/xxfb/jwbd/202501/t20250102_3979560.html",
+      "publisher": "北京市公安局",
+      "page_date": null,
+      "checked_on": "2026-10-29",
+      "role": "field_support",
+      "section_kind": "procedure",
+      "supports_docs": [
+        "nonlocal_id_temporary"
+      ],
+      "requires_facts": {
+        "channel": "online",
+        "hukou": "non_beijing"
+      },
+      "validity_label": null,
+      "scope": "仅非京籍临时居民身份证线上咨询；保留16周岁以上、正式证已在京受理且原籍已审核签发、尚未制成及急需用证等条件，不确认个人资格。材料和网办总时限仍缺，1工作日仅审核短信，寄递费用另计。",
+      "snapshot_path": "review/identity/evidence/IDNETTEMP.txt",
+      "snapshot_sha256": "4bce0d1564793e84a089a046184f6adccae2ec7fe9701d0e85941d710045be26",
+      "acquisition_method": "web_tool_line_excerpt",
+      "raw_html_available": false,
+      "evidence_lines": [
+        4,
+        8,
+        10,
+        11,
+        12,
+        13
+      ],
+      "production_ready": false,
+      "text": "非本市户籍居民：可在网上办理临时居民身份证业务。\n申请领取临时居民身份证：本市户籍居民，16周岁以上，已在本市办理居民身份证申领、换领、补领业务且证件未制作完成，急需使用居民身份证的；非本市户籍居民，16周岁以上，已在京办理居民身份证申领、换领、补领业务，户籍地公安机关已审核签发，且证件未制作完成，急需使用居民身份证的。\n网上申请办理居民身份证共分为三个步骤。\n第一步：使用电脑终端登录北京市政务服务网，通过搜索关键字“身份证”，查找政务服务事项，选择您要办理的类型，点击“网上办理”，提交个人申请，并等待公安机关审核，1个工作日内以短信方式推送审核结果。\n第二步：收到审核通过的短信提示后，使用电脑终端再次登录北京市政务服务网进入“个人空间--我的办件”，点击“查看回执”，使用微信或支付宝扫描二维码进行支付。支付成功后，等待公安机关制作证件。\n第三步：公安机关制作证件完成后，交邮政速递送证上门，邮费到付。"
+    },
+    {
+      "source_id": "IBJWIN2024",
+      "title": "身份证换领“十问十答”（2024年到期换领提示）",
+      "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/tzxx/202412/t20241216_3966855.html",
+      "publisher": "北京市公安局（首都之窗转载）",
+      "page_date": "2024-12-16",
+      "checked_on": "2026-10-29",
+      "role": "review_only",
+      "section_kind": "eligibility",
+      "supports_docs": [
+        "ID003"
+      ],
+      "validity_label": null,
+      "scope": "仅作为北京2024年本市户籍集中换证背景下的历史提示；未核实现行提前受理期限，不将90日换算三个月，不跨户籍或城市泛化，不确认个人今天可受理。",
+      "snapshot_path": "review/identity/evidence/IBJWIN2024.txt",
+      "snapshot_sha256": "651d080218ed2a4bc803dbb850cfa074a48323217b2176103d0a4561a43b0739",
+      "acquisition_method": "web_tool_line_excerpt",
+      "raw_html_available": false,
+      "evidence_lines": [
+        20
+      ],
+      "production_ready": false,
+      "text": "广大市民朋友只需查看自己的身份证（国徽面）记载的有效期是否即将到期，在有效期满前90日内，携带原居民身份证办理换领业务。长期有效的身份证则无需换证。"
+    }
+  ],
+  "field_relations": [
+    {
+      "older": "IOLDTEMP2019",
+      "newer": "IXTEMP2023",
+      "field": "nonlocal_id_temporary_service_availability",
+      "decision": "Exclude older denial from current-answer evidence; newer source describes service opening, not wholesale repeal of old page."
+    }
+  ]
+}

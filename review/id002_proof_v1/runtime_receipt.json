@@ -1,0 +1,32 @@
+{
+  "active_pointer_unchanged": true,
+  "bge_loaded": false,
+  "body_paragraphs": 2,
+  "health": {
+    "data_mode": "draft",
+    "knowledge_documents": 17,
+    "knowledge_sections": 136,
+    "loaded_collection": "beijing_guide_pilot_expanded_f798f177ba3f",
+    "model": "qwen-plus",
+    "retrieval_mode": "hybrid",
+    "runtime_identity": {
+      "code_matches_disk": true,
+      "disk_code_sha256": "6ca7c4d9fa2255d45e299966a367ad26b4da58adf76dd02f309026a33db46f58",
+      "schema_version": 1,
+      "startup_code_sha256": "6ca7c4d9fa2255d45e299966a367ad26b4da58adf76dd02f309026a33db46f58"
+    },
+    "session_storage": "mysql",
+    "status": "ok",
+    "vector_model_loaded": false
+  },
+  "http_preview_restored": true,
+  "http_upload": true,
+  "model_called": false,
+  "mysql_chat_storage_tested": false,
+  "parser_version": "preview-v3",
+  "pointer_sha256": "573e0a33c5c6f06c8506f89a2cae84a0618de236ba9dc62b37a545cf84bf835b",
+  "preview_id": "db5487a5217a0546d696ebff4f2b0638fdee9dbbc4b6e04daa1c02ff8adfdf91",
+  "production_ready": false,
+  "qr_caption_is_separate_block": true,
+  "source_sha256": "f4bc819ac725bf4c5b99b76227218f119d056da4550960f17d99ed019243e05c"
+}

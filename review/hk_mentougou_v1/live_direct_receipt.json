@@ -1,0 +1,16 @@
+{
+  "method": "Linux TestClient + real cloud model + Milvus direct_fields + MySQL",
+  "default_hybrid_tested": false,
+  "live_tcp_server_tested": false,
+  "all_passed": false,
+  "responses": [],
+  "health_before": {
+    "detail": "服务依赖尚未就绪，请检查模型配置、Milvus和会话存储。"
+  },
+  "error_type": "KeyError",
+  "error": "'runtime_identity'",
+  "bge_loaded": false,
+  "active_pointer_unchanged": true,
+  "office_registry_unchanged": true,
+  "active_pointer_sha256": "573e0a33c5c6f06c8506f89a2cae84a0618de236ba9dc62b37a545cf84bf835b"
+}

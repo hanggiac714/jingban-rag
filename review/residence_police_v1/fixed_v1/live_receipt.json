@@ -1,0 +1,62 @@
+{
+  "all_passed": true,
+  "cases": [
+    {
+      "name": "signature",
+      "passed": true,
+      "mysql_exact": true,
+      "request_recovery_exact": true
+    },
+    {
+      "name": "address_change",
+      "passed": true,
+      "mysql_exact": true,
+      "request_recovery_exact": true
+    },
+    {
+      "name": "expired_address",
+      "passed": true,
+      "mysql_exact": true,
+      "request_recovery_exact": true
+    }
+  ],
+  "health_before": {
+    "status": "ok",
+    "data_mode": "draft",
+    "model": "qwen-plus",
+    "knowledge_documents": 17,
+    "knowledge_sections": 136,
+    "loaded_collection": "beijing_guide_pilot_expanded_f798f177ba3f",
+    "session_storage": "mysql",
+    "vector_model_loaded": false,
+    "retrieval_mode": "direct_fields",
+    "runtime_identity": {
+      "schema_version": 1,
+      "startup_code_sha256": "3c3cd92496724bd7f02c7dff91246a35ced0a1e4f2cf545db45d97491e11c48a",
+      "disk_code_sha256": "3c3cd92496724bd7f02c7dff91246a35ced0a1e4f2cf545db45d97491e11c48a",
+      "code_matches_disk": true
+    }
+  },
+  "cloud_extraction_called": true,
+  "hybrid_tested": false,
+  "independent_accuracy_measurement": false,
+  "health_after": {
+    "status": "ok",
+    "data_mode": "draft",
+    "model": "qwen-plus",
+    "knowledge_documents": 17,
+    "knowledge_sections": 136,
+    "loaded_collection": "beijing_guide_pilot_expanded_f798f177ba3f",
+    "session_storage": "mysql",
+    "vector_model_loaded": false,
+    "retrieval_mode": "direct_fields",
+    "runtime_identity": {
+      "schema_version": 1,
+      "startup_code_sha256": "3c3cd92496724bd7f02c7dff91246a35ced0a1e4f2cf545db45d97491e11c48a",
+      "disk_code_sha256": "3c3cd92496724bd7f02c7dff91246a35ced0a1e4f2cf545db45d97491e11c48a",
+      "code_matches_disk": true
+    }
+  },
+  "active_pointer_unchanged": true,
+  "active_pointer_sha256": "573e0a33c5c6f06c8506f89a2cae84a0618de236ba9dc62b37a545cf84bf835b"
+}

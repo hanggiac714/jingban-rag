@@ -1,0 +1,19 @@
+{
+  "acquisition_method": "web_tool_selected_text_excerpts",
+  "checked_on": "2026-10-27",
+  "complete_page": false,
+  "excerpts": [
+    {
+      "partial_line": true,
+      "quote": "公民换领居民身份证（京籍）",
+      "source_line": 4
+    },
+    {
+      "partial_line": true,
+      "quote": "已归档",
+      "source_line": 15
+    }
+  ],
+  "raw_html_available": false,
+  "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/sfz/blzn/"
+}

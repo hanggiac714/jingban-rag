@@ -1,0 +1,21 @@
+{
+  "integrate.py": "fb7630485e3500302ed01b3cd2f1af09f26ad8734cc09c1f123dce42cea306a0",
+  "integration_receipt.json": "762efbb527c72898773fb086870133a1a278fd4775cdd137d8fa0e86fdf407b0",
+  "live_direct_receipt.json": "7df16f499d8ca1491149c3f72d904e2f68c9950da9ec8cf61770239eee91f263",
+  "live_direct_retry.json": "e1d19a93beadfccd527f7a3d8e34f6e92bc8c17411f46f87e3ee94303821a825",
+  "manifest_before.json": "9f9d4442d8a945b48da200c43a7275d5945f9dfe301d6cf4f92d8cd0552ad3ee",
+  "offline_receipt.json": "7e5c0ff11ca229c495083f0e3bfe529e94db67c1a85a6ec19ed32505d3aa8d5d",
+  "prepare_and_verify.py": "c29e21eb11bb193477ac40d1f39959e842bec7d9fe834daaccc54f1fa3e39839",
+  "registry_before.json": "bfcf08e2ce5e334585e2cb9d256e450b578b2a0f57b10f881e2e6984aac84bbd",
+  "runtime_attempt.json": "64f8bac33cfe6ee3feba2bb90f9fa70d1530d0db3452ae0293c544342956b658",
+  "source_postcheck.json": "24bbfc013e6c52608e545f81d94ab5b109b6873e168cf9a67b3abd548d72e838",
+  "source_precheck.json": "900338df89384a0745a6ee26555c0f6a6c606e6efb50ad95a181f64e85fcb26e",
+  "startup_followup.json": "cad0ad13f33335d3cbbbfb9fa11186a15cac6c9174562f91fa4336b991371adb",
+  "verify_http_hybrid.py": "5f7e2501189a7945c9a1d1cc2dfcd48b7ab29182cb32dfef2f8cd5a877cc8aaa",
+  "verify_integrated.py": "08031a73b8f399d1e4a212e1720129d069f10dbdd09da9f28ea100754d00be3a",
+  "verify_live_direct.py": "d24e906c97481ba29d5c71b30a3f592ec46299f5804759b265ddb80905c8141c",
+  "真实验收与后续.md": "be9142b79beae3996b54b72bf4cd8052023968fda25a5f73135203b11232611f",
+  "资料与接入说明.md": "6efd80f20ab9363abfc894e6f4672453c4d034238912a5ce75611e19ef7c673f",
+  "evidence/BJHMMTG_OFFICE.txt": "f0582d388d2d50f62bda0873d20c903ff2b113686309be7c07b917cba94094f4",
+  "staged/sources.json": "c4aae4b25d2ea9697f39323e5aa1bdc3a5deb9d5d19b6058e2bfec951afdd92c"
+}

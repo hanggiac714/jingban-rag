@@ -1,0 +1,216 @@
+{
+  "checked_on": "2026-10-28",
+  "production_ready": false,
+  "sources": [
+    {
+      "acquisition_method": "web_tool_extracted_text",
+      "archive_status": "unverified",
+      "blockers": [
+        "mixed_permit_endorsement_scope",
+        "suboffice_scope_requires_review",
+        "dynamic_materials_placeholder",
+        "stage_limited_timing",
+        "raw_html_unavailable",
+        "current_hours_unverified",
+        "current_acceptance_unverified"
+      ],
+      "checked_on": "2026-10-27",
+      "complete_page_snapshot": true,
+      "district": "海淀区",
+      "effective_status": "unverified",
+      "evidence_lines": [
+        99,
+        100
+      ],
+      "expected_lines": 156,
+      "layout": "table",
+      "official_matter_code": "11110000000028935M3000163105004A1",
+      "page_date": null,
+      "production_ready": false,
+      "publisher": "北京市政务服务网",
+      "raw_html_available": false,
+      "role": "office_reference",
+      "scope": "仅展示该港澳通行证官方事项页所列办公信息；不确认个人、签注或具体办理类型可在该窗口受理，出发前须核对官方预约与当前办公安排。",
+      "section_kind": "office_reference",
+      "snapshot_path": "review/hk_locations/evidence/BJHMHD_OFFICE.txt",
+      "snapshot_sha256": "87e4407b98da451da713c59280091f56aed21c8e9ad3462148ad081db11b9f8e",
+      "source_id": "BJHMHD_OFFICE",
+      "supports_docs": [
+        "HM001",
+        "HM002",
+        "HM003"
+      ],
+      "text": "办理时间和地点  | 海淀区政务服务中心（航天桥办公区海淀分局出入境、户政接待大厅） 08:30-17:30，周一至周六（法定节假日除外） 北京市海淀区阜成路67号银都大厦查看详情\n咨询方式  | 咨询电话：（010）12367〖展开〗",
+      "title": "海淀区往来港澳通行证：办公信息参考",
+      "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110108000000/7e73038b-d6c4-413b-9a2a-8ef86dacd97a.html?locationCode=110108000000&serverType=1001"
+    },
+    {
+      "acquisition_method": "web_tool_extracted_text",
+      "archive_status": "unverified",
+      "blockers": [
+        "mixed_permit_endorsement_scope",
+        "suboffice_scope_requires_review",
+        "dynamic_materials_placeholder",
+        "stage_limited_timing",
+        "raw_html_unavailable",
+        "current_hours_unverified",
+        "current_acceptance_unverified"
+      ],
+      "checked_on": "2026-10-27",
+      "complete_page_snapshot": true,
+      "district": "朝阳区",
+      "effective_status": "unverified",
+      "evidence_lines": [
+        99,
+        100
+      ],
+      "expected_lines": 156,
+      "layout": "table",
+      "official_matter_code": "11110000000028943G3000163105004A1",
+      "page_date": null,
+      "production_ready": false,
+      "publisher": "北京市政务服务网",
+      "raw_html_available": false,
+      "role": "office_reference",
+      "scope": "仅展示该港澳通行证官方事项页所列办公信息；不确认个人、签注或具体办理类型可在该窗口受理，出发前须核对官方预约与当前办公安排。",
+      "section_kind": "office_reference",
+      "snapshot_path": "review/hk_locations/evidence/BJHMCY_OFFICE.txt",
+      "snapshot_sha256": "54ad3aa02e2c1342c5367901f2c16533e3410a61a85e4ec068a1250026afd572",
+      "source_id": "BJHMCY_OFFICE",
+      "supports_docs": [
+        "HM001",
+        "HM002",
+        "HM003"
+      ],
+      "text": "办理时间和地点  | 朝阳区政务服务中心公安出入境分中心中国人出入境服务大厅 周一至周六工作时间09:00-16:30｛延时智能自助服务时间16:30-24:00（法定节假日除外）｝法定节假日延时智能自助9:00-24:00 北京市朝阳区酒仙桥北路甲10号院304号楼A座一层查看详情\n咨询方式  | 咨询电话：(010)12367〖展开〗 咨询窗口地址：北京市朝阳区政务服务中心公安出入境分中心中国人出入境服务大厅:北京市朝阳区酒仙桥北路甲10号院304号楼A座一层咨询台〖展开〗",
+      "title": "朝阳区往来港澳通行证：办公信息参考",
+      "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110105000000/9afb92f3-dd8f-4e92-a68d-fe79d0351fae.html?locationCode=110105000000&serverType=1001"
+    },
+    {
+      "acquisition_method": "web_tool_extracted_text",
+      "archive_status": "unverified",
+      "blockers": [
+        "mixed_permit_endorsement_scope",
+        "suboffice_scope_requires_review",
+        "dynamic_materials_placeholder",
+        "stage_limited_timing",
+        "raw_html_unavailable",
+        "current_hours_unverified",
+        "current_acceptance_unverified"
+      ],
+      "checked_on": "2026-10-27",
+      "complete_page_snapshot": true,
+      "district": "通州区",
+      "effective_status": "unverified",
+      "evidence_lines": [
+        99,
+        100
+      ],
+      "expected_lines": 156,
+      "layout": "table",
+      "official_matter_code": "11110000000029022F3000163105004A1",
+      "page_date": null,
+      "production_ready": false,
+      "publisher": "北京市政务服务网",
+      "raw_html_available": false,
+      "role": "office_reference",
+      "scope": "仅展示该港澳通行证官方事项页所列办公信息；不确认个人、签注或具体办理类型可在该窗口受理，出发前须核对官方预约与当前办公安排。",
+      "section_kind": "office_reference",
+      "snapshot_path": "review/hk_locations/evidence/BJHMTZ_OFFICE.txt",
+      "snapshot_sha256": "7f934bc13e4b1285ae1d4b4f9637f7d49ba88bc108ca12b4b65ad3fcbdd6ee28",
+      "source_id": "BJHMTZ_OFFICE",
+      "supports_docs": [
+        "HM001",
+        "HM002",
+        "HM003"
+      ],
+      "text": "办理时间和地点  | 通州区政务服务中心公安分中心（出入境） 法定工作日: 上午: 09:00 - 12:00; 下午: 12:00 - 16:30; (延时服务时间: 周六上午09:00 - 12:00; 下午12:00 - 16:30; ) 北京市通州区通州卫路2号院3号楼底商查看详情\n咨询方式  | 咨询电话：（010）12367〖展开〗 咨询窗口地址：北京市通州区通州卫路2号院3号楼底商1-9〖展开〗",
+      "title": "通州区往来港澳通行证：办公信息参考",
+      "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110112000000/3e1ee740-2226-4aad-b523-07ff42b992bf.html?locationCode=110112000000&serverType=1001"
+    },
+    {
+      "acquisition_method": "web_tool_extracted_text",
+      "archive_status": "unverified",
+      "blockers": [
+        "mixed_permit_endorsement_scope",
+        "suboffice_scope_requires_review",
+        "dynamic_materials_placeholder",
+        "stage_limited_timing",
+        "raw_html_unavailable",
+        "current_hours_unverified",
+        "current_acceptance_unverified"
+      ],
+      "checked_on": "2026-10-28",
+      "complete_page_snapshot": true,
+      "district": "西城区",
+      "effective_status": "unverified",
+      "evidence_lines": [
+        99,
+        100
+      ],
+      "expected_lines": 156,
+      "layout": "table",
+      "official_matter_code": "1111000000002890033000163105004A1",
+      "page_date": null,
+      "production_ready": false,
+      "publisher": "北京市政务服务网",
+      "raw_html_available": false,
+      "role": "office_reference",
+      "scope": "仅展示该港澳通行证官方事项页所列办公信息；不确认个人、签注或具体办理类型可在该窗口受理，出发前须核对官方预约与当前办公安排。",
+      "section_kind": "office_reference",
+      "snapshot_path": "review/hk_locations/evidence/BJHMXC_OFFICE.txt",
+      "snapshot_sha256": "6d769bd90eb68beb51f3b3e91b5a3dd90bece9db3188837f49b273c8ecf7db28",
+      "source_id": "BJHMXC_OFFICE",
+      "supports_docs": [
+        "HM001",
+        "HM002",
+        "HM003"
+      ],
+      "text": "办理时间和地点  | 西城区政务服务中心公安分中心(出入境) 全天: 周一至周六，9：00-16:30（法定节假日除外） 北京市西城区新壁街3号查看详情\n咨询方式  | 咨询电话：(010)12367〖展开〗 咨询窗口地址：西城区政务服务中心公安分中心：北京市西城区西长安街街道新壁街3号〖展开〗",
+      "title": "西城区往来港澳通行证：办公信息参考",
+      "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110102000000/d43b6c14-4ad9-4ca7-b2c3-236109624710.html?locationCode=110102000000"
+    },
+    {
+      "acquisition_method": "web_tool_extracted_text",
+      "archive_status": "unverified",
+      "blockers": [
+        "mixed_permit_endorsement_scope",
+        "suboffice_scope_requires_review",
+        "dynamic_materials_placeholder",
+        "stage_limited_timing",
+        "raw_html_unavailable",
+        "current_hours_unverified",
+        "current_acceptance_unverified"
+      ],
+      "checked_on": "2026-10-28",
+      "complete_page_snapshot": true,
+      "district": "丰台区",
+      "effective_status": "unverified",
+      "evidence_lines": [
+        99,
+        100
+      ],
+      "expected_lines": 156,
+      "layout": "table",
+      "official_matter_code": "11110000000028951B3000163105004A1",
+      "page_date": null,
+      "production_ready": false,
+      "publisher": "北京市政务服务网",
+      "raw_html_available": false,
+      "role": "office_reference",
+      "scope": "仅展示该港澳通行证官方事项页所列办公信息；不确认个人、签注或具体办理类型可在该窗口受理，出发前须核对官方预约与当前办公安排。",
+      "section_kind": "office_reference",
+      "snapshot_path": "review/hk_locations/evidence/BJHMFT_OFFICE.txt",
+      "snapshot_sha256": "8aa583ee213035840be359d8b926c06a429d2dc91f14765eb9de4fb43a0a9c81",
+      "source_id": "BJHMFT_OFFICE",
+      "supports_docs": [
+        "HM001",
+        "HM002",
+        "HM003"
+      ],
+      "text": "办理时间和地点  | 丰台区政务服务中心出入境专区 法定工作日: 上午: 08:30 - 12:00; 下午: 12:00 - 16:30; (延时服务时间: 周六上午08:30 - 12:00; 下午12:00 - 16:30; ) 北京市丰台区南苑路7号丰台政务服务中心查看详情\n咨询方式  | 咨询电话：(010)12367〖展开〗 咨询窗口地址：丰台区政务服务中心:北京市丰台区南苑路7号（南三环木樨园桥西南角）三层出入境专区〖展开〗",
+      "title": "丰台区往来港澳通行证：办公信息参考",
+      "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110106000000/8ea93e50-8b71-4f82-ace3-de59e34e5c2d.html?locationCode=110106000000&serverType=1003"
+    }
+  ]
+}

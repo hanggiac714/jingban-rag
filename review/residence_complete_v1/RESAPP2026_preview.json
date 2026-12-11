@@ -1,0 +1,150 @@
+{
+  "blocks": [
+    {
+      "block_id": 0,
+      "kind": "paragraph",
+      "location": {
+        "file_line": 1,
+        "original_line": null
+      },
+      "text": "居住证不用跑线下！来京通APP指尖申领"
+    },
+    {
+      "block_id": 1,
+      "kind": "paragraph",
+      "location": {
+        "file_line": 2,
+        "original_line": null
+      },
+      "text": "日期：2026-08-20 10:24 来源：北京市政务服务和数据管理局"
+    },
+    {
+      "block_id": 2,
+      "kind": "paragraph",
+      "location": {
+        "file_line": 3,
+        "original_line": null
+      },
+      "text": "打开京通APP，点击首页顶部搜索栏或京京AI，输入“居住证”，在搜索结果推荐栏选择“居住证（卡）申领”；或者选中“找服务”，点击“发送”，在服务列表选择“居住证（卡）申领”进入服务，六步完成申领操作："
+    },
+    {
+      "block_id": 3,
+      "kind": "paragraph",
+      "location": {
+        "file_line": 4,
+        "original_line": null
+      },
+      "text": "①完成个人承诺"
+    },
+    {
+      "block_id": 4,
+      "kind": "paragraph",
+      "location": {
+        "file_line": 5,
+        "original_line": null
+      },
+      "text": "申请人对个人承诺书的内容进行确认。"
+    },
+    {
+      "block_id": 5,
+      "kind": "paragraph",
+      "location": {
+        "file_line": 6,
+        "original_line": null
+      },
+      "text": "②拍摄身份证"
+    },
+    {
+      "block_id": 6,
+      "kind": "paragraph",
+      "location": {
+        "file_line": 7,
+        "original_line": null
+      },
+      "text": "申请人对身份证进行拍摄，并确认身份信息。"
+    },
+    {
+      "block_id": 7,
+      "kind": "paragraph",
+      "location": {
+        "file_line": 8,
+        "original_line": null
+      },
+      "text": "③选择居住时间证明类型"
+    },
+    {
+      "block_id": 8,
+      "kind": "paragraph",
+      "location": {
+        "file_line": 9,
+        "original_line": null
+      },
+      "text": "申请人选择和确认在京居住时间证明。"
+    },
+    {
+      "block_id": 9,
+      "kind": "paragraph",
+      "location": {
+        "file_line": 10,
+        "original_line": null
+      },
+      "text": "④完善个人信息"
+    },
+    {
+      "block_id": 10,
+      "kind": "paragraph",
+      "location": {
+        "file_line": 11,
+        "original_line": null
+      },
+      "text": "申请人对凭证资料进行拍摄，填写《暂住人口登记表》。"
+    },
+    {
+      "block_id": 11,
+      "kind": "paragraph",
+      "location": {
+        "file_line": 12,
+        "original_line": null
+      },
+      "text": "⑤提交申请等待审核"
+    },
+    {
+      "block_id": 12,
+      "kind": "paragraph",
+      "location": {
+        "file_line": 13,
+        "original_line": null
+      },
+      "text": "派出所对申请信息进行审核，申请人可在服务内“个人中心”实时查看审核状态，审核未通过可重新提交申请。"
+    },
+    {
+      "block_id": 13,
+      "kind": "paragraph",
+      "location": {
+        "file_line": 14,
+        "original_line": null
+      },
+      "text": "⑥审核通过查看消息提醒"
+    },
+    {
+      "block_id": 14,
+      "kind": "paragraph",
+      "location": {
+        "file_line": 15,
+        "original_line": null
+      },
+      "text": "申请提交后，如审核通过，您可在8个工作日内通过京通APP“码·证”绑定查看电子居住登记卡。"
+    }
+  ],
+  "character_count": 379,
+  "filename": "RESAPP2026_excerpt.txt",
+  "ocr_performed": false,
+  "parser_version": "preview-v3",
+  "preview_id": "ba9145642ee31d2b8798a1fbe4bff309e63a140e20b88dcb99710d0d8ffa09d5",
+  "risk_findings": [],
+  "source_file": "source.txt",
+  "source_sha256": "bc0eb11712a9a68065ce2b56ce29bcefcba74f023015c6a309b69d6150df8ced",
+  "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202608/t20260820_4829882.html",
+  "title": "",
+  "warnings": []
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "source_id": "BJPPHD_OFFICE",
+    "district": "海淀区",
+    "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110108000000/3baa26df-ac34-40f0-95c6-fa03abcc5d3e.html?locationCode=110108000000",
+    "snapshot_path": "review/beijing_locations/evidence/BJPPHD_OFFICE.txt",
+    "expected_lines": 157,
+    "evidence_lines": [
+      100,
+      101
+    ]
+  },
+  {
+    "source_id": "BJPPCY_OFFICE",
+    "district": "朝阳区",
+    "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110105000000/bd502a91-2a7d-433a-8aa2-c8db47935f65.html?locationCode=110000000000",
+    "snapshot_path": "review/beijing_locations/evidence/BJPPCY_OFFICE.txt",
+    "expected_lines": 157,
+    "evidence_lines": [
+      100,
+      101
+    ]
+  }
+]

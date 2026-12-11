@@ -1,0 +1,12 @@
+{
+  "host_free_mib": 1626,
+  "linux_available_mib": 10433,
+  "inactive_file_budget_after_reserve_mib": 1269,
+  "estimated_budget_mib": 2895,
+  "required_budget_mib": 4096,
+  "main_api_started": false,
+  "question_submitted": false,
+  "http_preflight_ready": false,
+  "reason": "existing memory gate not met; localhost 18091 unavailable",
+  "completed_direct_acceptance_preserved": true
+}

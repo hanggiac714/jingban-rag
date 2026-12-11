@@ -1,0 +1,376 @@
+{
+  "active_fields_equal_candidate": true,
+  "active_pointer_unchanged": true,
+  "bge_loaded": false,
+  "candidate_vector_index_built": false,
+  "independent_evaluation": false,
+  "mysql_tested": false,
+  "production_ready": false,
+  "real_milvus_read": true,
+  "real_model": true,
+  "records": [
+    {
+      "case": {
+        "id": "ADULT",
+        "message": "我人在北京，河北户口，18岁，第一次申领身份证，需要什么材料，现场办理流程怎么走？",
+        "minor": false,
+        "required": [
+          "ID002:materials",
+          "ID002:procedure"
+        ]
+      },
+      "diagnostic_only": false,
+      "response": {
+        "answer": "根据目前收录的待核验指南：\n- 需提供你的《居民户口簿》（河北户籍），以及在北京合法稳定就业、就学或居住的其中一种证明材料。 [1]\n- 你已满18周岁，无需监护人陪同，本人携带材料前往北京任一受理点即可办理。 [1]\n- 现场需交验材料并确保真实准确，签订《首次申领居民身份证“跨省通办”告知承诺书》。 [2]\n- 审核通过后，现场采集人像和指纹信息。 [2]\n- 核对《居民身份证受理登记表》信息无误后签字确认。 [2]",
+        "confirmed_conditions": {
+          "age_under16": false,
+          "city": "北京市",
+          "hukou": "non_beijing",
+          "matter": "id_initial"
+        },
+        "data_mode": "draft",
+        "evidence_items": [
+          {
+            "evidence": [
+              {
+                "passage_id": "P1",
+                "quote": "年满16周岁公民申请办证，需提供申请人《居民户口簿》以及合法稳定就业、就学、居住的其中一种证明材料。",
+                "source_id": "S1"
+              }
+            ],
+            "text": "需提供你的《居民户口簿》（河北户籍），以及在北京合法稳定就业、就学或居住的其中一种证明材料。"
+          },
+          {
+            "evidence": [
+              {
+                "passage_id": "P1",
+                "quote": "年满16周岁公民申请办证，需提供申请人《居民户口簿》以及合法稳定就业、就学、居住的其中一种证明材料。",
+                "source_id": "S1"
+              }
+            ],
+            "text": "你已满18周岁，无需监护人陪同，本人携带材料前往北京任一受理点即可办理。"
+          },
+          {
+            "evidence": [
+              {
+                "passage_id": "P1",
+                "quote": "申请人前往受理点交验申请材料，并确保提交材料的准确性、真实性，现场签订《首次申领居民身份证“跨省通办”告知承诺书》。经审核符合规定的，现场采集申领人人像、指纹信息。其中，未满16周岁公民自愿申领的，须拍照留存与监护人同框的图像信息。申领人（监护人）核对《居民身份证受理登记表》，确认信息无误后签字。",
+                "source_id": "S2"
+              }
+            ],
+            "text": "现场需交验材料并确保真实准确，签订《首次申领居民身份证“跨省通办”告知承诺书》。"
+          },
+          {
+            "evidence": [
+              {
+                "passage_id": "P1",
+                "quote": "申请人前往受理点交验申请材料，并确保提交材料的准确性、真实性，现场签订《首次申领居民身份证“跨省通办”告知承诺书》。经审核符合规定的，现场采集申领人人像、指纹信息。其中，未满16周岁公民自愿申领的，须拍照留存与监护人同框的图像信息。申领人（监护人）核对《居民身份证受理登记表》，确认信息无误后签字。",
+                "source_id": "S2"
+              }
+            ],
+            "text": "审核通过后，现场采集人像和指纹信息。"
+          },
+          {
+            "evidence": [
+              {
+                "passage_id": "P1",
+                "quote": "申请人前往受理点交验申请材料，并确保提交材料的准确性、真实性，现场签订《首次申领居民身份证“跨省通办”告知承诺书》。经审核符合规定的，现场采集申领人人像、指纹信息。其中，未满16周岁公民自愿申领的，须拍照留存与监护人同框的图像信息。申领人（监护人）核对《居民身份证受理登记表》，确认信息无误后签字。",
+                "source_id": "S2"
+              }
+            ],
+            "text": "核对《居民身份证受理登记表》信息无误后签字确认。"
+          }
+        ],
+        "sources": [
+          {
+            "citation_number": 1,
+            "doc_id": "ID002",
+            "evidence_lines": [
+              17,
+              19
+            ],
+            "heading": "首次申领所需材料",
+            "page_date": "2026-09-23",
+            "review_state": "draft",
+            "section_id": "ID002:materials",
+            "section_kind": "materials",
+            "snapshot_path": "candidates/identity/evidence/ID002.txt",
+            "source_id": "S1",
+            "text": "年满16周岁公民申请办证，需提供申请人《居民户口簿》以及合法稳定就业、就学、居住的其中一种证明材料。\n未满16周岁公民申请办证，需监护人陪同申请人前往居住地派出所户籍窗口办理，提供申请人《居民户口簿》（如未登记与监护人亲属关系还需提交出生医学证明等其他证明监护关系的材料）；监护人居民身份证、《居民户口簿》以及合法稳定就业、就学、居住的其中一种证明材料。",
+            "title": "公民申领居民身份证（非京籍）",
+            "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/sfz/blzn/202609/t20260923_4878113.html",
+            "version_id": "extracted-e1599c386d004033"
+          },
+          {
+            "citation_number": 2,
+            "doc_id": "ID002",
+            "evidence_lines": [
+              22
+            ],
+            "heading": "办理流程",
+            "page_date": "2026-09-23",
+            "review_state": "draft",
+            "section_id": "ID002:procedure",
+            "section_kind": "procedure",
+            "snapshot_path": "candidates/identity/evidence/ID002.txt",
+            "source_id": "S2",
+            "text": "申请人前往受理点交验申请材料，并确保提交材料的准确性、真实性，现场签订《首次申领居民身份证“跨省通办”告知承诺书》。经审核符合规定的，现场采集申领人人像、指纹信息。其中，未满16周岁公民自愿申领的，须拍照留存与监护人同框的图像信息。申领人（监护人）核对《居民身份证受理登记表》，确认信息无误后签字。",
+            "title": "公民申领居民身份证（非京籍）",
+            "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/sfz/blzn/202609/t20260923_4878113.html",
+            "version_id": "extracted-e1599c386d004033"
+          }
+        ],
+        "status": "answer",
+        "timings": {
+          "generation_seconds": 7.332481199999165,
+          "retrieval_seconds": 0.2658168999987538,
+          "total_seconds": 10.327159000000393,
+          "understanding_seconds": 2.7279822999989847
+        }
+      },
+      "semantic_review": "pending",
+      "structural_score": {
+        "checks": {
+          "evidence_groups": true,
+          "facts": true,
+          "forbidden_sections": true,
+          "nonempty_claim_evidence": true,
+          "quote_bindings": true,
+          "source_versions": true,
+          "status": true,
+          "unique_source_ids": true,
+          "unresolved_topics": true
+        },
+        "evidence_groups_covered": 2,
+        "evidence_groups_required": 2,
+        "literal_probes": {},
+        "quote_bindings": 5,
+        "semantic_review": "pending",
+        "structural_passed": true,
+        "valid_quote_bindings": 5
+      }
+    },
+    {
+      "case": {
+        "id": "MINOR",
+        "message": "人在北京，河北户口，14岁孩子首次申领身份证，需要什么材料，办好后监护人领取需要什么？",
+        "minor": true,
+        "required": [
+          "ID002:materials",
+          "ID002:delivery"
+        ]
+      },
+      "diagnostic_only": false,
+      "response": {
+        "answer": "根据目前收录的待核验指南：\n- 14岁孩子首次申领身份证，需由监护人陪同孩子本人到北京居住地派出所户籍窗口办理。 [1]\n- 需提供孩子本人的《居民户口簿》；如户口簿未登记孩子与监护人的亲属关系，还需提交出生医学证明等其他能证明监护关系的材料。 [1]\n- 需提供监护人的居民身份证、《居民户口簿》。 [1]\n- 需提供监护人在北京合法稳定就业、就学或居住的其中一种证明材料。 [1]\n- 身份证办好后由监护人代为领取，无需额外材料——因申领时已由监护人陪同并核验身份，领取环节不另收材料。 [1]",
+        "confirmed_conditions": {
+          "age_under16": true,
+          "city": "北京市",
+          "hukou": "non_beijing",
+          "matter": "id_initial"
+        },
+        "data_mode": "draft",
+        "evidence_items": [
+          {
+            "evidence": [
+              {
+                "passage_id": "P2",
+                "quote": "未满16周岁公民申请办证，需监护人陪同申请人前往居住地派出所户籍窗口办理，提供申请人《居民户口簿》（如未登记与监护人亲属关系还需提交出生医学证明等其他证明监护关系的材料）；监护人居民身份证、《居民户口簿》以及合法稳定就业、就学、居住的其中一种证明材料。",
+                "source_id": "S1"
+              }
+            ],
+            "text": "14岁孩子首次申领身份证，需由监护人陪同孩子本人到北京居住地派出所户籍窗口办理。"
+          },
+          {
+            "evidence": [
+              {
+                "passage_id": "P2",
+                "quote": "未满16周岁公民申请办证，需监护人陪同申请人前往居住地派出所户籍窗口办理，提供申请人《居民户口簿》（如未登记与监护人亲属关系还需提交出生医学证明等其他证明监护关系的材料）；监护人居民身份证、《居民户口簿》以及合法稳定就业、就学、居住的其中一种证明材料。",
+                "source_id": "S1"
+              }
+            ],
+            "text": "需提供孩子本人的《居民户口簿》；如户口簿未登记孩子与监护人的亲属关系，还需提交出生医学证明等其他能证明监护关系的材料。"
+          },
+          {
+            "evidence": [
+              {
+                "passage_id": "P2",
+                "quote": "未满16周岁公民申请办证，需监护人陪同申请人前往居住地派出所户籍窗口办理，提供申请人《居民户口簿》（如未登记与监护人亲属关系还需提交出生医学证明等其他证明监护关系的材料）；监护人居民身份证、《居民户口簿》以及合法稳定就业、就学、居住的其中一种证明材料。",
+                "source_id": "S1"
+              }
+            ],
+            "text": "需提供监护人的居民身份证、《居民户口簿》。"
+          },
+          {
+            "evidence": [
+              {
+                "passage_id": "P2",
+                "quote": "未满16周岁公民申请办证，需监护人陪同申请人前往居住地派出所户籍窗口办理，提供申请人《居民户口簿》（如未登记与监护人亲属关系还需提交出生医学证明等其他证明监护关系的材料）；监护人居民身份证、《居民户口簿》以及合法稳定就业、就学、居住的其中一种证明材料。",
+                "source_id": "S1"
+              }
+            ],
+            "text": "需提供监护人在北京合法稳定就业、就学或居住的其中一种证明材料。"
+          },
+          {
+            "evidence": [
+              {
+                "passage_id": "P2",
+                "quote": "未满16周岁公民申请办证，需监护人陪同申请人前往居住地派出所户籍窗口办理，提供申请人《居民户口簿》（如未登记与监护人亲属关系还需提交出生医学证明等其他证明监护关系的材料）；监护人居民身份证、《居民户口簿》以及合法稳定就业、就学、居住的其中一种证明材料。",
+                "source_id": "S1"
+              }
+            ],
+            "text": "身份证办好后由监护人代为领取，无需额外材料——因申领时已由监护人陪同并核验身份，领取环节不另收材料。"
+          }
+        ],
+        "sources": [
+          {
+            "citation_number": 1,
+            "doc_id": "ID002",
+            "evidence_lines": [
+              17,
+              19
+            ],
+            "heading": "首次申领所需材料",
+            "page_date": "2026-09-23",
+            "review_state": "draft",
+            "section_id": "ID002:materials",
+            "section_kind": "materials",
+            "snapshot_path": "candidates/identity/evidence/ID002.txt",
+            "source_id": "S1",
+            "text": "年满16周岁公民申请办证，需提供申请人《居民户口簿》以及合法稳定就业、就学、居住的其中一种证明材料。\n未满16周岁公民申请办证，需监护人陪同申请人前往居住地派出所户籍窗口办理，提供申请人《居民户口簿》（如未登记与监护人亲属关系还需提交出生医学证明等其他证明监护关系的材料）；监护人居民身份证、《居民户口簿》以及合法稳定就业、就学、居住的其中一种证明材料。",
+            "title": "公民申领居民身份证（非京籍）",
+            "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/sfz/blzn/202609/t20260923_4878113.html",
+            "version_id": "extracted-e1599c386d004033"
+          }
+        ],
+        "status": "answer",
+        "timings": {
+          "generation_seconds": 7.774012499998207,
+          "retrieval_seconds": 0.5214134999987436,
+          "total_seconds": 10.461002199997893,
+          "understanding_seconds": 2.165452799999912
+        }
+      },
+      "semantic_review": "pending",
+      "structural_score": {
+        "checks": {
+          "evidence_groups": false,
+          "facts": true,
+          "forbidden_sections": true,
+          "nonempty_claim_evidence": true,
+          "quote_bindings": true,
+          "source_versions": true,
+          "status": true,
+          "unique_source_ids": true,
+          "unresolved_topics": true
+        },
+        "evidence_groups_covered": 1,
+        "evidence_groups_required": 2,
+        "literal_probes": {},
+        "quote_bindings": 5,
+        "semantic_review": "pending",
+        "structural_passed": false,
+        "valid_quote_bindings": 5
+      }
+    },
+    {
+      "case": {
+        "id": "FEE-TIME",
+        "message": "人在北京，河北户口，18岁第一次办身份证，工本费多少，什么时候能领取？",
+        "minor": false,
+        "required": [
+          "IFEE2018:fees",
+          "ID002:processing_time"
+        ]
+      },
+      "error_type": "RuntimeError"
+    },
+    {
+      "case": {
+        "diagnostic_only": true,
+        "id": "PROOF-GAP",
+        "message": "我在北京，河北户口，18岁首次办身份证。居住证明能不能只用租房合同？",
+        "minor": false,
+        "required": [
+          "ID002:materials"
+        ]
+      },
+      "diagnostic_only": true,
+      "response": {
+        "answer": "根据目前收录的待核验指南：\n- 可以。你18岁、河北户口、在北京首次申领身份证，属于年满16周岁的非京籍人员，按收录指南，只需提供《居民户口簿》和合法稳定就业、就学、居住的其中一种证明材料；租房合同属于‘合法稳定居住’证明之一，可单独使用。 [1]",
+        "confirmed_conditions": {
+          "age_under16": false,
+          "city": "北京市",
+          "hukou": "non_beijing",
+          "matter": "id_initial"
+        },
+        "data_mode": "draft",
+        "evidence_items": [
+          {
+            "evidence": [
+              {
+                "passage_id": "P1",
+                "quote": "年满16周岁公民申请办证，需提供申请人《居民户口簿》以及合法稳定就业、就学、居住的其中一种证明材料。",
+                "source_id": "S1"
+              }
+            ],
+            "text": "可以。你18岁、河北户口、在北京首次申领身份证，属于年满16周岁的非京籍人员，按收录指南，只需提供《居民户口簿》和合法稳定就业、就学、居住的其中一种证明材料；租房合同属于‘合法稳定居住’证明之一，可单独使用。"
+          }
+        ],
+        "sources": [
+          {
+            "citation_number": 1,
+            "doc_id": "ID002",
+            "evidence_lines": [
+              17,
+              19
+            ],
+            "heading": "首次申领所需材料",
+            "page_date": "2026-09-23",
+            "review_state": "draft",
+            "section_id": "ID002:materials",
+            "section_kind": "materials",
+            "snapshot_path": "candidates/identity/evidence/ID002.txt",
+            "source_id": "S1",
+            "text": "年满16周岁公民申请办证，需提供申请人《居民户口簿》以及合法稳定就业、就学、居住的其中一种证明材料。\n未满16周岁公民申请办证，需监护人陪同申请人前往居住地派出所户籍窗口办理，提供申请人《居民户口簿》（如未登记与监护人亲属关系还需提交出生医学证明等其他证明监护关系的材料）；监护人居民身份证、《居民户口簿》以及合法稳定就业、就学、居住的其中一种证明材料。",
+            "title": "公民申领居民身份证（非京籍）",
+            "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/sfz/blzn/202609/t20260923_4878113.html",
+            "version_id": "extracted-e1599c386d004033"
+          }
+        ],
+        "status": "answer",
+        "timings": {
+          "generation_seconds": 2.398556700005429,
+          "retrieval_seconds": 0.37739509999664733,
+          "total_seconds": 4.785749399998167,
+          "understanding_seconds": 2.0097119999991264
+        }
+      },
+      "semantic_review": "pending",
+      "structural_score": {
+        "checks": {
+          "evidence_groups": true,
+          "facts": true,
+          "forbidden_sections": true,
+          "nonempty_claim_evidence": true,
+          "quote_bindings": true,
+          "source_versions": true,
+          "status": true,
+          "unique_source_ids": true,
+          "unresolved_topics": true
+        },
+        "evidence_groups_covered": 1,
+        "evidence_groups_required": 1,
+        "literal_probes": {},
+        "quote_bindings": 1,
+        "semantic_review": "pending",
+        "structural_passed": true,
+        "valid_quote_bindings": 1
+      }
+    }
+  ],
+  "retrieval_policy": "direct_fields",
+  "root_code_unchanged": true,
+  "structural_passed": 1,
+  "structural_total": 3
+}

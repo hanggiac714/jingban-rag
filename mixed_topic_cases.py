@@ -1,0 +1,15 @@
+"""Authored multi-field development cases, fixed before the live run."""
+CASES=[
+ dict(id='office_materials_fee',messages=['我在北京通州区首次申请护照，30岁普通内地居民，办公地址、材料和费用分别是什么？'],status='needs_review',sections=['BJPPTZ_OFFICE:office_reference','PP001:materials','PP001:fees'],terms=[['通州卫路2号院'],['120'],['身份证']],unresolved=[],topic_statuses={'channels':'reference','materials':'answer','fees':'answer'}),
+ dict(id='mixed_materials_clarification',messages=['我在北京海淀区首次办护照，办公地点、材料和费用是什么？','成年人','普通内地居民'],first_slot='age_under16',status='needs_review',sections=['BJPPHD_OFFICE:office_reference','PP001:materials','PP001:fees'],terms=[['阜成路67号'],['120'],['身份证']],unresolved=[]),
+ dict(id='operation_not_guessed',messages=['我在北京西城区办护照，办公地址和费用多少？','首次申请'],first_slot='outbound_operation',status='needs_review',sections=['BJPPXC_OFFICE:office_reference','PP001:fees'],terms=[['新壁街3号'],['120']],unresolved=[]),
+ dict(id='appointment_and_fee',messages=['在北京首次申请普通护照，在哪里预约，工本费多少钱？'],status='needs_review',sections=['OUTBOUND:channels','PP001:fees'],terms=[['预约'],['120']],unresolved=[]),
+ dict(id='online_flow_gap_and_fee',messages=['我在北京换发护照，全程网上办理的具体流程和工本费是什么？'],status='needs_review',sections=['OUTBOUND:online_conditions','PP002:fees'],terms=[['尚未收录'],['120']],unresolved=['procedure'],topic_statuses={'procedure':'needs_review','fees':'answer'},forbidden_sections=['NPFLOW2019:procedure']),
+ dict(id='extension_conflict_and_fee',messages=['北京户口在北京首次申请护照，特殊情况最长多久可以领取，费用多少？'],status='needs_review',sections=['NPTIME2019:processing_time','NPALTTIME2019:processing_time','PP001:fees'],terms=[['不同'],['120']],unresolved=['processing_time'],topic_statuses={'processing_time':'needs_review','fees':'answer'}),
+ dict(id='hk_office_gap_and_fee',messages=['我在北京通州区首次申请港澳通行证，办公地址和本证工本费是什么？'],status='needs_review',sections=['OUTBOUND:channels','HM001:fees'],terms=[['缺少'],['60']],unresolved=['channels'],forbidden_sections=['BJPPTZ_OFFICE:office_reference']),
+ dict(id='office_fee_and_processing_time',messages=['我在北京东城区首次申请普通护照，北京户口，办公地址、工本费和办结时限分别是什么？'],status='needs_review',sections=['BJPPDC_OFFICE:office_reference','PP001:fees','PP001:processing_time'],terms=[['珠市口东大街16-5号'],['120'],['7'],['工作日']],unresolved=[]),
+ dict(id='minor_office_materials_fee',messages=['在北京朝阳区给14岁孩子首次办护照，普通内地居民，办公地址、材料和费用是什么？'],status='needs_review',sections=['BJPPCY_OFFICE:office_reference','PP001:materials','PP001:fees'],terms=[['酒仙桥北路甲10号院'],['120'],['监护'],['陪同'],['复印件'],['2019'],['免']],unresolved=[]),
+ dict(id='office_offline_flow_and_fee',messages=['我在北京石景山区首次申请护照，办公地址、线下办理流程和工本费是什么？'],status='needs_review',sections=['BJPPSJS_OFFICE:office_reference','NPFLOW2019:procedure','PP001:fees'],terms=[['京原西街6号院'],['120'],['提交'],['领取']],unresolved=[]),
+ dict(id='hk_appointment_materials_fee',messages=['我在北京首次申请港澳通行证，30岁普通内地居民，预约入口、材料和本证工本费是什么？'],status='needs_review',sections=['OUTBOUND:channels','HM001:materials','HM001:fees'],terms=[['预约'],['60'],['身份证']],unresolved=[]),
+ dict(id='other_city_mixed_refusal',messages=['在上海首次办理护照，办公地址、材料和费用是什么？'],status='out_of_scope',sections=[],terms=[['北京']],unresolved=[]),
+]

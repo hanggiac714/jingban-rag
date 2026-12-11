@@ -1,0 +1,131 @@
+{
+  "checked_on": "2026-10-27",
+  "production_ready": false,
+  "sources": [
+    {
+      "acquisition_method": "web_tool_line_excerpt",
+      "archive_status": "unverified",
+      "checked_on": "2026-10-27",
+      "complete_page_snapshot": false,
+      "effective_status": "unverified",
+      "evidence_lines": [
+        90,
+        94,
+        96,
+        98,
+        99
+      ],
+      "page_date": "2019-09-14",
+      "production_ready": false,
+      "publisher": "国家移民管理局",
+      "raw_html_available": false,
+      "role": "field_support",
+      "scope": "仅解释全国现场基本流程；不作为北京具体窗口预约、缴费及线上换补发操作指引，不确认资料现行效力。",
+      "section_kind": "procedure",
+      "snapshot_path": "review/outbound/evidence/NIA_PASSPORT.txt",
+      "snapshot_sha256": "f9e3e15f05d0a6b4224b91fccd6e8e144b583aafcaf415882629957de91024a9",
+      "source_id": "NPFLOW2019",
+      "supports_docs": [
+        "PP001",
+        "PP002",
+        "PP003"
+      ],
+      "text": "由申请人本人（未满十六周岁的由监护人陪同）到公安机关出入境管理机构办理。\n（一）申请人向国家移民管理局委托的县级以上公安机关出入境管理机构提交申请材料并按规定采集指纹信息；\n（二）受理机构对符合申请条件，申请材料齐全且符合法定形式的，向申请人出具《受理申请回执单》；对申请材料不齐全或者不符合法定形式的，一次性告知申请人需要补正的全部内容；对不属于本部门职责范围或不符合受理要求的，不予受理，并向申请人说明理由。\n（三）审批机构进行审核，作出批准或者不予批准的决定。批准的，签发证件；不予批准的，审批机构向申请人出具《不予批准决定书》。\n（四）申请人领取证件。",
+      "title": "普通护照签发：全国现场办理基本流程",
+      "url": "https://www.nia.gov.cn/n741445/n741604/n741648/c816419/content.html",
+      "validity_label": null
+    },
+    {
+      "acquisition_method": "web_tool_line_excerpt",
+      "archive_status": "unverified",
+      "checked_on": "2026-10-27",
+      "complete_page_snapshot": false,
+      "effective_status": "unverified",
+      "evidence_lines": [
+        152,
+        154,
+        163,
+        164,
+        166,
+        168
+      ],
+      "page_date": "2023-02-09",
+      "production_ready": false,
+      "publisher": "国家移民管理局",
+      "raw_html_available": false,
+      "role": "field_support",
+      "scope": "仅取通行证本证现场基本流程与未成年人陪同条款；不引入签注代办例外或签注业务，不作为北京具体窗口和线上办理步骤。",
+      "section_kind": "procedure",
+      "snapshot_path": "review/outbound/evidence/NIA_HK.txt",
+      "snapshot_sha256": "16bf40af08ded4327c8fa02e91993d603a1bce1af4d4fbb804ebe46328d52046",
+      "source_id": "NHFLOW2023",
+      "supports_docs": [
+        "HM001",
+        "HM002",
+        "HM003"
+      ],
+      "text": "内地居民申请往来港澳通行证和签注，须由本人向公安机关出入境管理部门提出申请，但有下列情形之一的，按照相应规定提交申请：\n（一）未满16周岁人员申请往来港澳通行证的，由监护人或者监护人委托他人陪同申请。监护人应当提交监护证明（如出生证明、户口簿等）、居民身份证等身份证明并留存复印件；监护人委托他人陪同的，还须提交委托书以及陪同人的居民身份证等身份证明并留存复印件。\n（一）申请人向中华人民共和国出入境管理局委托的县级以上公安机关出入境管理部门提交申请材料并按规定采集指纹信息；\n（二）受理机构对符合申请条件，申请材料齐全且符合法定形式的，向申请人出具《受理申请回执单》；对申请材料不齐全或者不符合法定形式的，一次性告知申请人需要补正的全部内容；对不属于本部门职责范围或不符合受理要求的，不予受理，并向申请人说明理由。\n（三）审批机构进行审核，作出批准或者不予批准的决定，不予批准的，审批机构向申请人出具《不予批准决定书》。\n（四）申请人领取证件。",
+      "title": "往来港澳通行证：全国现场办理基本流程",
+      "url": "https://www.nia.gov.cn/n741440/n741587/n1316094/n1355872/c1559612/content.html",
+      "validity_label": null
+    },
+    {
+      "acquisition_method": "web_tool_line_excerpt",
+      "archive_status": "unverified",
+      "checked_on": "2026-10-27",
+      "complete_page_snapshot": false,
+      "effective_status": "unverified",
+      "evidence_lines": [
+        103
+      ],
+      "page_date": "2019-09-14",
+      "production_ready": false,
+      "publisher": "国家移民管理局",
+      "raw_html_available": false,
+      "role": "review_only",
+      "scope": "仅供特殊情况延长时限差异核对，不用于替代正常时限，不据此保证最长领取日期。",
+      "section_kind": "processing_time",
+      "snapshot_path": "review/outbound/evidence/NIA_PASSPORT.txt",
+      "snapshot_sha256": "f9e3e15f05d0a6b4224b91fccd6e8e144b583aafcaf415882629957de91024a9",
+      "source_id": "NPTIME2019",
+      "supports_docs": [
+        "PP001",
+        "PP002",
+        "PP003"
+      ],
+      "text": "居民在户籍地公安机关出入境管理机构申请普通护照应当自受理申请材料之日起7个工作日内审批签发并制作普通护照。跨省异地申请普通护照的签发时限为20日。在偏远地区或者交通不便的地区或者因特殊情况，公安机关出入境管理机构不能在上述时限内签发普通护照的，经省级公安机关出入境管理机构负责人批准，普通护照的签发时限可以延长至30个工作日。",
+      "title": "普通护照时限：国家指南版本一",
+      "url": "https://www.nia.gov.cn/n741445/n741604/n741648/c816419/content.html",
+      "validity_label": null
+    },
+    {
+      "acquisition_method": "web_tool_line_excerpt",
+      "archive_status": "unverified",
+      "checked_on": "2026-10-27",
+      "complete_page_snapshot": false,
+      "effective_status": "unverified",
+      "evidence_lines": [
+        101
+      ],
+      "page_date": "2019-09-14",
+      "production_ready": false,
+      "publisher": "国家移民管理局",
+      "raw_html_available": false,
+      "role": "review_only",
+      "scope": "与同名国家指南特殊情况延长时限表述不同；保留完整计时条件，不自动选新或合并天数。",
+      "section_kind": "processing_time",
+      "snapshot_path": "review/outbound/evidence/NIA_PASSPORT_ALT.txt",
+      "snapshot_sha256": "a92cfc3bd6ec981ab2b9c86f6f15aa71797d2894db3120952acc54cf731f643b",
+      "source_id": "NPALTTIME2019",
+      "supports_docs": [
+        "PP001",
+        "PP002",
+        "PP003"
+      ],
+      "text": "居民在户籍地公安机关出入境管理机构申请普通护照应当自受理申请材料之日起7个工作日内审批签发并制作普通护照。跨省异地申请普通护照的签发时限为20日。在偏远地区或者交通不便的地区或者因特殊情况，公安机关出入境管理机构不能在上述时限内签发普通护照的，经省级公安机关出入境管理机构负责人批准，普通护照的签发时限可以延长30天。",
+      "title": "普通护照时限：国家指南版本二",
+      "url": "https://www.nia.gov.cn/n741445/n741604/n1787214/c1817831/content.html",
+      "validity_label": null
+    }
+  ]
+}

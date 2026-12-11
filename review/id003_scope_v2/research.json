@@ -1,0 +1,61 @@
+{
+  "checked_on": "2026-11-04",
+  "source_url": "https://banshi.beijing.gov.cn/pubtask/task/1/110107000000/c3f0e96a-cbb9-4a8a-bf06-d4c7424d4339.html?locationCode=110107000000",
+  "implementation_district": "石景山区",
+  "official_matter_code": "1111000000002896X3300070911000201",
+  "method": "real_browser_material_tab_and_FAQ_tab",
+  "checks": {
+    "implementation_district": true,
+    "original_id_required": true,
+    "minor_branch_separate": true,
+    "collection_proxy_is_not_application_proxy": true,
+    "fee_exemptions_visible": true,
+    "general_online_channel_is_not_expiry_specific": true
+  },
+  "source_registration_check": {
+    "matches": [],
+    "matched_records": 0,
+    "checked_documents": 17,
+    "checked_references": 51,
+    "source_url_checked": true,
+    "official_sites_fetched": false,
+    "active_pointer_sha256": "573e0a33c5c6f06c8506f89a2cae84a0618de236ba9dc62b37a545cf84bf835b",
+    "limitations": "仅核查当前活动指南与限定注册表，不扫描历史候选。相同URL不表示正文相同；相同留存文本不等于原始HTML。核查不确认政策现行性，也不自动复用或发布候选。"
+  },
+  "findings": [
+    {
+      "field": "现场材料",
+      "status": "current_visible_table_crosscheck",
+      "conclusion": "原证正本原件1份仅供查验；未满16岁另有监护人身份证及陪同分支。区级事项表可交叉核对原指南，不把监护材料加到成人清单。"
+    },
+    {
+      "field": "领取",
+      "status": "district_scoped_review_only",
+      "conclusion": "总要求列本人领证和特殊原因委托亲属代领的材料；只涉及领取，不代表代办换领申请。未扩展全市通用规则。"
+    },
+    {
+      "field": "费用",
+      "status": "exceptions_identified_review_only",
+      "conclusion": "常见问题可见减免对象及证明要求；普通收费答案不等于减免人群结论，尚需独立有效依据核验后接入。"
+    },
+    {
+      "field": "到期网办",
+      "status": "unresolved",
+      "conclusion": "同页包含有效期满受理条件和网上渠道，但未逐原因说明可全程网办；入口跳转北京通登录页，未登录或提交。不能据总事项标签确认为到期可网办，也不能断言一定不可网办。"
+    }
+  ],
+  "gated_step": {
+    "destination": "portal.bjt.beijing.gov.cn/p/login/login.html",
+    "login_attempted": false,
+    "personal_information_entered": false,
+    "application_submitted": false
+  },
+  "grants_publication": false,
+  "active_knowledge_changed": false,
+  "raw_html_saved": false,
+  "evidence_sha256": {
+    "shijingshan-faq-dom.txt": "4b8e8ab7878c98b4482cd2f67cfdd72159e2d5a138b8284913a77d4980ab9ecc",
+    "shijingshan-materials-dom.txt": "b9392d7f06881f53cd5b426ac1493e181e84de1a5b865418627dc506868fd10e",
+    "shijingshan-materials.jpg": "ecd9205fcf2051bcd35b89b3e9bc532ab33b96484b8fa4252c39b6c7f56e76bf"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "active_pointer_sha256": "573e0a33c5c6f06c8506f89a2cae84a0618de236ba9dc62b37a545cf84bf835b",
+  "active_documents": 17,
+  "supplemental_records": 49,
+  "registered_unique_urls": 58,
+  "matches": [
+    {
+      "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202608/t20260820_4829882.html",
+      "match_method": "same_url_without_fragment_only",
+      "already_registered": true,
+      "matches": [
+        {
+          "source_id": "RCONLINE2026",
+          "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202608/t20260820_4829882.html",
+          "registry": "review/residence_flow/sources.json",
+          "kind": "supplemental_record",
+          "snapshot_sha256": "04e9b1045cf5c40f91dcede2807e4c88a635f0f0abc0f5765595d38e5254a097",
+          "scope": "京通APP居住证（卡）申领操作参考；标题为居住证，结果段为电子居住登记卡，适用范围待核对。",
+          "supports_docs": [
+            "BJ001"
+          ]
+        }
+      ],
+      "meaning": "same page may support different fields; not an automatic content/validity decision"
+    },
+    {
+      "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/blzn/201806/t20180622_1857738.html",
+      "match_method": "same_url_without_fragment_only",
+      "already_registered": true,
+      "matches": [
+        {
+          "source_id": "BJ001",
+          "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/blzn/201806/t20180622_1857738.html",
+          "registry": "index/f798f177ba3f8bf5/documents.json",
+          "kind": "active_document",
+          "snapshot_sha256": "bb8b920e1c8eb47f886365a6d896132147364006c2a612bae82ad911120f59d6"
+        }
+      ],
+      "meaning": "same page may support different fields; not an automatic content/validity decision"
+    }
+  ],
+  "scope": "active documents and review/*/sources.json registries; excludes unregistered pending candidates and unknown mirrors",
+  "network_called": false,
+  "model_called": false,
+  "database_access": false
+}

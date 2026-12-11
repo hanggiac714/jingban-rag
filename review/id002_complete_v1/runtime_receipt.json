@@ -1,0 +1,180 @@
+{
+  "active_pointer_unchanged": true,
+  "health_after": {
+    "data_mode": "draft",
+    "knowledge_documents": 17,
+    "knowledge_sections": 136,
+    "loaded_collection": "beijing_guide_pilot_expanded_f798f177ba3f",
+    "model": "qwen-plus",
+    "retrieval_mode": "hybrid",
+    "runtime_identity": {
+      "code_matches_disk": true,
+      "disk_code_sha256": "5a859c6bacf6b59dcb7c61182e48c0fd569e0718bc5b136d77fbf87b0da25095",
+      "schema_version": 1,
+      "startup_code_sha256": "5a859c6bacf6b59dcb7c61182e48c0fd569e0718bc5b136d77fbf87b0da25095"
+    },
+    "session_storage": "mysql",
+    "status": "ok",
+    "vector_model_loaded": false
+  },
+  "health_before": {
+    "data_mode": "draft",
+    "knowledge_documents": 17,
+    "knowledge_sections": 136,
+    "loaded_collection": "beijing_guide_pilot_expanded_f798f177ba3f",
+    "model": "qwen-plus",
+    "retrieval_mode": "hybrid",
+    "runtime_identity": {
+      "code_matches_disk": true,
+      "disk_code_sha256": "5a859c6bacf6b59dcb7c61182e48c0fd569e0718bc5b136d77fbf87b0da25095",
+      "schema_version": 1,
+      "startup_code_sha256": "5a859c6bacf6b59dcb7c61182e48c0fd569e0718bc5b136d77fbf87b0da25095"
+    },
+    "session_storage": "mysql",
+    "status": "ok",
+    "vector_model_loaded": false
+  },
+  "mysql_turn_and_session_equal": true,
+  "production_ready": false,
+  "response": {
+    "answer": "根据目前收录的待核验指南：\n- 工本费依据原文：一、自2018年4月1日起，在全市范围内停征“第二代居民身份证费”(收费编码：171006006)中首次申领居民身份证工本费。\n仅指首次申领工本费，不据此确认寄递等服务费也免费。 [1]",
+    "confirmed_conditions": {
+      "city": "北京市",
+      "hukou": "non_beijing",
+      "matter": "id_initial"
+    },
+    "data_mode": "draft",
+    "evidence_items": [
+      {
+        "evidence": [
+          {
+            "quote": "一、自2018年4月1日起，在全市范围内停征“第二代居民身份证费”(收费编码：171006006)中首次申领居民身份证工本费。",
+            "source_id": "IFEE2018"
+          }
+        ],
+        "text": "工本费依据原文：一、自2018年4月1日起，在全市范围内停征“第二代居民身份证费”(收费编码：171006006)中首次申领居民身份证工本费。\n仅指首次申领工本费，不据此确认寄递等服务费也免费。"
+      }
+    ],
+    "request_id": "5d87f4b5-01fc-42f7-88de-7cdb555c4693",
+    "retrieval_policy": "hybrid",
+    "session_id": "2c6f02de-9e9e-5749-b690-4cc46e3e0c61",
+    "sources": [
+      {
+        "checked_on": "2026-10-27",
+        "citation_number": 1,
+        "doc_id": "IFEE2018",
+        "evidence_lines": [
+          28
+        ],
+        "heading": "北京市首次申领居民身份证工本费，不延伸至寄递等其他服务费用。",
+        "page_date": "2018-05-29",
+        "production_ready": false,
+        "review_state": "field_support",
+        "scope": "北京市首次申领居民身份证工本费，不延伸至寄递等其他服务费用。",
+        "section_id": "IFEE2018:fees",
+        "section_kind": "fees",
+        "snapshot_path": "review/identity/evidence/IFEE2018.txt",
+        "source_id": "IFEE2018",
+        "text": "一、自2018年4月1日起，在全市范围内停征“第二代居民身份证费”(收费编码：171006006)中首次申领居民身份证工本费。",
+        "title": "北京市财政局 北京市发展和改革委员会关于停征首次申领居民身份证工本费有关事项的通知",
+        "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/201905/t20190522_61140.html",
+        "version_id": "90e9ff5e3b723512a8feaaa42a8144d3bd2e34dd476397af076bad66451c00d9"
+      }
+    ],
+    "status": "answer",
+    "telemetry": {
+      "counts_complete": true,
+      "dropped_events": 0,
+      "events": [
+        {
+          "completion_tokens": 61,
+          "model": "qwen-plus",
+          "outcome": "ok",
+          "prompt_tokens": 1761,
+          "repair": false,
+          "seconds": 2.1916495999976178,
+          "stage": "model",
+          "task": "extraction",
+          "total_tokens": 1822,
+          "usage_available": true
+        },
+        {
+          "outcome": "ok",
+          "registry": "identity",
+          "seconds": 0.006816400004026946,
+          "stage": "registry_read"
+        },
+        {
+          "outcome": "ok",
+          "registry": "identity",
+          "seconds": 0.0067636000021593645,
+          "stage": "registry_read"
+        },
+        {
+          "clarification_field": null,
+          "outcome": "ok",
+          "seconds": 0.0,
+          "stage": "decision",
+          "status": "answer"
+        },
+        {
+          "count": 1,
+          "outcome": "ok",
+          "seconds": 0.0,
+          "stage": "reference_evidence"
+        },
+        {
+          "outcome": "ok",
+          "seconds": 2.211018400004832,
+          "stage": "dialogue"
+        }
+      ],
+      "known_token_totals": {
+        "completion_tokens": 61,
+        "prompt_tokens": 1761,
+        "total_tokens": 1822
+      },
+      "model_calls": 1,
+      "model_calls_by_task": {
+        "extraction": 1
+      },
+      "observed_seconds": 2.211049000005005,
+      "paths_attempted": [
+        "scoped_reference"
+      ],
+      "repair_calls": 0,
+      "request_id": "5d87f4b5-01fc-42f7-88de-7cdb555c4693",
+      "schema_version": 1,
+      "scope": "dialogue_before_commit",
+      "stage_seconds": {
+        "decision": 0.0,
+        "dialogue": 2.211018400004832,
+        "model": 2.1916495999976178,
+        "reference_evidence": 0.0,
+        "registry_read": 0.01358000000618631
+      },
+      "stage_seconds_are_additive": false,
+      "started_at_utc": "2026-10-29T14:52:22.152424+00:00",
+      "token_totals_complete": true,
+      "usage_incomplete_calls": 0,
+      "usage_missing_calls": 0
+    },
+    "timings": {
+      "generation_seconds": 9.499999578110874e-06,
+      "retrieval_seconds": 7.399998139590025e-06,
+      "total_seconds": 2.210984700002882,
+      "understanding_seconds": 2.196885299999849
+    },
+    "topic_results": {
+      "fees": {
+        "source_ids": [
+          "IFEE2018"
+        ],
+        "status": "answer"
+      }
+    },
+    "turn_id": "5d87f4b5-01fc-42f7-88de-7cdb555c4693",
+    "unresolved_topics": []
+  },
+  "scope": "one_fee_only_HTTP_request_not_four_question_hybrid_acceptance"
+}

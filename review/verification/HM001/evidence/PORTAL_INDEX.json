@@ -1,0 +1,12 @@
+{
+  "acquisition_method": "web_search_index_excerpt",
+  "checked_on": "2026-10-29",
+  "complete_page": false,
+  "excerpts": [],
+  "live_dynamic_expansion_verified": false,
+  "observation": "搜索索引显示按年龄区分的身份证件及非本市户籍人员材料分支，直接提取未获得同样完整表格；仅作待核查线索，未转为线上必交要求。",
+  "raw_html_available": false,
+  "source_id": "PORTAL_INDEX",
+  "title": "同一港澳事项的搜索索引材料线索",
+  "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110000000000/a3b7e06c-e60a-4251-bcff-d816333aa8f0.html?locationCode=110000000000"
+}

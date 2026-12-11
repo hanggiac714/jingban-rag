@@ -1,0 +1,14 @@
+{
+  "checked": [
+    "ADULT",
+    "MINOR",
+    "FEE-TIME",
+    "PROOF-GAP"
+  ],
+  "general_semantic_accuracy": "not_measured",
+  "independent_review": false,
+  "reviewer": "Codex实现者辅助复核",
+  "scope": "same four development questions after final route fix",
+  "source_bound_output_checked": true,
+  "specific_proof_gap_retained": true
+}

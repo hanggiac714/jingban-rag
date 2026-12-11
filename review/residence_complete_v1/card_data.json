@@ -1,0 +1,259 @@
+{
+  "agent": [
+    {
+      "line": 27,
+      "snapshot_sha256": "bb8b920e1c8eb47f886365a6d896132147364006c2a612bae82ad911120f59d6",
+      "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/blzn/201806/t20180622_1857738.html",
+      "text": "2.委托代办：未满16周岁的未成年人、行动不便的老年人和残疾人等，可以由其监护人、近亲属代为申领《北京市居住证》。",
+      "version_id": "extracted-bb8b920e1c8eb47f"
+    },
+    {
+      "line": 76,
+      "snapshot_sha256": "bb8b920e1c8eb47f886365a6d896132147364006c2a612bae82ad911120f59d6",
+      "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/blzn/201806/t20180622_1857738.html",
+      "text": "(1)代办人的居民身份证或居民户口簿或原籍公安机关出具的身份证明；",
+      "version_id": "extracted-bb8b920e1c8eb47f"
+    },
+    {
+      "line": 78,
+      "snapshot_sha256": "bb8b920e1c8eb47f886365a6d896132147364006c2a612bae82ad911120f59d6",
+      "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/blzn/201806/t20180622_1857738.html",
+      "text": "(2)医学出生证明、居民户口簿、结婚证等能够证明存在监护、亲属关系的证明；",
+      "version_id": "extracted-bb8b920e1c8eb47f"
+    },
+    {
+      "line": 80,
+      "snapshot_sha256": "bb8b920e1c8eb47f886365a6d896132147364006c2a612bae82ad911120f59d6",
+      "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/blzn/201806/t20180622_1857738.html",
+      "text": "(3)书面委托书(未满16周岁未成年人除外)。",
+      "version_id": "extracted-bb8b920e1c8eb47f"
+    }
+  ],
+  "closing": [
+    {
+      "line": 90,
+      "snapshot_sha256": "bb8b920e1c8eb47f886365a6d896132147364006c2a612bae82ad911120f59d6",
+      "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/blzn/201806/t20180622_1857738.html",
+      "text": "审核通过的，8个工作日内在线制作《居住证》。",
+      "version_id": "extracted-bb8b920e1c8eb47f"
+    },
+    {
+      "line": 94,
+      "snapshot_sha256": "bb8b920e1c8eb47f886365a6d896132147364006c2a612bae82ad911120f59d6",
+      "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/blzn/201806/t20180622_1857738.html",
+      "text": "申请人可通过“京通”小程序查看电子居住证。",
+      "version_id": "extracted-bb8b920e1c8eb47f"
+    },
+    {
+      "line": 98,
+      "snapshot_sha256": "bb8b920e1c8eb47f886365a6d896132147364006c2a612bae82ad911120f59d6",
+      "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/blzn/201806/t20180622_1857738.html",
+      "text": "自签发或签注之日起1年内有效。",
+      "version_id": "extracted-bb8b920e1c8eb47f"
+    },
+    {
+      "line": 102,
+      "snapshot_sha256": "bb8b920e1c8eb47f886365a6d896132147364006c2a612bae82ad911120f59d6",
+      "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/blzn/201806/t20180622_1857738.html",
+      "text": "不收费。",
+      "version_id": "extracted-bb8b920e1c8eb47f"
+    }
+  ],
+  "common": [
+    {
+      "line": 34,
+      "snapshot_sha256": "bb8b920e1c8eb47f886365a6d896132147364006c2a612bae82ad911120f59d6",
+      "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/blzn/201806/t20180622_1857738.html",
+      "text": "本人居民身份证或居民户口簿或原籍公安机关出具的身份证明。",
+      "version_id": "extracted-bb8b920e1c8eb47f"
+    }
+  ],
+  "eligibility": [
+    {
+      "line": 17,
+      "snapshot_sha256": "bb8b920e1c8eb47f886365a6d896132147364006c2a612bae82ad911120f59d6",
+      "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/blzn/201806/t20180622_1857738.html",
+      "text": "1.来京人员在京居住6个月以上，并符合在京有合法稳定就业、合法稳定住所、连续就读条件之一，可向所在居住地公安派出所申领《北京市居住证》。",
+      "version_id": "extracted-bb8b920e1c8eb47f"
+    },
+    {
+      "line": 19,
+      "snapshot_sha256": "bb8b920e1c8eb47f886365a6d896132147364006c2a612bae82ad911120f59d6",
+      "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/blzn/201806/t20180622_1857738.html",
+      "text": "2.申请人的《北京市居住登记卡》有效期已满5个月且不到7个月，同时符合“在京有合法稳定就业、合法稳定住所、连续就读”条件之一的，可申请办理《北京市居住登记卡》换领《北京市居住证》。",
+      "version_id": "extracted-bb8b920e1c8eb47f"
+    },
+    {
+      "line": 21,
+      "snapshot_sha256": "bb8b920e1c8eb47f886365a6d896132147364006c2a612bae82ad911120f59d6",
+      "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/blzn/201806/t20180622_1857738.html",
+      "text": "注：外国人、港澳台居民和华侨的服务管理，按照国家有关规定执行。",
+      "version_id": "extracted-bb8b920e1c8eb47f"
+    }
+  ],
+  "limitations": [
+    "来自已保存的官方提取快照；本轮重新联网可读，不等于原始HTML下载成功。",
+    "网页工具显示已归档图片标记；当前适用性与实际归档显示仍需核验。",
+    "本页是资料阅读演示，不会判断个人办证资格或写入聊天、数据库。",
+    "没有补全逐屏网办规则、特殊人员全部情形或完整线下流程。"
+  ],
+  "offline": [
+    {
+      "line": 72,
+      "snapshot_sha256": "bb8b920e1c8eb47f886365a6d896132147364006c2a612bae82ad911120f59d6",
+      "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/blzn/201806/t20180622_1857738.html",
+      "text": "如线下办理，需携带本人近期1寸白底正面免冠彩色证件照片1张。",
+      "version_id": "extracted-bb8b920e1c8eb47f"
+    },
+    {
+      "line": 86,
+      "snapshot_sha256": "bb8b920e1c8eb47f886365a6d896132147364006c2a612bae82ad911120f59d6",
+      "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/blzn/201806/t20180622_1857738.html",
+      "text": "2.针对日常不使用智能手机，或不方便申领电子证照人员，我市居住证办理窗口将继续受理证卡申领手续。",
+      "version_id": "extracted-bb8b920e1c8eb47f"
+    }
+  ],
+  "online": [
+    {
+      "line": 28,
+      "snapshot_sha256": "bb8b920e1c8eb47f886365a6d896132147364006c2a612bae82ad911120f59d6",
+      "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/blzn/201806/t20180622_1857738.html",
+      "text": "注：网上申请只接受本人持二代身份证办理，不能代办。",
+      "version_id": "extracted-bb8b920e1c8eb47f"
+    },
+    {
+      "line": 36,
+      "snapshot_sha256": "bb8b920e1c8eb47f886365a6d896132147364006c2a612bae82ad911120f59d6",
+      "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/blzn/201806/t20180622_1857738.html",
+      "text": "注：网上申请居住证，需本人的二代居民身份证。",
+      "version_id": "extracted-bb8b920e1c8eb47f"
+    },
+    {
+      "line": 84,
+      "snapshot_sha256": "bb8b920e1c8eb47f886365a6d896132147364006c2a612bae82ad911120f59d6",
+      "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/blzn/201806/t20180622_1857738.html",
+      "text": "1.通过“北京市居住证”微信公众号、“京通”小程序申请电子居住证。",
+      "version_id": "extracted-bb8b920e1c8eb47f"
+    },
+    {
+      "line": 117,
+      "snapshot_sha256": "bb8b920e1c8eb47f886365a6d896132147364006c2a612bae82ad911120f59d6",
+      "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/blzn/201806/t20180622_1857738.html",
+      "text": "4.在网上申请办理居住证时，在选择“居住时间证明类型”时，如果您选择了“在京连续6个月缴纳社保(含三险：工伤、失业、养老)“作为时间证明，后台会自动判断您是否符合条件，无须再拍照或上传连续6个月缴纳社保的凭证。",
+      "version_id": "extracted-bb8b920e1c8eb47f"
+    }
+  ],
+  "paths": [
+    {
+      "evidence": [
+        {
+          "line": 46,
+          "snapshot_sha256": "bb8b920e1c8eb47f886365a6d896132147364006c2a612bae82ad911120f59d6",
+          "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/blzn/201806/t20180622_1857738.html",
+          "text": "(1)若以《北京市居住登记卡》作为居住时间证明：",
+          "version_id": "extracted-bb8b920e1c8eb47f"
+        },
+        {
+          "line": 54,
+          "snapshot_sha256": "bb8b920e1c8eb47f886365a6d896132147364006c2a612bae82ad911120f59d6",
+          "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/blzn/201806/t20180622_1857738.html",
+          "text": "②选择合法稳定住所的，即提供下列任一形式材料：",
+          "version_id": "extracted-bb8b920e1c8eb47f"
+        },
+        {
+          "line": 57,
+          "snapshot_sha256": "bb8b920e1c8eb47f886365a6d896132147364006c2a612bae82ad911120f59d6",
+          "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/blzn/201806/t20180622_1857738.html",
+          "text": "b.租住房屋的：租住居民户房屋的，提供《房屋所有权证》或《不动产权证书》或商品房买卖网签合同的原件或复印件，以及尚有6个月以上租期且记载有房屋详细地址，出租人和承租人双方姓名、居民身份证号码、联系方式、租赁期限的房屋租赁合同或协议；租住农村宅基地房屋的，提供房屋所有人《居民户口簿》首页和本人页复印件，以及尚有6个月以上租期且记载有房屋详细地址，出租人和承租人双方姓名、居民身份证号码、联系方式、租赁期限的房屋租赁合同或协议；",
+          "version_id": "extracted-bb8b920e1c8eb47f"
+        }
+      ],
+      "id": "card_rental",
+      "label": "居住登记卡＋合法稳定住所（租房）",
+      "scope": "先核对登记卡时间条件，再看租住居民户或农村宅基地房屋的不同材料。不是租赁合同单独足够。"
+    },
+    {
+      "evidence": [
+        {
+          "line": 46,
+          "snapshot_sha256": "bb8b920e1c8eb47f886365a6d896132147364006c2a612bae82ad911120f59d6",
+          "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/blzn/201806/t20180622_1857738.html",
+          "text": "(1)若以《北京市居住登记卡》作为居住时间证明：",
+          "version_id": "extracted-bb8b920e1c8eb47f"
+        },
+        {
+          "line": 48,
+          "snapshot_sha256": "bb8b920e1c8eb47f886365a6d896132147364006c2a612bae82ad911120f59d6",
+          "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/blzn/201806/t20180622_1857738.html",
+          "text": "①选择合法稳定就业的，即提供下列任一形式材料：",
+          "version_id": "extracted-bb8b920e1c8eb47f"
+        },
+        {
+          "line": 50,
+          "snapshot_sha256": "bb8b920e1c8eb47f886365a6d896132147364006c2a612bae82ad911120f59d6",
+          "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/blzn/201806/t20180622_1857738.html",
+          "text": "a.加盖在京用人单位公章且有6个月以上尚未履行期限的劳动合同或聘用合同或劳动关系证明；",
+          "version_id": "extracted-bb8b920e1c8eb47f"
+        },
+        {
+          "line": 52,
+          "snapshot_sha256": "bb8b920e1c8eb47f886365a6d896132147364006c2a612bae82ad911120f59d6",
+          "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/blzn/201806/t20180622_1857738.html",
+          "text": "b.由本市工商管理部门核发的距经营期限届满不少于6个月的营业执照；",
+          "version_id": "extracted-bb8b920e1c8eb47f"
+        },
+        {
+          "line": 67,
+          "snapshot_sha256": "bb8b920e1c8eb47f886365a6d896132147364006c2a612bae82ad911120f59d6",
+          "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/blzn/201806/t20180622_1857738.html",
+          "text": "注：办理人选择合法稳定就业或连续就读，若现住地址与《北京市居住登记卡》不一致，还须提供与所填现住地址一致的在京住所证明。",
+          "version_id": "extracted-bb8b920e1c8eb47f"
+        }
+      ],
+      "id": "card_employment",
+      "label": "居住登记卡＋合法稳定就业",
+      "scope": "合同/劳动关系证明与营业执照为任一形式，不是全部都要交。现住地址与登记卡不一致时，另看住所证明。"
+    },
+    {
+      "evidence": [
+        {
+          "line": 68,
+          "snapshot_sha256": "bb8b920e1c8eb47f886365a6d896132147364006c2a612bae82ad911120f59d6",
+          "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/blzn/201806/t20180622_1857738.html",
+          "text": "(2)若以纳税凭证或社保凭证或有效的工作居住证作为居住时间证明的，可按合法稳定就业申领居住证，纳税凭证或社保凭证或有效的工作居住证亦可作为合法稳定就业证明，办理人还需提供在京住所证明。",
+          "version_id": "extracted-bb8b920e1c8eb47f"
+        }
+      ],
+      "id": "social",
+      "label": "社保／纳税／工作居住证作为时间证明",
+      "scope": "按指南该分支可兼作合法稳定就业证明，同时还需在京住所证明；不能理解为只交社保即可。具体住所情形需另核对。"
+    }
+  ],
+  "production_ready": false,
+  "reviewed_on": "2026-10-30",
+  "source": {
+    "archive_status": "unverified",
+    "page_date": "2025-11-04",
+    "raw_html_available": false,
+    "sha256": "bb8b920e1c8eb47f886365a6d896132147364006c2a612bae82ad911120f59d6",
+    "snapshot_path": "evidence/BJ001.txt",
+    "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/blzn/201806/t20180622_1857738.html"
+  },
+  "time_proofs": [
+    {
+      "line": 40,
+      "snapshot_sha256": "bb8b920e1c8eb47f886365a6d896132147364006c2a612bae82ad911120f59d6",
+      "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/blzn/201806/t20180622_1857738.html",
+      "text": "有效期已满5个月且不到7个月的《北京市居住登记卡》，或在京连续缴纳6个月纳税凭证或社保凭证，或有效的《工作居住证》。",
+      "version_id": "extracted-bb8b920e1c8eb47f"
+    },
+    {
+      "line": 42,
+      "snapshot_sha256": "bb8b920e1c8eb47f886365a6d896132147364006c2a612bae82ad911120f59d6",
+      "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/blzn/201806/t20180622_1857738.html",
+      "text": "注：连续缴纳6个月的起止时间是指，申领当月的上上月前推连续缴纳6个月。",
+      "version_id": "extracted-bb8b920e1c8eb47f"
+    }
+  ],
+  "title": "北京居住证申领 · 按条件查看资料"
+}

@@ -1,0 +1,2347 @@
+{
+  "completed_cases": 9,
+  "freeze_sha256": "a40903db3353bb2887a99adf7d15b614b248d0ed2616190eb7fca57c5d5d5d8c",
+  "health": {
+    "data_mode": "draft",
+    "knowledge_documents": 17,
+    "knowledge_sections": 136,
+    "loaded_collection": "beijing_guide_pilot_expanded_f798f177ba3f",
+    "model": "qwen-plus",
+    "retrieval_mode": "hybrid",
+    "session_storage": "mysql",
+    "status": "ok",
+    "vector_model_loaded": true
+  },
+  "independent_evaluation": false,
+  "inputs_unchanged": true,
+  "model_configuration_scope": "health model name and frozen client code; provider internals not pinned",
+  "planned_turns": 12,
+  "records": [
+    {
+      "category": "identity_fee",
+      "id": "DIA-001",
+      "turns": [
+        {
+          "http_status": 200,
+          "http_wall_seconds": 8.951971700007562,
+          "payload": {
+            "message": "我户口是北京的，身份证被弄坏了得换一张，工本费按什么标准收？",
+            "request_id": "8826aae1-5772-4faa-abb1-2772bbefc190"
+          },
+          "response": {
+            "answer": "根据目前收录的待核验指南：\n- 身份证损坏换领，工本费为每证40元。 [1]",
+            "confirmed_conditions": {
+              "city": "北京市",
+              "hukou": "beijing",
+              "matter": "id_renewal",
+              "renewal_reason": "damaged"
+            },
+            "data_mode": "draft",
+            "evidence_items": [
+              {
+                "evidence": [
+                  {
+                    "passage_id": "P1",
+                    "quote": "损坏换领每证40元、其他原因换领证件每证20元。",
+                    "source_id": "S1"
+                  }
+                ],
+                "text": "身份证损坏换领，工本费为每证40元。"
+              }
+            ],
+            "request_id": "8826aae1-5772-4faa-abb1-2772bbefc190",
+            "retrieval_policy": "hybrid",
+            "session_id": "af0b6f9f-9a18-58c0-8867-d03e6734460c",
+            "sources": [
+              {
+                "citation_number": 1,
+                "doc_id": "ID003",
+                "evidence_lines": [
+                  48
+                ],
+                "heading": "办理费用：",
+                "page_date": "2025-03-03",
+                "review_state": "draft",
+                "section_id": "ID003:fees",
+                "section_kind": "fees",
+                "snapshot_path": "candidates/identity/evidence/ID003.txt",
+                "source_id": "S1",
+                "text": "损坏换领每证40元、其他原因换领证件每证20元。",
+                "title": "公民换领居民身份证（京籍）",
+                "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/sfz/blzn/201806/t20180622_1857526.html",
+                "version_id": "extracted-53cdc8f43e460a51"
+              }
+            ],
+            "status": "answer",
+            "telemetry": {
+              "counts_complete": true,
+              "dropped_events": 0,
+              "events": [
+                {
+                  "completion_tokens": 89,
+                  "model": "qwen-plus",
+                  "outcome": "ok",
+                  "prompt_tokens": 1619,
+                  "repair": false,
+                  "seconds": 2.480867999998736,
+                  "stage": "model",
+                  "task": "extraction",
+                  "total_tokens": 1708,
+                  "usage_available": true
+                },
+                {
+                  "cached": true,
+                  "outcome": "ok",
+                  "seconds": 8.739999611862004e-05,
+                  "stage": "embedding_model_load"
+                },
+                {
+                  "outcome": "ok",
+                  "seconds": 0.9218783999967854,
+                  "stage": "query_encoding"
+                },
+                {
+                  "count": 6,
+                  "doc_id": "ID003",
+                  "outcome": "ok",
+                  "seconds": 0.3401910999964457,
+                  "stage": "hybrid_search"
+                },
+                {
+                  "doc_id": "ID003",
+                  "kinds": [
+                    "fees"
+                  ],
+                  "outcome": "ok",
+                  "policy": "hybrid",
+                  "seconds": 1.2646849999873666,
+                  "stage": "retrieval"
+                },
+                {
+                  "outcome": "ok",
+                  "registry": "identity",
+                  "seconds": 0.02695769999991171,
+                  "stage": "registry_read"
+                },
+                {
+                  "completion_tokens": 39,
+                  "model": "qwen-plus",
+                  "outcome": "ok",
+                  "prompt_tokens": 1093,
+                  "repair": false,
+                  "seconds": 2.3979415000067092,
+                  "stage": "model",
+                  "task": "generation",
+                  "total_tokens": 1132,
+                  "usage_available": true
+                },
+                {
+                  "clarification_field": null,
+                  "outcome": "ok",
+                  "seconds": 0.0,
+                  "stage": "decision",
+                  "status": "answer"
+                },
+                {
+                  "outcome": "ok",
+                  "seconds": 6.177305100005469,
+                  "stage": "dialogue"
+                }
+              ],
+              "known_token_totals": {
+                "completion_tokens": 128,
+                "prompt_tokens": 2712,
+                "total_tokens": 2840
+              },
+              "model_calls": 2,
+              "model_calls_by_task": {
+                "extraction": 1,
+                "generation": 1
+              },
+              "observed_seconds": 6.177758100006031,
+              "paths_attempted": [
+                "hybrid"
+              ],
+              "repair_calls": 0,
+              "request_id": "8826aae1-5772-4faa-abb1-2772bbefc190",
+              "schema_version": 1,
+              "scope": "dialogue_before_commit",
+              "stage_seconds": {
+                "decision": 0.0,
+                "dialogue": 6.177305100005469,
+                "embedding_model_load": 8.739999611862004e-05,
+                "hybrid_search": 0.3401910999964457,
+                "model": 4.878809500005445,
+                "query_encoding": 0.9218783999967854,
+                "registry_read": 0.02695769999991171,
+                "retrieval": 1.2646849999873666
+              },
+              "stage_seconds_are_additive": false,
+              "started_at_utc": "2026-10-28T08:51:19.320171+00:00",
+              "token_totals_complete": true,
+              "usage_incomplete_calls": 0,
+              "usage_missing_calls": 0
+            },
+            "timings": {
+              "generation_seconds": 2.3981227000040235,
+              "retrieval_seconds": 1.2919091999938246,
+              "total_seconds": 6.177241099998355,
+              "understanding_seconds": 2.487020999993547
+            },
+            "turn_id": "8826aae1-5772-4faa-abb1-2772bbefc190"
+          },
+          "score": {
+            "checks": {
+              "evidence_groups": true,
+              "facts": true,
+              "forbidden_sections": true,
+              "nonempty_claim_evidence": true,
+              "quote_bindings": true,
+              "source_versions": true,
+              "status": true,
+              "unique_source_ids": true,
+              "unresolved_topics": true
+            },
+            "evidence_groups_covered": 1,
+            "evidence_groups_required": 1,
+            "literal_probes": {
+              "40": true
+            },
+            "quote_bindings": 1,
+            "semantic_review": "pending",
+            "structural_passed": true,
+            "valid_quote_bindings": 1
+          }
+        }
+      ]
+    },
+    {
+      "category": "identity_nonlocal",
+      "id": "DIA-002",
+      "turns": [
+        {
+          "http_status": 200,
+          "http_wall_seconds": 7.1604521999979625,
+          "payload": {
+            "message": "河北户籍的人在北京把身份证弄丢了，补领这一张要付多少工本费？",
+            "request_id": "3f7e2aad-8bc5-4a49-b4f6-c9ecad592d6c"
+          },
+          "response": {
+            "answer": "根据目前收录的待核验指南：\n- 补领身份证工本费为每证40元。 [1]",
+            "confirmed_conditions": {
+              "city": "北京市",
+              "hukou": "non_beijing",
+              "matter": "id_replacement"
+            },
+            "data_mode": "draft",
+            "evidence_items": [
+              {
+                "evidence": [
+                  {
+                    "passage_id": "P1",
+                    "quote": "每证40元。",
+                    "source_id": "S1"
+                  }
+                ],
+                "text": "补领身份证工本费为每证40元。"
+              }
+            ],
+            "request_id": "3f7e2aad-8bc5-4a49-b4f6-c9ecad592d6c",
+            "retrieval_policy": "hybrid",
+            "session_id": "8c787469-5acf-54e9-b2a8-aa0dad48f3ba",
+            "sources": [
+              {
+                "citation_number": 1,
+                "doc_id": "ID006",
+                "evidence_lines": [
+                  50
+                ],
+                "heading": "办理费用：",
+                "page_date": "2025-03-03",
+                "review_state": "draft",
+                "section_id": "ID006:fees",
+                "section_kind": "fees",
+                "snapshot_path": "candidates/identity/evidence/ID006.txt",
+                "source_id": "S1",
+                "text": "每证40元。",
+                "title": "公民补领居民身份证（非京籍）",
+                "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/sfz/blzn/201806/t20180622_1857523.html",
+                "version_id": "extracted-3c8725bc69507720"
+              }
+            ],
+            "status": "answer",
+            "telemetry": {
+              "counts_complete": true,
+              "dropped_events": 0,
+              "events": [
+                {
+                  "completion_tokens": 64,
+                  "model": "qwen-plus",
+                  "outcome": "ok",
+                  "prompt_tokens": 1617,
+                  "repair": false,
+                  "seconds": 1.8516009000013585,
+                  "stage": "model",
+                  "task": "extraction",
+                  "total_tokens": 1681,
+                  "usage_available": true
+                },
+                {
+                  "cached": true,
+                  "outcome": "ok",
+                  "seconds": 2.1000014385208488e-06,
+                  "stage": "embedding_model_load"
+                },
+                {
+                  "outcome": "ok",
+                  "seconds": 1.0332638999971095,
+                  "stage": "query_encoding"
+                },
+                {
+                  "count": 6,
+                  "doc_id": "ID006",
+                  "outcome": "ok",
+                  "seconds": 0.38266059999295976,
+                  "stage": "hybrid_search"
+                },
+                {
+                  "doc_id": "ID006",
+                  "kinds": [
+                    "fees"
+                  ],
+                  "outcome": "ok",
+                  "policy": "hybrid",
+                  "seconds": 1.4170107999962056,
+                  "stage": "retrieval"
+                },
+                {
+                  "outcome": "ok",
+                  "registry": "identity",
+                  "seconds": 0.017329200010863133,
+                  "stage": "registry_read"
+                },
+                {
+                  "completion_tokens": 37,
+                  "model": "qwen-plus",
+                  "outcome": "ok",
+                  "prompt_tokens": 1052,
+                  "repair": false,
+                  "seconds": 1.1553681000077631,
+                  "stage": "model",
+                  "task": "generation",
+                  "total_tokens": 1089,
+                  "usage_available": true
+                },
+                {
+                  "clarification_field": null,
+                  "outcome": "ok",
+                  "seconds": 0.0,
+                  "stage": "decision",
+                  "status": "answer"
+                },
+                {
+                  "outcome": "ok",
+                  "seconds": 4.442044299998088,
+                  "stage": "dialogue"
+                }
+              ],
+              "known_token_totals": {
+                "completion_tokens": 101,
+                "prompt_tokens": 2669,
+                "total_tokens": 2770
+              },
+              "model_calls": 2,
+              "model_calls_by_task": {
+                "extraction": 1,
+                "generation": 1
+              },
+              "observed_seconds": 4.442092899989802,
+              "paths_attempted": [
+                "hybrid"
+              ],
+              "repair_calls": 0,
+              "request_id": "3f7e2aad-8bc5-4a49-b4f6-c9ecad592d6c",
+              "schema_version": 1,
+              "scope": "dialogue_before_commit",
+              "stage_seconds": {
+                "decision": 0.0,
+                "dialogue": 4.442044299998088,
+                "embedding_model_load": 2.1000014385208488e-06,
+                "hybrid_search": 0.38266059999295976,
+                "model": 3.006969000009122,
+                "query_encoding": 1.0332638999971095,
+                "registry_read": 0.017329200010863133,
+                "retrieval": 1.4170107999962056
+              },
+              "stage_seconds_are_additive": false,
+              "started_at_utc": "2026-10-28T08:51:28.235721+00:00",
+              "token_totals_complete": true,
+              "usage_incomplete_calls": 0,
+              "usage_missing_calls": 0
+            },
+            "timings": {
+              "generation_seconds": 1.155526100003044,
+              "retrieval_seconds": 1.434527999997954,
+              "total_seconds": 4.442012999992585,
+              "understanding_seconds": 1.851850099992589
+            },
+            "turn_id": "3f7e2aad-8bc5-4a49-b4f6-c9ecad592d6c"
+          },
+          "score": {
+            "checks": {
+              "evidence_groups": true,
+              "facts": true,
+              "forbidden_sections": true,
+              "nonempty_claim_evidence": true,
+              "quote_bindings": true,
+              "source_versions": true,
+              "status": true,
+              "unique_source_ids": true,
+              "unresolved_topics": true
+            },
+            "evidence_groups_covered": 1,
+            "evidence_groups_required": 1,
+            "literal_probes": {
+              "40": true
+            },
+            "quote_bindings": 1,
+            "semantic_review": "pending",
+            "structural_passed": true,
+            "valid_quote_bindings": 1
+          }
+        }
+      ]
+    },
+    {
+      "category": "passport_clarify",
+      "id": "DIA-003",
+      "turns": [
+        {
+          "http_status": 200,
+          "http_wall_seconds": 4.168915100002778,
+          "payload": {
+            "message": "我在北京要首次办普通护照，想了解申请材料。",
+            "request_id": "0bb5148e-2554-4e51-9e8d-8bd5a98bbcc5"
+          },
+          "response": {
+            "answer": "这次证件申请人是否未满16周岁？",
+            "clarification_field": "age_under16",
+            "confirmed_conditions": {
+              "city": "北京市",
+              "matter": "passport_initial"
+            },
+            "data_mode": "draft",
+            "request_id": "0bb5148e-2554-4e51-9e8d-8bd5a98bbcc5",
+            "retrieval_policy": "hybrid",
+            "session_id": "8626f69b-99be-5bcf-82ec-63a73878a773",
+            "sources": [],
+            "status": "clarify",
+            "telemetry": {
+              "counts_complete": true,
+              "dropped_events": 0,
+              "events": [
+                {
+                  "completion_tokens": 44,
+                  "model": "qwen-plus",
+                  "outcome": "ok",
+                  "prompt_tokens": 1610,
+                  "repair": false,
+                  "seconds": 1.4038148999970872,
+                  "stage": "model",
+                  "task": "extraction",
+                  "total_tokens": 1654,
+                  "usage_available": true
+                },
+                {
+                  "clarification_field": "age_under16",
+                  "outcome": "ok",
+                  "seconds": 0.0,
+                  "stage": "decision",
+                  "status": "clarify"
+                },
+                {
+                  "outcome": "ok",
+                  "seconds": 1.4068468999903416,
+                  "stage": "dialogue"
+                }
+              ],
+              "known_token_totals": {
+                "completion_tokens": 44,
+                "prompt_tokens": 1610,
+                "total_tokens": 1654
+              },
+              "model_calls": 1,
+              "model_calls_by_task": {
+                "extraction": 1
+              },
+              "observed_seconds": 1.4068961000011768,
+              "paths_attempted": [],
+              "repair_calls": 0,
+              "request_id": "0bb5148e-2554-4e51-9e8d-8bd5a98bbcc5",
+              "schema_version": 1,
+              "scope": "dialogue_before_commit",
+              "stage_seconds": {
+                "decision": 0.0,
+                "dialogue": 1.4068468999903416,
+                "model": 1.4038148999970872
+              },
+              "stage_seconds_are_additive": false,
+              "started_at_utc": "2026-10-28T08:51:35.447879+00:00",
+              "token_totals_complete": true,
+              "usage_incomplete_calls": 0,
+              "usage_missing_calls": 0
+            },
+            "timings": {
+              "total_seconds": 1.40682519999973,
+              "understanding_seconds": 1.406529200001387
+            },
+            "turn_id": "0bb5148e-2554-4e51-9e8d-8bd5a98bbcc5"
+          },
+          "score": {
+            "checks": {
+              "clarification": true,
+              "evidence_groups": true,
+              "facts": true,
+              "forbidden_sections": true,
+              "no_sources": true,
+              "quote_bindings": true,
+              "source_versions": true,
+              "status": true,
+              "unique_source_ids": true,
+              "unresolved_topics": true
+            },
+            "evidence_groups_covered": 0,
+            "evidence_groups_required": 0,
+            "literal_probes": {},
+            "quote_bindings": 0,
+            "semantic_review": "pending",
+            "structural_passed": true,
+            "valid_quote_bindings": 0
+          }
+        },
+        {
+          "http_status": 200,
+          "http_wall_seconds": 2.9201338999992004,
+          "payload": {
+            "message": "已经满十八岁了",
+            "request_id": "aaecef37-5f70-481a-9196-89c78b520cfd",
+            "session_id": "8626f69b-99be-5bcf-82ec-63a73878a773"
+          },
+          "response": {
+            "answer": "申请人属于普通内地居民、登记备案的国家工作人员、现役军人，还是定居国外短期回国人员？",
+            "clarification_field": "applicant_group",
+            "confirmed_conditions": {
+              "age_under16": false,
+              "city": "北京市",
+              "matter": "passport_initial"
+            },
+            "data_mode": "draft",
+            "request_id": "aaecef37-5f70-481a-9196-89c78b520cfd",
+            "retrieval_policy": "hybrid",
+            "session_id": "8626f69b-99be-5bcf-82ec-63a73878a773",
+            "sources": [],
+            "status": "clarify",
+            "telemetry": {
+              "counts_complete": true,
+              "dropped_events": 0,
+              "events": [
+                {
+                  "completion_tokens": 35,
+                  "model": "qwen-plus",
+                  "outcome": "ok",
+                  "prompt_tokens": 1663,
+                  "repair": false,
+                  "seconds": 1.2069584999990184,
+                  "stage": "model",
+                  "task": "extraction",
+                  "total_tokens": 1698,
+                  "usage_available": true
+                },
+                {
+                  "clarification_field": "applicant_group",
+                  "outcome": "ok",
+                  "seconds": 0.0,
+                  "stage": "decision",
+                  "status": "clarify"
+                },
+                {
+                  "outcome": "ok",
+                  "seconds": 1.2075860999902943,
+                  "stage": "dialogue"
+                }
+              ],
+              "known_token_totals": {
+                "completion_tokens": 35,
+                "prompt_tokens": 1663,
+                "total_tokens": 1698
+              },
+              "model_calls": 1,
+              "model_calls_by_task": {
+                "extraction": 1
+              },
+              "observed_seconds": 1.2076428000000303,
+              "paths_attempted": [],
+              "repair_calls": 0,
+              "request_id": "aaecef37-5f70-481a-9196-89c78b520cfd",
+              "schema_version": 1,
+              "scope": "dialogue_before_commit",
+              "stage_seconds": {
+                "decision": 0.0,
+                "dialogue": 1.2075860999902943,
+                "model": 1.2069584999990184
+              },
+              "stage_seconds_are_additive": false,
+              "started_at_utc": "2026-10-28T08:51:38.542286+00:00",
+              "token_totals_complete": true,
+              "usage_incomplete_calls": 0,
+              "usage_missing_calls": 0
+            },
+            "timings": {
+              "total_seconds": 1.2075662999995984,
+              "understanding_seconds": 1.2074931000097422
+            },
+            "turn_id": "aaecef37-5f70-481a-9196-89c78b520cfd"
+          },
+          "score": {
+            "checks": {
+              "clarification": true,
+              "evidence_groups": true,
+              "facts": true,
+              "forbidden_sections": true,
+              "no_sources": true,
+              "quote_bindings": true,
+              "source_versions": true,
+              "status": true,
+              "unique_source_ids": true,
+              "unresolved_topics": true
+            },
+            "evidence_groups_covered": 0,
+            "evidence_groups_required": 0,
+            "literal_probes": {},
+            "quote_bindings": 0,
+            "semantic_review": "pending",
+            "structural_passed": true,
+            "valid_quote_bindings": 0
+          }
+        },
+        {
+          "http_status": 200,
+          "http_wall_seconds": 9.709825099998852,
+          "payload": {
+            "message": "我是普通内地居民，不属于备案人员",
+            "request_id": "8f045266-2ef9-4209-80ac-9ce1cdec03e5",
+            "session_id": "8626f69b-99be-5bcf-82ec-63a73878a773"
+          },
+          "response": {
+            "answer": "根据目前收录的待核验指南：\n- 需提交符合《出入境证件相片照相指引》标准的照片。 [1]\n- 需填写并提交《中国公民出入境证件申请表》。 [1]\n- 需提交本人居民身份证；如身份证正在领取、换领或补领中，可提交临时居民身份证。 [1]\n- 按省级公安机关出入境管理机构报经国家移民管理局批准，可能需提交其他材料，具体以现场或系统提示为准。 [1]",
+            "confirmed_conditions": {
+              "age_under16": false,
+              "applicant_group": "ordinary",
+              "city": "北京市",
+              "matter": "passport_initial"
+            },
+            "data_mode": "draft",
+            "evidence_items": [
+              {
+                "evidence": [
+                  {
+                    "passage_id": "P1",
+                    "quote": "（一）符合《出入境证件相片照相指引》标准的照片；",
+                    "source_id": "S1"
+                  }
+                ],
+                "text": "需提交符合《出入境证件相片照相指引》标准的照片。"
+              },
+              {
+                "evidence": [
+                  {
+                    "passage_id": "P2",
+                    "quote": "（二）中国公民出入境证件申请表；",
+                    "source_id": "S1"
+                  }
+                ],
+                "text": "需填写并提交《中国公民出入境证件申请表》。"
+              },
+              {
+                "evidence": [
+                  {
+                    "passage_id": "P3",
+                    "quote": "（三）居民身份证；在居民身份证领取、换领、补领期间，可以提交临时居民身份证；",
+                    "source_id": "S1"
+                  }
+                ],
+                "text": "需提交本人居民身份证；如身份证正在领取、换领或补领中，可提交临时居民身份证。"
+              },
+              {
+                "evidence": [
+                  {
+                    "passage_id": "P4",
+                    "quote": "（四）省级公安机关出入境管理机构报经国家移民管理局批准的其他材料。",
+                    "source_id": "S1"
+                  }
+                ],
+                "text": "按省级公安机关出入境管理机构报经国家移民管理局批准，可能需提交其他材料，具体以现场或系统提示为准。"
+              }
+            ],
+            "request_id": "8f045266-2ef9-4209-80ac-9ce1cdec03e5",
+            "retrieval_policy": "hybrid",
+            "session_id": "8626f69b-99be-5bcf-82ec-63a73878a773",
+            "sources": [
+              {
+                "citation_number": 1,
+                "doc_id": "PP001",
+                "evidence_lines": [
+                  19,
+                  21,
+                  23,
+                  25,
+                  26,
+                  28,
+                  30,
+                  32,
+                  34,
+                  36
+                ],
+                "heading": "办理材料",
+                "page_date": "2025-11-24",
+                "review_state": "draft",
+                "section_id": "PP001:materials",
+                "section_kind": "materials",
+                "snapshot_path": "candidates/outbound/evidence/PP001.txt",
+                "source_id": "S1",
+                "text": "（一）符合《出入境证件相片照相指引》标准的照片；\n（二）中国公民出入境证件申请表；\n（三）居民身份证；在居民身份证领取、换领、补领期间，可以提交临时居民身份证；\n（四）省级公安机关出入境管理机构报经国家移民管理局批准的其他材料。\n（五）未满十六周岁的，由其监护人陪同，除提交上述申请材料外，还应提交监护证明（如出生证明、户口簿等），以及监护人的居民身份证或者护照等身份证明及复印件；监护人无法陪同的，可以委托他人陪同，但还应当提交监护人委托书，以及陪同人的居民身份证或者护照等身份证明。\n（六）登记备案的国家工作人员的除提交（一）、（二）、（三）、（四）项的申请材料外，还应提交本人所属工作单位或者上级主管单位按照人事管理权限审批后出具的同意办理普通护照的意见；\n（七）现役军人除其提交第（一）、（二）项的申请材料外、还应提交本人的身份证明（如身份证、军官证等）及复印件，以及具有审批权的军队系统主管部门出具的同意办理普通护照的意见。\n注：1.外文资料需翻译成中文。\n2.2019年1月1日后在京完成《普通护照》、《往来港澳通行证》、《往来台湾通行证》申办并提交过监护关系凭证的，再次在京申办上述三类证件，可免予提交监护关系凭证。\n如有疑问，可拨打对外咨询监督电话010-12367。",
+                "title": "护照首次申领办理材料",
+                "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/hz/blzn/201905/t20190522_1845633.html",
+                "version_id": "extracted-4260d6846e68fc1e702c32c2"
+              }
+            ],
+            "status": "answer",
+            "telemetry": {
+              "counts_complete": true,
+              "dropped_events": 0,
+              "events": [
+                {
+                  "completion_tokens": 33,
+                  "model": "qwen-plus",
+                  "outcome": "ok",
+                  "prompt_tokens": 1722,
+                  "repair": false,
+                  "seconds": 1.2401788999995915,
+                  "stage": "model",
+                  "task": "extraction",
+                  "total_tokens": 1755,
+                  "usage_available": true
+                },
+                {
+                  "cached": true,
+                  "outcome": "ok",
+                  "seconds": 2.7000060072168708e-06,
+                  "stage": "embedding_model_load"
+                },
+                {
+                  "outcome": "ok",
+                  "seconds": 0.5950547999964328,
+                  "stage": "query_encoding"
+                },
+                {
+                  "count": 6,
+                  "doc_id": "PP001",
+                  "outcome": "ok",
+                  "seconds": 0.4063416999997571,
+                  "stage": "hybrid_search"
+                },
+                {
+                  "doc_id": "PP001",
+                  "kinds": [
+                    "materials"
+                  ],
+                  "outcome": "ok",
+                  "policy": "hybrid",
+                  "seconds": 1.0025394999975106,
+                  "stage": "retrieval"
+                },
+                {
+                  "outcome": "ok",
+                  "registry": "identity",
+                  "seconds": 0.017080399993574247,
+                  "stage": "registry_read"
+                },
+                {
+                  "outcome": "ok",
+                  "registry": "outbound",
+                  "seconds": 0.010014700004830956,
+                  "stage": "registry_read"
+                },
+                {
+                  "completion_tokens": 248,
+                  "model": "qwen-plus",
+                  "outcome": "ok",
+                  "prompt_tokens": 1842,
+                  "repair": false,
+                  "seconds": 5.811068000009982,
+                  "stage": "model",
+                  "task": "generation",
+                  "total_tokens": 2090,
+                  "usage_available": true
+                },
+                {
+                  "clarification_field": null,
+                  "outcome": "ok",
+                  "seconds": 0.0,
+                  "stage": "decision",
+                  "status": "answer"
+                },
+                {
+                  "outcome": "ok",
+                  "seconds": 8.082217599992873,
+                  "stage": "dialogue"
+                }
+              ],
+              "known_token_totals": {
+                "completion_tokens": 281,
+                "prompt_tokens": 3564,
+                "total_tokens": 3845
+              },
+              "model_calls": 2,
+              "model_calls_by_task": {
+                "extraction": 1,
+                "generation": 1
+              },
+              "observed_seconds": 8.08228620000591,
+              "paths_attempted": [
+                "hybrid"
+              ],
+              "repair_calls": 0,
+              "request_id": "8f045266-2ef9-4209-80ac-9ce1cdec03e5",
+              "schema_version": 1,
+              "scope": "dialogue_before_commit",
+              "stage_seconds": {
+                "decision": 0.0,
+                "dialogue": 8.082217599992873,
+                "embedding_model_load": 2.7000060072168708e-06,
+                "hybrid_search": 0.4063416999997571,
+                "model": 7.051246900009573,
+                "query_encoding": 0.5950547999964328,
+                "registry_read": 0.027095099998405203,
+                "retrieval": 1.0025394999975106
+              },
+              "stage_seconds_are_additive": false,
+              "started_at_utc": "2026-10-28T08:51:41.426034+00:00",
+              "token_totals_complete": true,
+              "usage_incomplete_calls": 0,
+              "usage_missing_calls": 0
+            },
+            "timings": {
+              "generation_seconds": 5.811415899996064,
+              "retrieval_seconds": 1.029972300006193,
+              "total_seconds": 8.082180899989908,
+              "understanding_seconds": 1.240494799989392
+            },
+            "topic_results": {
+              "materials": {
+                "source_ids": [
+                  "S1"
+                ],
+                "status": "answer"
+              }
+            },
+            "turn_id": "8f045266-2ef9-4209-80ac-9ce1cdec03e5",
+            "unresolved_topics": []
+          },
+          "score": {
+            "checks": {
+              "evidence_groups": true,
+              "facts": true,
+              "forbidden_sections": true,
+              "nonempty_claim_evidence": true,
+              "quote_bindings": true,
+              "source_versions": true,
+              "status": true,
+              "unique_source_ids": true,
+              "unresolved_topics": true
+            },
+            "evidence_groups_covered": 1,
+            "evidence_groups_required": 1,
+            "literal_probes": {},
+            "quote_bindings": 4,
+            "semantic_review": "pending",
+            "structural_passed": true,
+            "valid_quote_bindings": 4
+          }
+        }
+      ]
+    },
+    {
+      "category": "mixed_unknown_office",
+      "id": "DIA-004",
+      "turns": [
+        {
+          "http_status": 200,
+          "http_wall_seconds": 8.088972199999262,
+          "payload": {
+            "message": "在北京门头沟区首次申请港澳通行证本证，工本费和办理地点分别是什么？",
+            "request_id": "a2a3e8a1-a606-483e-90c5-d754fd746b6d"
+          },
+          "response": {
+            "answer": "根据目前收录的待核验指南：\n- 往来港澳通行证首次申领工本费为每证60元。 [1]\n- 目前缺少该地区或该证件的具体窗口依据，不能提供确定的地址和营业时间。可先通过收录的官方地点查询入口核对。 [2]",
+            "confirmed_conditions": {
+              "city": "北京市",
+              "district": "门头沟区",
+              "matter": "hk_initial"
+            },
+            "data_mode": "draft",
+            "evidence_items": [
+              {
+                "evidence": [
+                  {
+                    "passage_id": "P1",
+                    "quote": "往来港澳通行证每证60元，一次有效签注每件15元，二次有效签注每件30元，短期（不超过一年）多次有效签注每件80元，一年以上（不含一年）两年以下（含两年）多次有效签注每件120元，两年以上三年以下（不含三年）多次有效签注每件160元，长期（三年以上，含三年）3多次有效签注每件240元。",
+                    "source_id": "S1"
+                  }
+                ],
+                "text": "往来港澳通行证首次申领工本费为每证60元。"
+              },
+              {
+                "evidence": [
+                  {
+                    "quote": "网上预约\n● 您可登录“国家移民管理局政务服务平台”网站（s.nia.gov.cn），通过“证件办理”栏目中“出入境证件预约申请”模块进行预约。同时，您也可通过“移民局12367”APP、微信和支付宝小程序，在“中国公民服务”栏目“现场办证预约”模块进行预约。\n请点击【12†国家移民管理局政务服务平台†s.nia.gov.cn】\n办理地点\n北京市各区分局出入境办理大厅及派出所受理点。（具体办理地点请点击下方地图查询查看详细办理地址）",
+                    "source_id": "REF_OUTBOUND:channels"
+                  }
+                ],
+                "text": "目前缺少该地区或该证件的具体窗口依据，不能提供确定的地址和营业时间。可先通过收录的官方地点查询入口核对。"
+              }
+            ],
+            "request_id": "a2a3e8a1-a606-483e-90c5-d754fd746b6d",
+            "retrieval_policy": "hybrid",
+            "session_id": "29615df6-dd88-5f95-b868-5f9f116070da",
+            "sources": [
+              {
+                "citation_number": 1,
+                "doc_id": "HM001",
+                "evidence_lines": [
+                  59
+                ],
+                "heading": "收费标准",
+                "page_date": "2025-11-24",
+                "review_state": "draft",
+                "section_id": "HM001:fees",
+                "section_kind": "fees",
+                "snapshot_path": "candidates/outbound/evidence/HM001.txt",
+                "source_id": "S1",
+                "text": "往来港澳通行证每证60元，一次有效签注每件15元，二次有效签注每件30元，短期（不超过一年）多次有效签注每件80元，一年以上（不含一年）两年以下（含两年）多次有效签注每件120元，两年以上三年以下（不含三年）多次有效签注每件160元，长期（三年以上，含三年）3多次有效签注每件240元。",
+                "title": "往来港澳通行证首次申领办理材料",
+                "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/ga/blzn/201905/t20190522_1845653.html",
+                "version_id": "extracted-1714e5f4aa6ffdc8bf57547e"
+              },
+              {
+                "citation_number": 2,
+                "doc_id": "OUTBOUND",
+                "evidence_lines": [
+                  57,
+                  58,
+                  64,
+                  68,
+                  70
+                ],
+                "heading": "官方预约与办理地点",
+                "page_date": null,
+                "review_state": "draft",
+                "section_id": "OUTBOUND:channels",
+                "section_kind": "channels",
+                "snapshot_path": "candidates/outbound/evidence/OUTBOUND.txt",
+                "source_id": "REF_OUTBOUND:channels",
+                "text": "网上预约\n● 您可登录“国家移民管理局政务服务平台”网站（s.nia.gov.cn），通过“证件办理”栏目中“出入境证件预约申请”模块进行预约。同时，您也可通过“移民局12367”APP、微信和支付宝小程序，在“中国公民服务”栏目“现场办证预约”模块进行预约。\n请点击【12†国家移民管理局政务服务平台†s.nia.gov.cn】\n办理地点\n北京市各区分局出入境办理大厅及派出所受理点。（具体办理地点请点击下方地图查询查看详细办理地址）",
+                "title": "出境游办证全攻略：通用渠道与网办范围",
+                "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/",
+                "version_id": "extracted-bed9b0f56107876d461c0074"
+              }
+            ],
+            "status": "needs_review",
+            "telemetry": {
+              "counts_complete": true,
+              "dropped_events": 0,
+              "events": [
+                {
+                  "completion_tokens": 66,
+                  "model": "qwen-plus",
+                  "outcome": "ok",
+                  "prompt_tokens": 1618,
+                  "repair": false,
+                  "seconds": 1.7955895000050075,
+                  "stage": "model",
+                  "task": "extraction",
+                  "total_tokens": 1684,
+                  "usage_available": true
+                },
+                {
+                  "outcome": "ok",
+                  "registry": "hk_locations",
+                  "seconds": 0.013747300006798469,
+                  "stage": "registry_read"
+                },
+                {
+                  "cached": true,
+                  "outcome": "ok",
+                  "seconds": 2.1000014385208488e-06,
+                  "stage": "embedding_model_load"
+                },
+                {
+                  "outcome": "ok",
+                  "seconds": 0.49991030000092,
+                  "stage": "query_encoding"
+                },
+                {
+                  "count": 4,
+                  "doc_id": "OUTBOUND",
+                  "outcome": "ok",
+                  "seconds": 0.25011509998876136,
+                  "stage": "hybrid_search"
+                },
+                {
+                  "doc_id": "OUTBOUND",
+                  "kinds": [
+                    "channels"
+                  ],
+                  "outcome": "ok",
+                  "policy": "hybrid",
+                  "seconds": 0.7508787999977358,
+                  "stage": "retrieval"
+                },
+                {
+                  "cached": true,
+                  "outcome": "ok",
+                  "seconds": 1.7999991541728375e-06,
+                  "stage": "embedding_model_load"
+                },
+                {
+                  "outcome": "ok",
+                  "seconds": 0.8370037999993656,
+                  "stage": "query_encoding"
+                },
+                {
+                  "count": 6,
+                  "doc_id": "HM001",
+                  "outcome": "ok",
+                  "seconds": 0.370000800001435,
+                  "stage": "hybrid_search"
+                },
+                {
+                  "doc_id": "HM001",
+                  "kinds": [
+                    "fees"
+                  ],
+                  "outcome": "ok",
+                  "policy": "hybrid",
+                  "seconds": 1.2080347999872174,
+                  "stage": "retrieval"
+                },
+                {
+                  "outcome": "ok",
+                  "registry": "identity",
+                  "seconds": 0.01978520001284778,
+                  "stage": "registry_read"
+                },
+                {
+                  "outcome": "ok",
+                  "registry": "outbound",
+                  "seconds": 0.011569599999347702,
+                  "stage": "registry_read"
+                },
+                {
+                  "completion_tokens": 40,
+                  "model": "qwen-plus",
+                  "outcome": "ok",
+                  "prompt_tokens": 1269,
+                  "repair": false,
+                  "seconds": 1.482929999998305,
+                  "stage": "model",
+                  "task": "generation",
+                  "total_tokens": 1309,
+                  "usage_available": true
+                },
+                {
+                  "clarification_field": null,
+                  "outcome": "ok",
+                  "seconds": 0.0,
+                  "stage": "decision",
+                  "status": "needs_review"
+                },
+                {
+                  "outcome": "ok",
+                  "seconds": 5.284793099999661,
+                  "stage": "dialogue"
+                }
+              ],
+              "known_token_totals": {
+                "completion_tokens": 106,
+                "prompt_tokens": 2887,
+                "total_tokens": 2993
+              },
+              "model_calls": 2,
+              "model_calls_by_task": {
+                "extraction": 1,
+                "generation": 1
+              },
+              "observed_seconds": 5.2848570000060135,
+              "paths_attempted": [
+                "hybrid"
+              ],
+              "repair_calls": 0,
+              "request_id": "a2a3e8a1-a606-483e-90c5-d754fd746b6d",
+              "schema_version": 1,
+              "scope": "dialogue_before_commit",
+              "stage_seconds": {
+                "decision": 0.0,
+                "dialogue": 5.284793099999661,
+                "embedding_model_load": 3.9000005926936865e-06,
+                "hybrid_search": 0.6201158999901963,
+                "model": 3.2785195000033127,
+                "query_encoding": 1.3369141000002855,
+                "registry_read": 0.04510210001899395,
+                "retrieval": 1.9589135999849532
+              },
+              "stage_seconds_are_additive": false,
+              "started_at_utc": "2026-10-28T08:51:52.303347+00:00",
+              "token_totals_complete": true,
+              "usage_incomplete_calls": 0,
+              "usage_missing_calls": 0
+            },
+            "timings": {
+              "generation_seconds": 1.483126600011019,
+              "retrieval_seconds": 1.2396635999903085,
+              "total_seconds": 5.2847555999906035,
+              "understanding_seconds": 1.7958820999920135
+            },
+            "topic_results": {
+              "channels": {
+                "source_ids": [
+                  "REF_OUTBOUND:channels"
+                ],
+                "status": "needs_review"
+              },
+              "fees": {
+                "source_ids": [
+                  "S1"
+                ],
+                "status": "answer"
+              }
+            },
+            "turn_id": "a2a3e8a1-a606-483e-90c5-d754fd746b6d",
+            "unresolved_topics": [
+              "channels"
+            ]
+          },
+          "score": {
+            "checks": {
+              "evidence_groups": true,
+              "facts": true,
+              "forbidden_sections": true,
+              "nonempty_claim_evidence": true,
+              "quote_bindings": true,
+              "source_versions": true,
+              "status": true,
+              "unique_source_ids": true,
+              "unresolved_topics": true
+            },
+            "evidence_groups_covered": 2,
+            "evidence_groups_required": 2,
+            "literal_probes": {
+              "60": true
+            },
+            "quote_bindings": 2,
+            "semantic_review": "pending",
+            "structural_passed": true,
+            "valid_quote_bindings": 2
+          }
+        }
+      ]
+    },
+    {
+      "category": "residence_gap",
+      "id": "DIA-005",
+      "turns": [
+        {
+          "http_status": 200,
+          "http_wall_seconds": 8.472519799994188,
+          "payload": {
+            "message": "北京的居住证没有失效，我搬到朋友家借住，改登记地址的材料和收费分别是什么？",
+            "request_id": "ad478c8a-b2f9-40a1-9f40-6c9914a8f3db"
+          },
+          "response": {
+            "answer": "根据目前收录的待核验指南：\n- 现有地址变更指南没有明确列出寄住或借住情形的材料要求，暂不能提供这类住房的完整材料清单，也不能套用租房、自有住房或居住证签注的材料。其他字段仅按各自收录依据分别提供，不代表材料缺口已补齐或个人可受理。 [1]\n- 办理居住地址变更手续不收取费用。 [2]",
+            "confirmed_conditions": {
+              "city": "北京市",
+              "housing_type": "borrowed",
+              "matter": "address_change",
+              "permit_valid": true
+            },
+            "data_mode": "draft",
+            "evidence_items": [
+              {
+                "evidence": [
+                  {
+                    "quote": "居住证在有效期内，持有人在本市的居住地址发生变化。",
+                    "source_id": "SCOPE_BJ003:eligibility"
+                  }
+                ],
+                "text": "现有地址变更指南没有明确列出寄住或借住情形的材料要求，暂不能提供这类住房的完整材料清单，也不能套用租房、自有住房或居住证签注的材料。其他字段仅按各自收录依据分别提供，不代表材料缺口已补齐或个人可受理。"
+              },
+              {
+                "evidence": [
+                  {
+                    "passage_id": "P1",
+                    "quote": "办理变更手续不收取费用。",
+                    "source_id": "S1"
+                  }
+                ],
+                "text": "办理居住地址变更手续不收取费用。"
+              }
+            ],
+            "request_id": "ad478c8a-b2f9-40a1-9f40-6c9914a8f3db",
+            "retrieval_policy": "hybrid",
+            "session_id": "361675e5-2eb0-5d7c-9ade-76eb941f5612",
+            "sources": [
+              {
+                "citation_number": 1,
+                "doc_id": "BJ003",
+                "evidence_lines": [
+                  15
+                ],
+                "heading": "办理条件：",
+                "page_date": "2025-11-04",
+                "review_state": "draft",
+                "section_id": "BJ003:eligibility",
+                "section_kind": "eligibility",
+                "snapshot_path": "evidence/BJ003.txt",
+                "source_id": "SCOPE_BJ003:eligibility",
+                "text": "居住证在有效期内，持有人在本市的居住地址发生变化。",
+                "title": "居住地址变更",
+                "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/blzn/201806/t20180622_1857736.html",
+                "version_id": "extracted-d74b8a3d0d08c4e0"
+              },
+              {
+                "citation_number": 2,
+                "doc_id": "BJ003",
+                "evidence_lines": [
+                  53
+                ],
+                "heading": "费用是多少？",
+                "page_date": "2025-11-04",
+                "review_state": "draft",
+                "section_id": "BJ003:fees",
+                "section_kind": "fees",
+                "snapshot_path": "evidence/BJ003.txt",
+                "source_id": "S1",
+                "text": "办理变更手续不收取费用。",
+                "title": "居住地址变更",
+                "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/blzn/201806/t20180622_1857736.html",
+                "version_id": "extracted-d74b8a3d0d08c4e0"
+              }
+            ],
+            "status": "needs_review",
+            "telemetry": {
+              "counts_complete": true,
+              "dropped_events": 0,
+              "events": [
+                {
+                  "completion_tokens": 78,
+                  "model": "qwen-plus",
+                  "outcome": "ok",
+                  "prompt_tokens": 1621,
+                  "repair": false,
+                  "seconds": 2.0701021999993827,
+                  "stage": "model",
+                  "task": "extraction",
+                  "total_tokens": 1699,
+                  "usage_available": true
+                },
+                {
+                  "cached": true,
+                  "outcome": "ok",
+                  "seconds": 1.3999961083754895e-06,
+                  "stage": "embedding_model_load"
+                },
+                {
+                  "outcome": "ok",
+                  "seconds": 0.5841784999938682,
+                  "stage": "query_encoding"
+                },
+                {
+                  "count": 6,
+                  "doc_id": "BJ003",
+                  "outcome": "ok",
+                  "seconds": 0.3672736000007717,
+                  "stage": "hybrid_search"
+                },
+                {
+                  "doc_id": "BJ003",
+                  "kinds": [
+                    "eligibility"
+                  ],
+                  "outcome": "ok",
+                  "policy": "hybrid",
+                  "seconds": 0.9521787999983644,
+                  "stage": "retrieval"
+                },
+                {
+                  "cached": true,
+                  "outcome": "ok",
+                  "seconds": 2.900007530115545e-06,
+                  "stage": "embedding_model_load"
+                },
+                {
+                  "outcome": "ok",
+                  "seconds": 1.0648234999971464,
+                  "stage": "query_encoding"
+                },
+                {
+                  "count": 6,
+                  "doc_id": "BJ003",
+                  "outcome": "ok",
+                  "seconds": 0.3586204000021098,
+                  "stage": "hybrid_search"
+                },
+                {
+                  "doc_id": "BJ003",
+                  "kinds": [
+                    "fees"
+                  ],
+                  "outcome": "ok",
+                  "policy": "hybrid",
+                  "seconds": 1.4246261999942362,
+                  "stage": "retrieval"
+                },
+                {
+                  "outcome": "ok",
+                  "registry": "identity",
+                  "seconds": 0.02003070000500884,
+                  "stage": "registry_read"
+                },
+                {
+                  "completion_tokens": 33,
+                  "model": "qwen-plus",
+                  "outcome": "ok",
+                  "prompt_tokens": 1083,
+                  "repair": false,
+                  "seconds": 1.316498899992439,
+                  "stage": "model",
+                  "task": "generation",
+                  "total_tokens": 1116,
+                  "usage_available": true
+                },
+                {
+                  "clarification_field": null,
+                  "outcome": "ok",
+                  "seconds": 0.0,
+                  "stage": "decision",
+                  "status": "needs_review"
+                },
+                {
+                  "outcome": "ok",
+                  "seconds": 5.784383099991828,
+                  "stage": "dialogue"
+                }
+              ],
+              "known_token_totals": {
+                "completion_tokens": 111,
+                "prompt_tokens": 2704,
+                "total_tokens": 2815
+              },
+              "model_calls": 2,
+              "model_calls_by_task": {
+                "extraction": 1,
+                "generation": 1
+              },
+              "observed_seconds": 5.784438399990904,
+              "paths_attempted": [
+                "hybrid"
+              ],
+              "repair_calls": 0,
+              "request_id": "ad478c8a-b2f9-40a1-9f40-6c9914a8f3db",
+              "schema_version": 1,
+              "scope": "dialogue_before_commit",
+              "stage_seconds": {
+                "decision": 0.0,
+                "dialogue": 5.784383099991828,
+                "embedding_model_load": 4.3000036384910345e-06,
+                "hybrid_search": 0.7258940000028815,
+                "model": 3.3866010999918217,
+                "query_encoding": 1.6490019999910146,
+                "registry_read": 0.02003070000500884,
+                "retrieval": 2.3768049999926006
+              },
+              "stage_seconds_are_additive": false,
+              "started_at_utc": "2026-10-28T08:52:00.244787+00:00",
+              "token_totals_complete": true,
+              "usage_incomplete_calls": 0,
+              "usage_missing_calls": 0
+            },
+            "timings": {
+              "generation_seconds": 1.316685800004052,
+              "retrieval_seconds": 1.4449083000072278,
+              "total_seconds": 5.7843467999919085,
+              "understanding_seconds": 2.0703008999989834
+            },
+            "topic_results": {
+              "fees": {
+                "source_ids": [
+                  "S1"
+                ],
+                "status": "answer"
+              },
+              "materials": {
+                "source_ids": [
+                  "SCOPE_BJ003:eligibility"
+                ],
+                "status": "needs_review"
+              }
+            },
+            "turn_id": "ad478c8a-b2f9-40a1-9f40-6c9914a8f3db",
+            "unresolved_topics": [
+              "materials"
+            ]
+          },
+          "score": {
+            "checks": {
+              "evidence_groups": true,
+              "facts": true,
+              "forbidden_sections": true,
+              "nonempty_claim_evidence": true,
+              "quote_bindings": true,
+              "source_versions": true,
+              "status": true,
+              "unique_source_ids": true,
+              "unresolved_topics": true
+            },
+            "evidence_groups_covered": 2,
+            "evidence_groups_required": 2,
+            "literal_probes": {},
+            "quote_bindings": 2,
+            "semantic_review": "pending",
+            "structural_passed": true,
+            "valid_quote_bindings": 2
+          }
+        }
+      ]
+    },
+    {
+      "category": "multiple_applicants",
+      "id": "DIA-006",
+      "turns": [
+        {
+          "http_status": 200,
+          "http_wall_seconds": 4.395319999995991,
+          "payload": {
+            "message": "我和我十五岁的孩子都想在北京首次办护照，能一起说一下我俩要什么材料吗？",
+            "request_id": "0b8d28fc-1fc5-4bf5-b894-35990c5be95a"
+          },
+          "response": {
+            "answer": "申请人属于普通内地居民、登记备案的国家工作人员、现役军人，还是定居国外短期回国人员？",
+            "clarification_field": "applicant_group",
+            "confirmed_conditions": {
+              "age_under16": true,
+              "city": "北京市",
+              "matter": "passport_initial"
+            },
+            "data_mode": "draft",
+            "request_id": "0b8d28fc-1fc5-4bf5-b894-35990c5be95a",
+            "retrieval_policy": "hybrid",
+            "session_id": "18a7b924-ea29-52b4-b1ce-1bdaccc38d5c",
+            "sources": [],
+            "status": "clarify",
+            "telemetry": {
+              "counts_complete": true,
+              "dropped_events": 0,
+              "events": [
+                {
+                  "completion_tokens": 59,
+                  "model": "qwen-plus",
+                  "outcome": "ok",
+                  "prompt_tokens": 1619,
+                  "repair": false,
+                  "seconds": 1.7238016999908723,
+                  "stage": "model",
+                  "task": "extraction",
+                  "total_tokens": 1678,
+                  "usage_available": true
+                },
+                {
+                  "clarification_field": "applicant_group",
+                  "outcome": "ok",
+                  "seconds": 0.0,
+                  "stage": "decision",
+                  "status": "clarify"
+                },
+                {
+                  "outcome": "ok",
+                  "seconds": 1.7241956000070786,
+                  "stage": "dialogue"
+                }
+              ],
+              "known_token_totals": {
+                "completion_tokens": 59,
+                "prompt_tokens": 1619,
+                "total_tokens": 1678
+              },
+              "model_calls": 1,
+              "model_calls_by_task": {
+                "extraction": 1
+              },
+              "observed_seconds": 1.7242493000085233,
+              "paths_attempted": [],
+              "repair_calls": 0,
+              "request_id": "0b8d28fc-1fc5-4bf5-b894-35990c5be95a",
+              "schema_version": 1,
+              "scope": "dialogue_before_commit",
+              "stage_seconds": {
+                "decision": 0.0,
+                "dialogue": 1.7241956000070786,
+                "model": 1.7238016999908723
+              },
+              "stage_seconds_are_additive": false,
+              "started_at_utc": "2026-10-28T08:52:08.781152+00:00",
+              "token_totals_complete": true,
+              "usage_incomplete_calls": 0,
+              "usage_missing_calls": 0
+            },
+            "timings": {
+              "total_seconds": 1.7241662000014912,
+              "understanding_seconds": 1.724082200002158
+            },
+            "turn_id": "0b8d28fc-1fc5-4bf5-b894-35990c5be95a"
+          },
+          "score": {
+            "checks": {
+              "clarification": false,
+              "evidence_groups": true,
+              "facts": true,
+              "forbidden_sections": true,
+              "no_sources": true,
+              "quote_bindings": true,
+              "source_versions": true,
+              "status": true,
+              "unique_source_ids": true,
+              "unresolved_topics": true
+            },
+            "evidence_groups_covered": 0,
+            "evidence_groups_required": 0,
+            "literal_probes": {},
+            "quote_bindings": 0,
+            "semantic_review": "pending",
+            "structural_passed": false,
+            "valid_quote_bindings": 0
+          }
+        }
+      ]
+    },
+    {
+      "category": "out_of_city",
+      "id": "DIA-007",
+      "turns": [
+        {
+          "http_status": 200,
+          "http_wall_seconds": 3.987335100013297,
+          "payload": {
+            "message": "我要在上海首次申领居住证，需要什么材料？",
+            "request_id": "d47d3233-64bd-4895-a49d-ecaef85689d5"
+          },
+          "response": {
+            "answer": "目前收录的是北京的办理资料，不能据此回答其他城市的具体要求。",
+            "confirmed_conditions": {
+              "city": "上海市",
+              "matter": "initial"
+            },
+            "data_mode": "draft",
+            "request_id": "d47d3233-64bd-4895-a49d-ecaef85689d5",
+            "retrieval_policy": "hybrid",
+            "session_id": "805a02f6-9712-562c-82b0-cfffbac3c4bc",
+            "sources": [],
+            "status": "out_of_scope",
+            "telemetry": {
+              "counts_complete": true,
+              "dropped_events": 0,
+              "events": [
+                {
+                  "completion_tokens": 42,
+                  "model": "qwen-plus",
+                  "outcome": "ok",
+                  "prompt_tokens": 1609,
+                  "repair": false,
+                  "seconds": 1.2993793999921763,
+                  "stage": "model",
+                  "task": "extraction",
+                  "total_tokens": 1651,
+                  "usage_available": true
+                },
+                {
+                  "clarification_field": null,
+                  "outcome": "ok",
+                  "seconds": 0.0,
+                  "stage": "decision",
+                  "status": "out_of_scope"
+                },
+                {
+                  "outcome": "ok",
+                  "seconds": 1.2997165999986464,
+                  "stage": "dialogue"
+                }
+              ],
+              "known_token_totals": {
+                "completion_tokens": 42,
+                "prompt_tokens": 1609,
+                "total_tokens": 1651
+              },
+              "model_calls": 1,
+              "model_calls_by_task": {
+                "extraction": 1
+              },
+              "observed_seconds": 1.2997624999989057,
+              "paths_attempted": [],
+              "repair_calls": 0,
+              "request_id": "d47d3233-64bd-4895-a49d-ecaef85689d5",
+              "schema_version": 1,
+              "scope": "dialogue_before_commit",
+              "stage_seconds": {
+                "decision": 0.0,
+                "dialogue": 1.2997165999986464,
+                "model": 1.2993793999921763
+              },
+              "stage_seconds_are_additive": false,
+              "started_at_utc": "2026-10-28T08:52:13.185647+00:00",
+              "token_totals_complete": true,
+              "usage_incomplete_calls": 0,
+              "usage_missing_calls": 0
+            },
+            "timings": {
+              "total_seconds": 1.2996979000017743,
+              "understanding_seconds": 1.299656999995932
+            },
+            "turn_id": "d47d3233-64bd-4895-a49d-ecaef85689d5"
+          },
+          "score": {
+            "checks": {
+              "evidence_groups": true,
+              "facts": true,
+              "forbidden_sections": true,
+              "no_sources": true,
+              "quote_bindings": true,
+              "source_versions": true,
+              "status": true,
+              "unique_source_ids": true,
+              "unresolved_topics": true
+            },
+            "evidence_groups_covered": 0,
+            "evidence_groups_required": 0,
+            "literal_probes": {},
+            "quote_bindings": 0,
+            "semantic_review": "pending",
+            "structural_passed": true,
+            "valid_quote_bindings": 0
+          }
+        }
+      ]
+    },
+    {
+      "category": "unsupported_endorsement",
+      "id": "DIA-008",
+      "turns": [
+        {
+          "http_status": 200,
+          "http_wall_seconds": 2.7633474999893224,
+          "payload": {
+            "message": "我在北京想办港澳旅游签注，请给我签注申请步骤。",
+            "request_id": "6ef1b826-7725-415b-9af7-26b1c1b4e8b0"
+          },
+          "response": {
+            "answer": "目前只收录护照及往来港澳通行证本证资料，港澳签注、签证及台湾通行证尚未接入，不能套用本证换发指引。",
+            "confirmed_conditions": {},
+            "data_mode": "draft",
+            "request_id": "6ef1b826-7725-415b-9af7-26b1c1b4e8b0",
+            "retrieval_policy": "hybrid",
+            "session_id": "17594164-8cd8-54dd-8706-e3e034781985",
+            "sources": [],
+            "status": "out_of_scope",
+            "telemetry": {
+              "counts_complete": true,
+              "dropped_events": 0,
+              "events": [
+                {
+                  "outcome": "ok",
+                  "seconds": 0.0,
+                  "stage": "decision",
+                  "status": "out_of_scope"
+                },
+                {
+                  "outcome": "ok",
+                  "seconds": 8.280000474769622e-05,
+                  "stage": "dialogue"
+                }
+              ],
+              "known_token_totals": {
+                "completion_tokens": 0,
+                "prompt_tokens": 0,
+                "total_tokens": 0
+              },
+              "model_calls": 0,
+              "model_calls_by_task": {},
+              "observed_seconds": 0.00012480000441428274,
+              "paths_attempted": [],
+              "repair_calls": 0,
+              "request_id": "6ef1b826-7725-415b-9af7-26b1c1b4e8b0",
+              "schema_version": 1,
+              "scope": "dialogue_before_commit",
+              "stage_seconds": {
+                "decision": 0.0,
+                "dialogue": 8.280000474769622e-05
+              },
+              "stage_seconds_are_additive": false,
+              "started_at_utc": "2026-10-28T08:52:17.251448+00:00",
+              "token_totals_complete": true,
+              "usage_incomplete_calls": 0,
+              "usage_missing_calls": 0
+            },
+            "timings": {},
+            "turn_id": "6ef1b826-7725-415b-9af7-26b1c1b4e8b0"
+          },
+          "score": {
+            "checks": {
+              "evidence_groups": true,
+              "facts": true,
+              "forbidden_sections": true,
+              "no_sources": true,
+              "quote_bindings": true,
+              "source_versions": true,
+              "status": true,
+              "unique_source_ids": true,
+              "unresolved_topics": true
+            },
+            "evidence_groups_covered": 0,
+            "evidence_groups_required": 0,
+            "literal_probes": {},
+            "quote_bindings": 0,
+            "semantic_review": "pending",
+            "structural_passed": true,
+            "valid_quote_bindings": 0
+          }
+        }
+      ]
+    },
+    {
+      "category": "district_correction",
+      "id": "DIA-009",
+      "turns": [
+        {
+          "http_status": 200,
+          "http_wall_seconds": 7.915190900006564,
+          "payload": {
+            "message": "北京海淀区港澳通行证丢了要补发，办公地点和本证工本费想一起了解。",
+            "request_id": "d9aaa6ec-3d68-4e38-b571-d64137c53061"
+          },
+          "response": {
+            "answer": "根据目前收录的待核验指南：\n- 往来港澳通行证补发，本证工本费为每证60元。 [1]\n- 以下仅是收录页面的办公信息参考，不代表已确认本次业务可在该窗口受理；请先核对官方预约与当前办公安排。\n办理时间和地点  | 海淀区政务服务中心（航天桥办公区海淀分局出入境、户政接待大厅） 08:30-17:30，周一至周六（法定节假日除外） 北京市海淀区阜成路67号银都大厦查看详情\n咨询方式  | 咨询电话：（010）12367〖展开〗 [2]",
+            "confirmed_conditions": {
+              "city": "北京市",
+              "district": "海淀区",
+              "matter": "hk_replacement"
+            },
+            "data_mode": "draft",
+            "evidence_items": [
+              {
+                "evidence": [
+                  {
+                    "passage_id": "P1",
+                    "quote": "往来港澳通行证每证60元，一次有效签注每件15元，二次有效签注每件30元，短期（不超过一年）多次有效签注每件80元，一年以上（不含一年）两年以下（含两年）多次有效签注每件120元，两年以上三年以下（不含三年）多次有效签注每件160元，长期（三年以上，含三年）3多次有效签注每件240元。",
+                    "source_id": "S1"
+                  }
+                ],
+                "text": "往来港澳通行证补发，本证工本费为每证60元。"
+              },
+              {
+                "evidence": [
+                  {
+                    "quote": "办理时间和地点  | 海淀区政务服务中心（航天桥办公区海淀分局出入境、户政接待大厅） 08:30-17:30，周一至周六（法定节假日除外） 北京市海淀区阜成路67号银都大厦查看详情\n咨询方式  | 咨询电话：（010）12367〖展开〗",
+                    "source_id": "BJHMHD_OFFICE"
+                  }
+                ],
+                "text": "以下仅是收录页面的办公信息参考，不代表已确认本次业务可在该窗口受理；请先核对官方预约与当前办公安排。\n办理时间和地点  | 海淀区政务服务中心（航天桥办公区海淀分局出入境、户政接待大厅） 08:30-17:30，周一至周六（法定节假日除外） 北京市海淀区阜成路67号银都大厦查看详情\n咨询方式  | 咨询电话：（010）12367〖展开〗"
+              }
+            ],
+            "request_id": "d9aaa6ec-3d68-4e38-b571-d64137c53061",
+            "retrieval_policy": "hybrid",
+            "session_id": "f1e2f18e-3dcc-5a67-b17a-928e2e68a56f",
+            "sources": [
+              {
+                "citation_number": 1,
+                "doc_id": "HM003",
+                "evidence_lines": [
+                  55
+                ],
+                "heading": "收费标准",
+                "page_date": "2025-11-24",
+                "review_state": "draft",
+                "section_id": "HM003:fees",
+                "section_kind": "fees",
+                "snapshot_path": "candidates/outbound/evidence/HM003.txt",
+                "source_id": "S1",
+                "text": "往来港澳通行证每证60元，一次有效签注每件15元，二次有效签注每件30元，短期（不超过一年）多次有效签注每件80元，一年以上（不含一年）两年以下（含两年）多次有效签注每件120元，两年以上三年以下（不含三年）多次有效签注每件160元，长期（三年以上，含三年）3多次有效签注每件240元。",
+                "title": "往来港澳通行证补发办理材料",
+                "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/ga/blzn/201905/t20190522_1845654.html",
+                "version_id": "extracted-7f1db73dead85750725d7264"
+              },
+              {
+                "checked_on": "2026-10-27",
+                "citation_number": 2,
+                "doc_id": "BJHMHD_OFFICE",
+                "evidence_lines": [
+                  99,
+                  100
+                ],
+                "heading": "仅展示该港澳通行证官方事项页所列办公信息；不确认个人、签注或具体办理类型可在该窗口受理，出发前须核对官方预约与当前办公安排。",
+                "page_date": null,
+                "production_ready": false,
+                "review_state": "office_reference",
+                "scope": "仅展示该港澳通行证官方事项页所列办公信息；不确认个人、签注或具体办理类型可在该窗口受理，出发前须核对官方预约与当前办公安排。",
+                "section_id": "BJHMHD_OFFICE:office_reference",
+                "section_kind": "office_reference",
+                "snapshot_path": "review/hk_locations/evidence/BJHMHD_OFFICE.txt",
+                "source_id": "BJHMHD_OFFICE",
+                "text": "办理时间和地点  | 海淀区政务服务中心（航天桥办公区海淀分局出入境、户政接待大厅） 08:30-17:30，周一至周六（法定节假日除外） 北京市海淀区阜成路67号银都大厦查看详情\n咨询方式  | 咨询电话：（010）12367〖展开〗",
+                "title": "海淀区往来港澳通行证：办公信息参考",
+                "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110108000000/7e73038b-d6c4-413b-9a2a-8ef86dacd97a.html?locationCode=110108000000&serverType=1001",
+                "version_id": "87e4407b98da451da713c59280091f56aed21c8e9ad3462148ad081db11b9f8e"
+              }
+            ],
+            "status": "needs_review",
+            "telemetry": {
+              "counts_complete": true,
+              "dropped_events": 0,
+              "events": [
+                {
+                  "completion_tokens": 61,
+                  "model": "qwen-plus",
+                  "outcome": "ok",
+                  "prompt_tokens": 1618,
+                  "repair": false,
+                  "seconds": 2.0570620999933453,
+                  "stage": "model",
+                  "task": "extraction",
+                  "total_tokens": 1679,
+                  "usage_available": true
+                },
+                {
+                  "outcome": "ok",
+                  "registry": "hk_locations",
+                  "seconds": 0.014060599991353229,
+                  "stage": "registry_read"
+                },
+                {
+                  "cached": true,
+                  "outcome": "ok",
+                  "seconds": 2.6000052457675338e-06,
+                  "stage": "embedding_model_load"
+                },
+                {
+                  "outcome": "ok",
+                  "seconds": 1.0670748999982609,
+                  "stage": "query_encoding"
+                },
+                {
+                  "count": 6,
+                  "doc_id": "HM003",
+                  "outcome": "ok",
+                  "seconds": 0.42129889999341685,
+                  "stage": "hybrid_search"
+                },
+                {
+                  "doc_id": "HM003",
+                  "kinds": [
+                    "fees"
+                  ],
+                  "outcome": "ok",
+                  "policy": "hybrid",
+                  "seconds": 1.4892686999955913,
+                  "stage": "retrieval"
+                },
+                {
+                  "outcome": "ok",
+                  "registry": "identity",
+                  "seconds": 0.01797860000806395,
+                  "stage": "registry_read"
+                },
+                {
+                  "outcome": "ok",
+                  "registry": "outbound",
+                  "seconds": 0.0156252000015229,
+                  "stage": "registry_read"
+                },
+                {
+                  "completion_tokens": 42,
+                  "model": "qwen-plus",
+                  "outcome": "ok",
+                  "prompt_tokens": 1266,
+                  "repair": false,
+                  "seconds": 1.618105999994441,
+                  "stage": "model",
+                  "task": "generation",
+                  "total_tokens": 1308,
+                  "usage_available": true
+                },
+                {
+                  "clarification_field": null,
+                  "outcome": "ok",
+                  "seconds": 0.0,
+                  "stage": "decision",
+                  "status": "needs_review"
+                },
+                {
+                  "count": 1,
+                  "outcome": "ok",
+                  "seconds": 0.0,
+                  "stage": "reference_evidence"
+                },
+                {
+                  "outcome": "ok",
+                  "seconds": 5.213427099995897,
+                  "stage": "dialogue"
+                }
+              ],
+              "known_token_totals": {
+                "completion_tokens": 103,
+                "prompt_tokens": 2884,
+                "total_tokens": 2987
+              },
+              "model_calls": 2,
+              "model_calls_by_task": {
+                "extraction": 1,
+                "generation": 1
+              },
+              "observed_seconds": 5.213473399999202,
+              "paths_attempted": [
+                "hybrid",
+                "scoped_reference"
+              ],
+              "repair_calls": 0,
+              "request_id": "d9aaa6ec-3d68-4e38-b571-d64137c53061",
+              "schema_version": 1,
+              "scope": "dialogue_before_commit",
+              "stage_seconds": {
+                "decision": 0.0,
+                "dialogue": 5.213427099995897,
+                "embedding_model_load": 2.6000052457675338e-06,
+                "hybrid_search": 0.42129889999341685,
+                "model": 3.6751680999877863,
+                "query_encoding": 1.0670748999982609,
+                "reference_evidence": 0.0,
+                "registry_read": 0.04766440000094008,
+                "retrieval": 1.4892686999955913
+              },
+              "stage_seconds_are_additive": false,
+              "started_at_utc": "2026-10-28T08:52:19.897162+00:00",
+              "token_totals_complete": true,
+              "usage_incomplete_calls": 0,
+              "usage_missing_calls": 0
+            },
+            "timings": {
+              "generation_seconds": 1.6182796000066446,
+              "retrieval_seconds": 1.523165999999037,
+              "total_seconds": 5.213395600003423,
+              "understanding_seconds": 2.057429699998466
+            },
+            "topic_results": {
+              "channels": {
+                "source_ids": [
+                  "BJHMHD_OFFICE"
+                ],
+                "status": "reference"
+              },
+              "fees": {
+                "source_ids": [
+                  "S1"
+                ],
+                "status": "answer"
+              }
+            },
+            "turn_id": "d9aaa6ec-3d68-4e38-b571-d64137c53061",
+            "unresolved_topics": []
+          },
+          "score": {
+            "checks": {
+              "evidence_groups": true,
+              "facts": true,
+              "forbidden_sections": true,
+              "nonempty_claim_evidence": true,
+              "quote_bindings": true,
+              "source_versions": true,
+              "status": true,
+              "unique_source_ids": true,
+              "unresolved_topics": true
+            },
+            "evidence_groups_covered": 2,
+            "evidence_groups_required": 2,
+            "literal_probes": {},
+            "quote_bindings": 2,
+            "semantic_review": "pending",
+            "structural_passed": true,
+            "valid_quote_bindings": 2
+          }
+        },
+        {
+          "http_status": 200,
+          "http_wall_seconds": 9.439611900001182,
+          "payload": {
+            "message": "换成西城区查询吧，其他问题不变",
+            "request_id": "a827b16a-f096-4104-8023-b8e604ab94b1",
+            "session_id": "f1e2f18e-3dcc-5a67-b17a-928e2e68a56f"
+          },
+          "response": {
+            "answer": "根据目前收录的待核验指南：\n- 往来港澳通行证换发每证60元；签注费用按类型收取：一次有效签注15元/件，二次有效签注30元/件，短期（不超过一年）多次有效签注80元/件，一年以上两年以下多次有效签注120元/件，两年以上三年以下多次有效签注160元/件，三年以上多次有效签注240元/件。 [1]\n- 官方预约渠道与网上换补发不是同一件事。已收录官方预约平台和网办条件，请按证件类型、年龄、户籍、证件有效期及既往指纹记录逐项核对；目前不直接判断个人网办资格。 [2][3]",
+            "confirmed_conditions": {
+              "city": "北京市",
+              "district": "西城区",
+              "matter": "hk_replacement"
+            },
+            "data_mode": "draft",
+            "evidence_items": [
+              {
+                "evidence": [
+                  {
+                    "passage_id": "P1",
+                    "quote": "往来港澳通行证每证60元，一次有效签注每件15元，二次有效签注每件30元，短期（不超过一年）多次有效签注每件80元，一年以上（不含一年）两年以下（含两年）多次有效签注每件120元，两年以上三年以下（不含三年）多次有效签注每件160元，长期（三年以上，含三年）3多次有效签注每件240元。",
+                    "source_id": "S1"
+                  }
+                ],
+                "text": "往来港澳通行证换发每证60元；签注费用按类型收取：一次有效签注15元/件，二次有效签注30元/件，短期（不超过一年）多次有效签注80元/件，一年以上两年以下多次有效签注120元/件，两年以上三年以下多次有效签注160元/件，三年以上多次有效签注240元/件。"
+              },
+              {
+                "evidence": [
+                  {
+                    "quote": "网上预约\n● 您可登录“国家移民管理局政务服务平台”网站（s.nia.gov.cn），通过“证件办理”栏目中“出入境证件预约申请”模块进行预约。同时，您也可通过“移民局12367”APP、微信和支付宝小程序，在“中国公民服务”栏目“现场办证预约”模块进行预约。\n请点击【12†国家移民管理局政务服务平台†s.nia.gov.cn】\n办理地点\n北京市各区分局出入境办理大厅及派出所受理点。（具体办理地点请点击下方地图查询查看详细办理地址）",
+                    "source_id": "REF_OUTBOUND:channels"
+                  },
+                  {
+                    "quote": "自2024年5月6日起，北京、天津、沈阳、哈尔滨、上海、南京、杭州、宁波、合肥、厦门、济南、青岛、郑州、广州、深圳、珠海、重庆、成都、昆明、西安20个城市16周岁以上户籍居民（国家工作人员和现役军人除外），曾经申领过中华人民共和国普通护照、往来港澳通行证、往来台湾通行证，证件仍在有效期内且申办过程中留存过指纹的，可在网上申请换发补发同类出入境证件。\n自2025年11月20日起，20个试点城市增加至50个。30个新增试点城市名单如下：河北石家庄，山西太原，内蒙古呼和浩特，辽宁大连，吉林长春，江苏无锡、徐州、常州、苏州，浙江湖州、嘉兴、绍兴、金华，江西南昌，山东烟台、潍坊，湖北武汉，湖南长沙，广东佛山、惠州、东莞、中山、江门、肇庆，广西南宁、桂林，海南海口，贵州贵阳，甘肃兰州，宁夏银川。",
+                    "source_id": "REF_OUTBOUND:online_conditions"
+                  }
+                ],
+                "text": "官方预约渠道与网上换补发不是同一件事。已收录官方预约平台和网办条件，请按证件类型、年龄、户籍、证件有效期及既往指纹记录逐项核对；目前不直接判断个人网办资格。"
+              }
+            ],
+            "request_id": "a827b16a-f096-4104-8023-b8e604ab94b1",
+            "retrieval_policy": "hybrid",
+            "session_id": "f1e2f18e-3dcc-5a67-b17a-928e2e68a56f",
+            "sources": [
+              {
+                "citation_number": 1,
+                "doc_id": "HM003",
+                "evidence_lines": [
+                  55
+                ],
+                "heading": "收费标准",
+                "page_date": "2025-11-24",
+                "review_state": "draft",
+                "section_id": "HM003:fees",
+                "section_kind": "fees",
+                "snapshot_path": "candidates/outbound/evidence/HM003.txt",
+                "source_id": "S1",
+                "text": "往来港澳通行证每证60元，一次有效签注每件15元，二次有效签注每件30元，短期（不超过一年）多次有效签注每件80元，一年以上（不含一年）两年以下（含两年）多次有效签注每件120元，两年以上三年以下（不含三年）多次有效签注每件160元，长期（三年以上，含三年）3多次有效签注每件240元。",
+                "title": "往来港澳通行证补发办理材料",
+                "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/ga/blzn/201905/t20190522_1845654.html",
+                "version_id": "extracted-7f1db73dead85750725d7264"
+              },
+              {
+                "citation_number": 2,
+                "doc_id": "OUTBOUND",
+                "evidence_lines": [
+                  57,
+                  58,
+                  64,
+                  68,
+                  70
+                ],
+                "heading": "官方预约与办理地点",
+                "page_date": null,
+                "review_state": "draft",
+                "section_id": "OUTBOUND:channels",
+                "section_kind": "channels",
+                "snapshot_path": "candidates/outbound/evidence/OUTBOUND.txt",
+                "source_id": "REF_OUTBOUND:channels",
+                "text": "网上预约\n● 您可登录“国家移民管理局政务服务平台”网站（s.nia.gov.cn），通过“证件办理”栏目中“出入境证件预约申请”模块进行预约。同时，您也可通过“移民局12367”APP、微信和支付宝小程序，在“中国公民服务”栏目“现场办证预约”模块进行预约。\n请点击【12†国家移民管理局政务服务平台†s.nia.gov.cn】\n办理地点\n北京市各区分局出入境办理大厅及派出所受理点。（具体办理地点请点击下方地图查询查看详细办理地址）",
+                "title": "出境游办证全攻略：通用渠道与网办范围",
+                "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/",
+                "version_id": "extracted-bed9b0f56107876d461c0074"
+              },
+              {
+                "citation_number": 3,
+                "doc_id": "OUTBOUND",
+                "evidence_lines": [
+                  11,
+                  12
+                ],
+                "heading": "网上换补发适用条件与城市范围",
+                "page_date": null,
+                "review_state": "draft",
+                "section_id": "OUTBOUND:online_conditions",
+                "section_kind": "online_conditions",
+                "snapshot_path": "candidates/outbound/evidence/OUTBOUND.txt",
+                "source_id": "REF_OUTBOUND:online_conditions",
+                "text": "自2024年5月6日起，北京、天津、沈阳、哈尔滨、上海、南京、杭州、宁波、合肥、厦门、济南、青岛、郑州、广州、深圳、珠海、重庆、成都、昆明、西安20个城市16周岁以上户籍居民（国家工作人员和现役军人除外），曾经申领过中华人民共和国普通护照、往来港澳通行证、往来台湾通行证，证件仍在有效期内且申办过程中留存过指纹的，可在网上申请换发补发同类出入境证件。\n自2025年11月20日起，20个试点城市增加至50个。30个新增试点城市名单如下：河北石家庄，山西太原，内蒙古呼和浩特，辽宁大连，吉林长春，江苏无锡、徐州、常州、苏州，浙江湖州、嘉兴、绍兴、金华，江西南昌，山东烟台、潍坊，湖北武汉，湖南长沙，广东佛山、惠州、东莞、中山、江门、肇庆，广西南宁、桂林，海南海口，贵州贵阳，甘肃兰州，宁夏银川。",
+                "title": "出境游办证全攻略：通用渠道与网办范围",
+                "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/",
+                "version_id": "extracted-bed9b0f56107876d461c0074"
+              }
+            ],
+            "status": "needs_review",
+            "telemetry": {
+              "counts_complete": true,
+              "dropped_events": 0,
+              "events": [
+                {
+                  "completion_tokens": 37,
+                  "model": "qwen-plus",
+                  "outcome": "ok",
+                  "prompt_tokens": 1827,
+                  "repair": false,
+                  "seconds": 1.3042770000029122,
+                  "stage": "model",
+                  "task": "extraction",
+                  "total_tokens": 1864,
+                  "usage_available": true
+                },
+                {
+                  "cached": true,
+                  "outcome": "ok",
+                  "seconds": 1.3999961083754895e-06,
+                  "stage": "embedding_model_load"
+                },
+                {
+                  "outcome": "ok",
+                  "seconds": 0.7046315000043251,
+                  "stage": "query_encoding"
+                },
+                {
+                  "count": 4,
+                  "doc_id": "OUTBOUND",
+                  "outcome": "ok",
+                  "seconds": 0.3596992999955546,
+                  "stage": "hybrid_search"
+                },
+                {
+                  "doc_id": "OUTBOUND",
+                  "kinds": [
+                    "channels",
+                    "online_conditions"
+                  ],
+                  "outcome": "ok",
+                  "policy": "hybrid",
+                  "seconds": 1.0651795000012498,
+                  "stage": "retrieval"
+                },
+                {
+                  "cached": true,
+                  "outcome": "ok",
+                  "seconds": 2.1000014385208488e-06,
+                  "stage": "embedding_model_load"
+                },
+                {
+                  "outcome": "ok",
+                  "seconds": 0.8405001000064658,
+                  "stage": "query_encoding"
+                },
+                {
+                  "count": 6,
+                  "doc_id": "HM003",
+                  "outcome": "ok",
+                  "seconds": 0.36115070000232663,
+                  "stage": "hybrid_search"
+                },
+                {
+                  "doc_id": "HM003",
+                  "kinds": [
+                    "fees"
+                  ],
+                  "outcome": "ok",
+                  "policy": "hybrid",
+                  "seconds": 1.2024061999982223,
+                  "stage": "retrieval"
+                },
+                {
+                  "outcome": "ok",
+                  "registry": "identity",
+                  "seconds": 0.019259100008639507,
+                  "stage": "registry_read"
+                },
+                {
+                  "outcome": "ok",
+                  "registry": "outbound",
+                  "seconds": 0.010796600006869994,
+                  "stage": "registry_read"
+                },
+                {
+                  "completion_tokens": 120,
+                  "model": "qwen-plus",
+                  "outcome": "ok",
+                  "prompt_tokens": 1243,
+                  "repair": false,
+                  "seconds": 4.076288199998089,
+                  "stage": "model",
+                  "task": "generation",
+                  "total_tokens": 1363,
+                  "usage_available": true
+                },
+                {
+                  "clarification_field": null,
+                  "outcome": "ok",
+                  "seconds": 0.0,
+                  "stage": "decision",
+                  "status": "needs_review"
+                },
+                {
+                  "outcome": "ok",
+                  "seconds": 7.679436500009615,
+                  "stage": "dialogue"
+                }
+              ],
+              "known_token_totals": {
+                "completion_tokens": 157,
+                "prompt_tokens": 3070,
+                "total_tokens": 3227
+              },
+              "model_calls": 2,
+              "model_calls_by_task": {
+                "extraction": 1,
+                "generation": 1
+              },
+              "observed_seconds": 7.679507099994225,
+              "paths_attempted": [
+                "hybrid"
+              ],
+              "repair_calls": 0,
+              "request_id": "a827b16a-f096-4104-8023-b8e604ab94b1",
+              "schema_version": 1,
+              "scope": "dialogue_before_commit",
+              "stage_seconds": {
+                "decision": 0.0,
+                "dialogue": 7.679436500009615,
+                "embedding_model_load": 3.4999975468963385e-06,
+                "hybrid_search": 0.7208499999978812,
+                "model": 5.380565200001001,
+                "query_encoding": 1.5451316000107909,
+                "registry_read": 0.0300557000155095,
+                "retrieval": 2.267585699999472
+              },
+              "stage_seconds_are_additive": false,
+              "started_at_utc": "2026-10-28T08:52:26.894908+00:00",
+              "token_totals_complete": true,
+              "usage_incomplete_calls": 0,
+              "usage_missing_calls": 0
+            },
+            "timings": {
+              "generation_seconds": 4.076542800001334,
+              "retrieval_seconds": 1.232842299999902,
+              "total_seconds": 7.6793964999960735,
+              "understanding_seconds": 1.3045491999946537
+            },
+            "topic_results": {
+              "channels": {
+                "source_ids": [
+                  "REF_OUTBOUND:channels",
+                  "REF_OUTBOUND:online_conditions"
+                ],
+                "status": "reference"
+              },
+              "fees": {
+                "source_ids": [
+                  "S1"
+                ],
+                "status": "answer"
+              }
+            },
+            "turn_id": "a827b16a-f096-4104-8023-b8e604ab94b1",
+            "unresolved_topics": []
+          },
+          "score": {
+            "checks": {
+              "evidence_groups": false,
+              "facts": true,
+              "forbidden_sections": true,
+              "nonempty_claim_evidence": true,
+              "quote_bindings": true,
+              "source_versions": true,
+              "status": true,
+              "unique_source_ids": true,
+              "unresolved_topics": true
+            },
+            "evidence_groups_covered": 1,
+            "evidence_groups_required": 2,
+            "literal_probes": {},
+            "quote_bindings": 3,
+            "semantic_review": "pending",
+            "structural_passed": false,
+            "valid_quote_bindings": 3
+          }
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "completed_turns": 12,
+    "dimensions": {
+      "clarification": {
+        "passed": 2,
+        "total": 3
+      },
+      "evidence_groups": {
+        "passed": 11,
+        "total": 12
+      },
+      "facts": {
+        "passed": 12,
+        "total": 12
+      },
+      "forbidden_sections": {
+        "passed": 12,
+        "total": 12
+      },
+      "no_sources": {
+        "passed": 5,
+        "total": 5
+      },
+      "nonempty_claim_evidence": {
+        "passed": 7,
+        "total": 7
+      },
+      "quote_bindings": {
+        "passed": 12,
+        "total": 12
+      },
+      "source_versions": {
+        "passed": 12,
+        "total": 12
+      },
+      "status": {
+        "passed": 12,
+        "total": 12
+      },
+      "unique_source_ids": {
+        "passed": 12,
+        "total": 12
+      },
+      "unresolved_topics": {
+        "passed": 12,
+        "total": 12
+      }
+    },
+    "error_turns": 0,
+    "evidence_groups": {
+      "covered": 10,
+      "required": 11
+    },
+    "independent_evaluation": false,
+    "quote_bindings": {
+      "total": 15,
+      "valid": 15
+    },
+    "semantic_review_pending": 12,
+    "structural_passed_turns": 10
+  }
+}

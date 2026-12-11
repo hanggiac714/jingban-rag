@@ -1,0 +1,14 @@
+[
+  {
+    "source_id": "BJPPXC_OFFICE",
+    "district": "西城区",
+    "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110102000000/3ef48fac-dd2f-4f36-b4af-cfda59c895c0.html?locationCode=110102000000&serverType=1003",
+    "snapshot_path": "review/beijing_locations/evidence/BJPPXC_OFFICE.txt"
+  },
+  {
+    "source_id": "BJPPTZ_OFFICE",
+    "district": "通州区",
+    "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110112000000/feef0335-2877-469d-989d-ae853bdcce6a.html?locationCode=110112000000&serverType=1001",
+    "snapshot_path": "review/beijing_locations/evidence/BJPPTZ_OFFICE.txt"
+  }
+]

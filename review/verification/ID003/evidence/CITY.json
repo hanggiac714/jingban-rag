@@ -1,0 +1,29 @@
+{
+  "acquisition_method": "web_tool_selected_text_excerpts",
+  "checked_on": "2026-10-27",
+  "complete_page": false,
+  "excerpts": [
+    {
+      "partial_line": true,
+      "quote": "原《居民身份证》",
+      "source_line": 19
+    },
+    {
+      "partial_line": true,
+      "quote": "10个工作日",
+      "source_line": 44
+    },
+    {
+      "partial_line": true,
+      "quote": "损坏换领每证40元、其他原因换领证件每证20元。",
+      "source_line": 48
+    },
+    {
+      "partial_line": true,
+      "quote": "已归档",
+      "source_line": 68
+    }
+  ],
+  "raw_html_available": false,
+  "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/sfz/blzn/201806/t20180622_1857526.html"
+}

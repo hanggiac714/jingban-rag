@@ -1,0 +1,150 @@
+[
+  {
+    "source_id": "BJPPDC_OFFICE",
+    "district": "东城区",
+    "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110101000000/5e22963d-a693-458c-80a8-b7846e8c24e9.html?locationCode=110101000000&serverType=1001",
+    "snapshot_path": "review/beijing_locations/evidence/BJPPDC_OFFICE.txt",
+    "expected_lines": 157,
+    "evidence_lines": [
+      100,
+      101
+    ],
+    "layout": "table"
+  },
+  {
+    "source_id": "BJPPFT_OFFICE",
+    "district": "丰台区",
+    "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110106000000/5400d656-e41f-434d-ae4a-df87ef612889.html?locationCode=110106000000&serverType=1003",
+    "snapshot_path": "review/beijing_locations/evidence/BJPPFT_OFFICE.txt",
+    "expected_lines": 157,
+    "evidence_lines": [
+      100,
+      101
+    ],
+    "layout": "table"
+  },
+  {
+    "source_id": "BJPPSJS_OFFICE",
+    "district": "石景山区",
+    "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110107000000/cdffe68f-c9bb-415f-babd-5aefa0b359e2_app.html",
+    "snapshot_path": "review/beijing_locations/evidence/BJPPSJS_OFFICE.txt",
+    "expected_lines": 144,
+    "evidence_lines": [
+      63,
+      67
+    ],
+    "layout": "mobile"
+  },
+  {
+    "source_id": "BJPPMTG_OFFICE",
+    "district": "门头沟区",
+    "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110109000000/4bf71e4f-8e66-463d-8bbe-ec35662caef0.html?locationCode=110109000000&serverType=1001",
+    "snapshot_path": "review/beijing_locations/evidence/BJPPMTG_OFFICE.txt",
+    "expected_lines": 157,
+    "evidence_lines": [
+      100,
+      101
+    ],
+    "layout": "table"
+  },
+  {
+    "source_id": "BJPPFS_OFFICE",
+    "district": "房山区",
+    "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110111000000/f0afa1fa-e77a-436b-af9f-c0282dfe18c2.html?locationCode=110111000000&serverType=1001",
+    "snapshot_path": "review/beijing_locations/evidence/BJPPFS_OFFICE.txt",
+    "expected_lines": 159,
+    "evidence_lines": [
+      102,
+      103
+    ],
+    "layout": "table"
+  },
+  {
+    "source_id": "BJPPSY_OFFICE",
+    "district": "顺义区",
+    "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110113000000/b57c5adf-c70e-4471-995d-ac6bae040f2e.html?locationCode=110113000000&serverType=1001",
+    "snapshot_path": "review/beijing_locations/evidence/BJPPSY_OFFICE.txt",
+    "expected_lines": 156,
+    "evidence_lines": [
+      99,
+      100
+    ],
+    "layout": "table"
+  },
+  {
+    "source_id": "BJPPCP_OFFICE",
+    "district": "昌平区",
+    "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110114000000/2dea0131-077a-4df2-ab4e-5e5f5f648fa7.html?locationCode=110114000000&serverType=1001",
+    "snapshot_path": "review/beijing_locations/evidence/BJPPCP_OFFICE.txt",
+    "expected_lines": 157,
+    "evidence_lines": [
+      100,
+      101
+    ],
+    "layout": "table"
+  },
+  {
+    "source_id": "BJPPDX_OFFICE",
+    "district": "大兴区",
+    "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110115000000/8c32e391-7798-4b63-86d9-5eb67aea9d98.html?locationCode=110115000000&serverType=1003",
+    "snapshot_path": "review/beijing_locations/evidence/BJPPDX_OFFICE.txt",
+    "expected_lines": 159,
+    "evidence_lines": [
+      104,
+      105
+    ],
+    "layout": "table"
+  },
+  {
+    "source_id": "BJPPMY_OFFICE",
+    "district": "密云区",
+    "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110118000000/bbf3cb7c-2d38-4317-91e9-ff4fe6b53e36.html?locationCode=110118000000&serverType=1001",
+    "snapshot_path": "review/beijing_locations/evidence/BJPPMY_OFFICE.txt",
+    "expected_lines": 157,
+    "evidence_lines": [
+      100,
+      101
+    ],
+    "layout": "table"
+  },
+  {
+    "source_id": "BJPPYQ_OFFICE",
+    "district": "延庆区",
+    "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110119000000/2abdd8a2-f2cf-4600-99a1-8b2a2a2afd4d.html",
+    "snapshot_path": "review/beijing_locations/evidence/BJPPYQ_OFFICE.txt",
+    "expected_lines": 157,
+    "evidence_lines": [
+      100,
+      101
+    ],
+    "layout": "table"
+  },
+  {
+    "source_id": "BJPPPG_OFFICE",
+    "district": "平谷区",
+    "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110117000000/75a8fd87-57f8-4601-9725-bf7aca3ee02c.html?locationCode=110117000000&serverType=1001",
+    "snapshot_path": "review/beijing_locations/evidence/BJPPPG_OFFICE.txt",
+    "expected_lines": 156,
+    "evidence_lines": [
+      99,
+      100
+    ],
+    "layout": "table"
+  },
+  {
+    "source_id": "BJPPHR_OFFICE",
+    "district": "怀柔区",
+    "url": "https://www.bjhr.gov.cn/zt/hrqzwfwtyyy/index.html",
+    "snapshot_path": "review/beijing_locations/evidence/BJPPHR_OFFICE.txt",
+    "expected_lines": 110,
+    "evidence_lines": [
+      4,
+      6,
+      8,
+      16
+    ],
+    "layout": "government_directory",
+    "publisher": "北京市怀柔区人民政府",
+    "title": "怀柔区政务服务统一预约：护照办公信息参考"
+  }
+]

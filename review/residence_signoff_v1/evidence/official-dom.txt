@@ -1,0 +1,159 @@
+- link "欢迎进入 我的居住证到期了_办理指南_首都之窗_北京市人民政府门户网站,盲人用户使用操作智能引导，请按快捷键Ctrl+Alt+R；阅读详细操作说明请按快捷键Ctrl+Alt+问号键。":
+  - /url: javascript:void(0)
+- link "首都之窗-北京市人民政府":
+  - /url: https://www.beijing.gov.cn/
+  - img "首都之窗-北京市人民政府"
+- textbox "搜索关键词"
+- link "语音搜索":
+  - /url: javascript:void(0)
+- button "Submit"
+- link "用户登录":
+  - /url: https://www.beijing.gov.cn/hudong/yonghu/uSpace
+- link "无障碍":
+  - /url: javascript:;
+- link "繁体":
+  - /url: https://www.beijing.gov.cn/gate/big5/www.beijing.gov.cn/index.html
+- generic: /
+- link "简体":
+  - /url: https://www.beijing.gov.cn/
+- link "ENGLISH":
+  - /url: http://english.beijing.gov.cn/
+- link "智能问答":
+  - /url: https://www.beijing.gov.cn/aiqa/
+- list:
+  - link "要闻动态":
+    - /url: https://www.beijing.gov.cn/ywdt/
+  - link "政务公开":
+    - /url: https://www.beijing.gov.cn/gongkai/
+  - link "政务服务":
+    - /url: https://banshi.beijing.gov.cn/
+  - link "政策服务":
+    - /url: https://www.beijing.gov.cn/zhengce/
+  - link "政民互动":
+    - /url: https://www.beijing.gov.cn/hudong/
+  - link "走进北京":
+    - /url: https://www.beijing.gov.cn/renwen/
+- link "政务服务":
+  - /url: ../../../../../
+- text: ">"
+- link "便民服务":
+  - /url: ../../../../
+- text: ">"
+- link "便民服务专题":
+  - /url: ../../../
+- text: ">"
+- link "居住证办理服务":
+  - /url: ../../
+- text: ">"
+- link "办理指南":
+  - /url: ../
+- heading "我的居住证到期了" [level=1]:
+  - paragraph: 我的居住证到期了
+- paragraph: 日期：2025-11-04 14:19 来源：北京市居住证公众号
+- generic: 分享：
+- link:
+  - /url: javascript:;
+- text: 字号：
+- link "大":
+  - /url: javascript:changeSize(18)
+- link "中":
+  - /url: javascript:changeSize(16)
+- link "小":
+  - /url: javascript:changeSize(14)
+- paragraph:
+  - strong: 办理条件：
+- paragraph: 居住证已满11个月尚不满18个月，有效期满后持证人拟在京连续居住的。
+- paragraph:
+  - strong: 办理方式：
+- paragraph: 1.本人办理：不符合委托代办条件的，由本人办理。
+- paragraph: 2.委托代办：未满16周岁的未成年人、行动不便的老年人和残疾人等，可以由其监护人、近亲属代为签注。
+- paragraph:
+  - strong: 签注方式：
+- paragraph: 通过“北京市居住证”微信公众号、“京通”小程序进行网上签注，或到属地派出所办理居住证签注业务。
+- paragraph:
+  - strong: 线下
+  - strong: 办理材料：
+- paragraph: 居住证签注分为属地签注(是指申请人到现住地所属派出所办理)和异地签注(是指申请人到现住地所属派出所之外我市任意派出所办理)。
+- paragraph: 一、属地签注
+- paragraph: 1.需提供申请人的居住证和身份证明(《居民身份证》或《居民户口簿》或原籍公安机关出具的身份证明)。
+- paragraph: 2.申请人现住地址未发生变化的，不需提供住所证明；申请人现住地址发生变化的，需提供在京现住所的证明材料(自有住房的：提供房屋所有权证明，可不限房屋性质、类型，能证明所有权即可；租住房屋的：提供房屋租赁合同或协议；寄住或借住的：提供房屋所有人或户主出具的寄住或借住证明；居住在单位内部的：提供单位出具的加盖单位公章的居住证明)。
+- paragraph: 3.由监护人、近亲属代办的，需审核以下材料并入户核实：
+- paragraph: ①代办人的身份证明(《居民身份证》或《居民户口簿》或原籍公安机关出具的身份证明)。
+- paragraph: ②医学出生证明、《居民户口簿》、《结婚证》等能够证明监护、近亲属关系存在的证明。
+- paragraph: ③申领人授权代办人的书面委托书(未满16周岁未成年人除外)。
+- paragraph: 二、异地签注(申请人身份信息和现住地址均未发生变化，即居住证卡面除“有效期限”以外项目均未发生变化)
+- paragraph: 需提供申请人的居住证和身份证明(《居民身份证》或《居民户口簿》或原籍公安机关出具的身份证明)。
+- paragraph:
+  - strong: 去哪儿办理？
+- paragraph: 1.通过“北京市居住证”微信公众号、“京通”小程序申请电子居住证。
+- paragraph: 2.针对日常不使用智能手机，或不方便申领电子证照人员，我市居住证办理窗口将继续受理证卡申领手续。
+- paragraph:
+  - link "派出所地址":
+    - /url: https://map.beijing.gov.cn/category?categoryId=pcs
+    - img "派出所地址"
+- paragraph:
+  - strong: 多久能办好？
+- paragraph: 审核通过的，8个工作日内通过“京通”小程序查看居住证。
+- paragraph:
+  - strong: 有效期是多长时间？
+- paragraph:
+  - strong
+  - text: 居住证有效期为一年，到期应到公安机关办理签注。
+- paragraph:
+  - strong: 费用是多少？
+- paragraph: 不收费。
+- paragraph:
+  - strong: 哪里可以咨询居住证(卡)业务？
+  - strong
+- paragraph: 您可以咨询在京居住地所属户籍派出所。
+- paragraph:
+  - strong:
+    - text: 相关提示
+    - strong: ：
+- paragraph: 1.根据国务院《居住证暂行条例》，居住证需要年度签注。在有效截止日期前后一个月签注，均属于正常签注，时间连续；逾期一个月签注，时间将中断；逾期六个月的，需重新申领。
+- paragraph: 2.居住证持有人在京的居住年限，自补办签注手续之日起连续计算。
+- paragraph: 3.《北京市居住证》使用功能中止超过6个月的，原持有人应当依照《北京市办理暂住登记和居住证实施细则(试行)》第五条的规定，重新申报暂住登记并领取《北京市居住登记卡》，待符合《北京市居住证》申领条件后，重新申领居住证。持证人在京的居住年限重新计算。
+- paragraph: 4.自2021年6月1日起，恢复居住证(卡)的正常签注。请及时通过“北京市居住证”微信公众号、“京通”小程序办理签注。不会上网、不会使用智能手机办理签注的人员，可到居住地户籍派出所居住证业务窗口办理。
+- generic: 中国政府网及国务院部门网站
+- generic: "|"
+- generic: 省（区市）政府网站
+- generic: "|"
+- generic: 市级政府部门网站
+- generic: "|"
+- generic: 各区政府网站
+- generic: "|"
+- generic: 新闻媒体网站
+- generic: "|"
+- link "党政机关":
+  - /url: http://bszs.conac.cn/sitename?method=show&id=17086746D1C42C2CE053022819ACAD54
+  - img "党政机关"
+- list:
+  - link "首都之窗":
+    - /url: https://www.beijing.gov.cn/
+    - img "首都之窗"
+  - link "关于我们":
+    - /url: https://www.beijing.gov.cn/shouye/zdxx/201604/t20160406_1814143.html
+  - link "站点地图":
+    - /url: https://www.beijing.gov.cn/shouye/zdxx/zddt/index.html
+  - link "网站建议":
+    - /url: https://www.beijing.gov.cn/hudong/yonghu/static/sdzc/wzjy/add.html?anonymous=1
+  - link "网站声明":
+    - /url: https://www.beijing.gov.cn/shouye/zdxx/202512/t20251226_4365275.html
+  - paragraph: 市民服务热线：12345
+  - paragraph:
+    - img "微信公众号"
+    - text: 微信公众号
+  - paragraph:
+    - img "政务新媒体发布厅"
+    - text: 政务新媒体
+    - text: 发布厅
+- paragraph: 主办：北京市人民政府办公厅
+- paragraph: 承办：北京市政务服务和数据管理局
+- paragraph:
+  - text: 政府网站标识码：1100000088
+  - link "京公网安备 11010502039640":
+    - /url: http://www.beian.gov.cn/portal/index.do
+  - link "京ICP备05060933号":
+    - /url: https://beian.miit.gov.cn/
+- link:
+  - /url: javascript:void(0)

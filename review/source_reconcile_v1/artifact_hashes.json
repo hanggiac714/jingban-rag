@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "historical_folder_files_unchanged": 15,
+  "files": {
+    "docs/自动解析与导入预览.md": "4ca90936b81be8594c6caa9e90cde76d40605f57a809936fe114e597e94d4fb0",
+    "docs/阶段进度.md": "d35b2251e74f3268732619c7fcb9dade34d98496f6d6c05f9d327a8c1fc43d41",
+    "README.md": "bf94f8fb0994956ab5c99c69b5695fe62ec004e81cbde33a6fc3ca15948e8e11",
+    "review/source_reconcile_v1/check_source.py": "c0ab790f27853e3c01d347f5700b13c75b36ad84797cb57a8c2e14b37e14f7f1",
+    "review/source_reconcile_v1/existing_flow_readout.json": "f4b4c0288eaea55b42bf8fd6a4ccbeff3e8dd0bee0abafceb0fc1090e4877c3a",
+    "review/source_reconcile_v1/guide.html": "4e9fd7bd4e9936add82e31fc23c0b5a10416da2fcd95f6344a68754051da9236",
+    "review/source_reconcile_v1/lookup.json": "07415ee0c268c7a1cc91dc12dd6a1c2c4eac2a5aca1d4dd254812a4fdba27f5e",
+    "review/source_reconcile_v1/receipt.json": "93b9b23a98162edb84e1e5da669d48b900beb68597f3a533383ecc5bd5c3625c",
+    "review/source_reconcile_v1/reconcile.py": "c4b82a40e61013b09a7561c42515b3528e08196cbf10c2d91da98a450d112fd2",
+    "review/source_reconcile_v1/更正与来源查重.md": "3f87e8cfc8cd5c20a1979e7e2727f33bdf052e35a78d0da13a8b6f409f976a3d"
+  }
+}

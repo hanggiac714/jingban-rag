@@ -1,0 +1,490 @@
+{
+  "candidate_id": "43ea1e456288cb840803bdc6a056bd11b9e0c6f32b15d9b469f539cf779e889c",
+  "changed_document": "ID002",
+  "diff": {
+    "baseline_documents_sha256": "91869f14f8c8bb85a8fe80c42841f382b5a9385d15975890de0e24e5edd5e4db",
+    "candidate_id": "43ea1e456288cb840803bdc6a056bd11b9e0c6f32b15d9b469f539cf779e889c",
+    "changes": [
+      {
+        "after": {
+          "evidence_lines": [
+            0
+          ],
+          "heading": "正文（未识别业务标题）",
+          "kind": "body",
+          "section_id": "ID002:body",
+          "text": "长期在京工作、学习、居住的外省市户籍居民可在居住地户籍派出所办理首次申领居民身份证。"
+        },
+        "before": null,
+        "diff": "--- active\n+++ candidate\n@@ -0,0 +1 @@\n+长期在京工作、学习、居住的外省市户籍居民可在居住地户籍派出所办理首次申领居民身份证。",
+        "doc_id": "ID002",
+        "kind": "section",
+        "section": "body"
+      },
+      {
+        "after": {
+          "evidence_lines": [
+            9,
+            10
+          ],
+          "heading": "领取方式",
+          "kind": "delivery",
+          "section_id": "ID002:delivery",
+          "text": "本人到派出所领取或寄递到家。\n未满十六周岁领取居民身份证，由监护人代为领取，需提供《居民身份证领取凭证》及监护人的居民身份证原件。"
+        },
+        "before": {
+          "evidence_lines": [
+            30,
+            32
+          ],
+          "heading": "领取方式",
+          "heading_line": 28,
+          "kind": "delivery",
+          "section_id": "ID002:delivery",
+          "text": "本人到派出所领取或寄递到家。\n未满十六周岁领取居民身份证，由监护人代为领取，需提供《居民身份证领取凭证》及监护人的居民身份证原件。"
+        },
+        "diff": "",
+        "doc_id": "ID002",
+        "kind": "section",
+        "section": "delivery"
+      },
+      {
+        "after": null,
+        "before": {
+          "evidence_lines": [
+            13
+          ],
+          "heading": "适用对象（原文导语）",
+          "heading_inferred": true,
+          "heading_line": 13,
+          "kind": "eligibility",
+          "section_id": "ID002:eligibility",
+          "text": "长期在京工作、学习、居住的外省市户籍居民可在居住地户籍派出所办理首次申领居民身份证。"
+        },
+        "diff": "--- active\n+++ candidate\n@@ -1 +0,0 @@\n-长期在京工作、学习、居住的外省市户籍居民可在居住地户籍派出所办理首次申领居民身份证。",
+        "doc_id": "ID002",
+        "kind": "section",
+        "section": "eligibility"
+      },
+      {
+        "after": null,
+        "before": {
+          "evidence_lines": [
+            13
+          ],
+          "heading": "办理地点（原文导语）",
+          "heading_inferred": true,
+          "heading_line": 13,
+          "kind": "locations",
+          "section_id": "ID002:locations",
+          "text": "长期在京工作、学习、居住的外省市户籍居民可在居住地户籍派出所办理首次申领居民身份证。"
+        },
+        "diff": "--- active\n+++ candidate\n@@ -1 +0,0 @@\n-长期在京工作、学习、居住的外省市户籍居民可在居住地户籍派出所办理首次申领居民身份证。",
+        "doc_id": "ID002",
+        "kind": "section",
+        "section": "locations"
+      },
+      {
+        "after": {
+          "evidence_lines": [
+            2,
+            3
+          ],
+          "heading": "首次申领所需材料",
+          "kind": "materials",
+          "section_id": "ID002:materials",
+          "text": "年满16周岁公民申请办证，需提供申请人《居民户口簿》以及合法稳定就业、就学、居住的其中一种证明材料。\n未满16周岁公民申请办证，需监护人陪同申请人前往居住地派出所户籍窗口办理，提供申请人《居民户口簿》（如未登记与监护人亲属关系还需提交出生医学证明等其他证明监护关系的材料）；监护人居民身份证、《居民户口簿》以及合法稳定就业、就学、居住的其中一种证明材料。"
+        },
+        "before": {
+          "evidence_lines": [
+            17,
+            19
+          ],
+          "heading": "首次申领所需材料",
+          "heading_line": 15,
+          "kind": "materials",
+          "section_id": "ID002:materials",
+          "text": "年满16周岁公民申请办证，需提供申请人《居民户口簿》以及合法稳定就业、就学、居住的其中一种证明材料。\n未满16周岁公民申请办证，需监护人陪同申请人前往居住地派出所户籍窗口办理，提供申请人《居民户口簿》（如未登记与监护人亲属关系还需提交出生医学证明等其他证明监护关系的材料）；监护人居民身份证、《居民户口簿》以及合法稳定就业、就学、居住的其中一种证明材料。"
+        },
+        "diff": "",
+        "doc_id": "ID002",
+        "kind": "section",
+        "section": "materials"
+      },
+      {
+        "after": {
+          "evidence_lines": [
+            5
+          ],
+          "heading": "办理流程",
+          "kind": "procedure",
+          "section_id": "ID002:procedure",
+          "text": "申请人前往受理点交验申请材料，并确保提交材料的准确性、真实性，现场签订《首次申领居民身份证“跨省通办”告知承诺书》。经审核符合规定的，现场采集申领人人像、指纹信息。其中，未满16周岁公民自愿申领的，须拍照留存与监护人同框的图像信息。申领人（监护人）核对《居民身份证受理登记表》，确认信息无误后签字。"
+        },
+        "before": {
+          "evidence_lines": [
+            22
+          ],
+          "heading": "办理流程",
+          "heading_line": 21,
+          "kind": "procedure",
+          "section_id": "ID002:procedure",
+          "text": "申请人前往受理点交验申请材料，并确保提交材料的准确性、真实性，现场签订《首次申领居民身份证“跨省通办”告知承诺书》。经审核符合规定的，现场采集申领人人像、指纹信息。其中，未满16周岁公民自愿申领的，须拍照留存与监护人同框的图像信息。申领人（监护人）核对《居民身份证受理登记表》，确认信息无误后签字。"
+        },
+        "diff": "",
+        "doc_id": "ID002",
+        "kind": "section",
+        "section": "procedure"
+      },
+      {
+        "after": {
+          "evidence_lines": [
+            7
+          ],
+          "heading": "领取时限",
+          "kind": "processing_time",
+          "section_id": "ID002:processing_time",
+          "text": "经申领人常住户口所在地公安机关审核签发通过后20天领取居民身份证。"
+        },
+        "before": {
+          "evidence_lines": [
+            26
+          ],
+          "heading": "领取时限",
+          "heading_line": 24,
+          "kind": "processing_time",
+          "section_id": "ID002:processing_time",
+          "text": "经申领人常住户口所在地公安机关审核签发通过后20天领取居民身份证。"
+        },
+        "diff": "",
+        "doc_id": "ID002",
+        "kind": "section",
+        "section": "processing_time"
+      },
+      {
+        "doc_id": "ID002",
+        "fields": {
+          "acquisition_method": {
+            "after": "local_txt",
+            "before": "web_tool_extracted_text"
+          },
+          "blockers": {
+            "after": [
+              "parser_preview_requires_review",
+              "current_applicability_unverified",
+              "archive_visibility_unverified",
+              "materials_completeness_unverified",
+              "applicable_scope_unverified",
+              "archive_marker_requires_visual_check"
+            ],
+            "before": null
+          },
+          "collected_on": {
+            "after": null,
+            "before": "2026-10-26"
+          },
+          "collection_timezone": {
+            "after": null,
+            "before": "Asia/Shanghai"
+          },
+          "excluded_block_ids": {
+            "after": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              18,
+              19,
+              20,
+              21
+            ],
+            "before": null
+          },
+          "import_preview_id": {
+            "after": "4232773e8ce7ae6ab0c7beca3b430ccdf0bf794de090f331c027d1cd988811a0",
+            "before": null
+          },
+          "missing_sections": {
+            "after": null,
+            "before": [
+              "fees"
+            ]
+          },
+          "parse_risks": {
+            "after": [
+              {
+                "code": "archive_marker_requires_visual_check",
+                "evidence": [
+                  {
+                    "block_id": 21,
+                    "location": {
+                      "file_line": 41,
+                      "original_line": 40
+                    },
+                    "quote": "【8†Image: 已归档】"
+                  }
+                ],
+                "message": "检测到归档标识文字或图像属性，实际可见性与政策状态仍需核验"
+              }
+            ],
+            "before": null
+          },
+          "parse_warnings": {
+            "after": [
+              "检测到页面导航或归档提示，请在预览中排除非正文块；排除文字不代表已核实归档状态",
+              "检测到归档标识文字或图像属性，实际可见性与政策状态仍需核验"
+            ],
+            "before": null
+          },
+          "parser_version": {
+            "after": "preview-v2",
+            "before": null
+          },
+          "preparer_version": {
+            "after": "prepare-v2",
+            "before": null
+          },
+          "provenance_sha256": {
+            "after": "e8916ddef94801e383f3927ca9cf906cd463691942ff91516f17fdcbbb8fbe5f",
+            "before": null
+          },
+          "raw_source_sha256": {
+            "after": "e1599c386d004033941f819498a2901832d36dbb9d8e7a74d3580e3206a8e72e",
+            "before": null
+          },
+          "snapshot_sha256": {
+            "after": "093aba1c9e42306ee265b691e712f9746092eb3ab3d819bf190d92982946be0a",
+            "before": "e1599c386d004033941f819498a2901832d36dbb9d8e7a74d3580e3206a8e72e"
+          },
+          "version_id": {
+            "after": "parsed-093aba1c9e42306ee265b691",
+            "before": "extracted-e1599c386d004033"
+          }
+        },
+        "kind": "metadata"
+      }
+    ]
+  },
+  "published": false,
+  "section_count": 5,
+  "status": {
+    "candidate_id": "43ea1e456288cb840803bdc6a056bd11b9e0c6f32b15d9b469f539cf779e889c",
+    "documents": [
+      {
+        "approved": false,
+        "blockers": [
+          "archive_visibility_unverified",
+          "current_applicability_unverified",
+          "current_validity_unverified",
+          "raw_html_unavailable"
+        ],
+        "decision": "pending",
+        "doc_id": "BJ001",
+        "title": "居住证申领"
+      },
+      {
+        "approved": false,
+        "blockers": [
+          "archive_visibility_unverified",
+          "current_applicability_unverified",
+          "current_validity_unverified",
+          "raw_html_unavailable"
+        ],
+        "decision": "pending",
+        "doc_id": "BJ002",
+        "title": "居住证签注"
+      },
+      {
+        "approved": false,
+        "blockers": [
+          "archive_visibility_unverified",
+          "current_applicability_unverified",
+          "current_validity_unverified",
+          "raw_html_unavailable"
+        ],
+        "decision": "pending",
+        "doc_id": "BJ003",
+        "title": "居住地址变更"
+      },
+      {
+        "approved": false,
+        "blockers": [
+          "archive_visibility_unverified",
+          "current_validity_unverified"
+        ],
+        "decision": "pending",
+        "doc_id": "ID001",
+        "title": "公民申领居民身份证（京籍）"
+      },
+      {
+        "approved": false,
+        "blockers": [
+          "archive_visibility_unverified",
+          "current_validity_unverified"
+        ],
+        "decision": "pending",
+        "doc_id": "ID003",
+        "title": "公民换领居民身份证（京籍）"
+      },
+      {
+        "approved": false,
+        "blockers": [
+          "archive_visibility_unverified",
+          "current_validity_unverified"
+        ],
+        "decision": "pending",
+        "doc_id": "ID004",
+        "title": "公民换领居民身份证（非京籍）"
+      },
+      {
+        "approved": false,
+        "blockers": [
+          "archive_visibility_unverified",
+          "current_validity_unverified"
+        ],
+        "decision": "pending",
+        "doc_id": "ID005",
+        "title": "公民补领居民身份证（京籍）"
+      },
+      {
+        "approved": false,
+        "blockers": [
+          "archive_visibility_unverified",
+          "current_validity_unverified"
+        ],
+        "decision": "pending",
+        "doc_id": "ID006",
+        "title": "公民补领居民身份证（非京籍）"
+      },
+      {
+        "approved": false,
+        "blockers": [
+          "archive_visibility_unverified",
+          "current_validity_unverified"
+        ],
+        "decision": "pending",
+        "doc_id": "ID007",
+        "title": "公民申领临时身份证（京籍）"
+      },
+      {
+        "approved": false,
+        "blockers": [
+          "archive_visibility_unverified",
+          "current_applicability_unverified",
+          "current_validity_unverified",
+          "materials_completeness_unverified",
+          "raw_html_unavailable"
+        ],
+        "decision": "pending",
+        "doc_id": "PP001",
+        "title": "护照首次申领办理材料"
+      },
+      {
+        "approved": false,
+        "blockers": [
+          "archive_visibility_unverified",
+          "current_applicability_unverified",
+          "current_validity_unverified",
+          "materials_completeness_unverified",
+          "raw_html_unavailable"
+        ],
+        "decision": "pending",
+        "doc_id": "PP002",
+        "title": "护照换发办理材料"
+      },
+      {
+        "approved": false,
+        "blockers": [
+          "archive_visibility_unverified",
+          "current_applicability_unverified",
+          "current_validity_unverified",
+          "materials_completeness_unverified",
+          "raw_html_unavailable"
+        ],
+        "decision": "pending",
+        "doc_id": "PP003",
+        "title": "护照补领办理材料"
+      },
+      {
+        "approved": false,
+        "blockers": [
+          "archive_visibility_unverified",
+          "current_applicability_unverified",
+          "current_validity_unverified",
+          "fee_text_typo_requires_review",
+          "historical_note_requires_review",
+          "materials_completeness_unverified",
+          "raw_html_unavailable"
+        ],
+        "decision": "pending",
+        "doc_id": "HM001",
+        "title": "往来港澳通行证首次申领办理材料"
+      },
+      {
+        "approved": false,
+        "blockers": [
+          "archive_visibility_unverified",
+          "current_applicability_unverified",
+          "current_validity_unverified",
+          "fee_text_typo_requires_review",
+          "materials_completeness_unverified",
+          "raw_html_unavailable"
+        ],
+        "decision": "pending",
+        "doc_id": "HM002",
+        "title": "往来港澳通行证换发办理材料"
+      },
+      {
+        "approved": false,
+        "blockers": [
+          "archive_visibility_unverified",
+          "current_applicability_unverified",
+          "current_validity_unverified",
+          "fee_text_typo_requires_review",
+          "materials_completeness_unverified",
+          "raw_html_unavailable"
+        ],
+        "decision": "pending",
+        "doc_id": "HM003",
+        "title": "往来港澳通行证补发办理材料"
+      },
+      {
+        "approved": false,
+        "blockers": [
+          "archive_visibility_unverified",
+          "current_applicability_unverified",
+          "current_validity_unverified",
+          "materials_completeness_unverified",
+          "raw_html_unavailable"
+        ],
+        "decision": "pending",
+        "doc_id": "OUTBOUND",
+        "title": "出境游办证全攻略：通用渠道与网办范围"
+      },
+      {
+        "approved": false,
+        "blockers": [
+          "applicable_scope_unverified",
+          "archive_marker_requires_visual_check",
+          "archive_visibility_unverified",
+          "current_applicability_unverified",
+          "current_validity_unverified",
+          "materials_completeness_unverified",
+          "parser_preview_requires_review"
+        ],
+        "decision": "pending",
+        "doc_id": "ID002",
+        "title": "公民申领居民身份证（非京籍）"
+      }
+    ],
+    "release_allowed": false
+  },
+  "warnings": [
+    "检测到页面导航或归档提示，请在预览中排除非正文块；排除文字不代表已核实归档状态",
+    "检测到归档标识文字或图像属性，实际可见性与政策状态仍需核验",
+    "未识别全部业务标题，请检查正文分组"
+  ]
+}

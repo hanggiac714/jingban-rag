@@ -1,0 +1,39 @@
+{
+  "cases": [
+    {
+      "name": "signature",
+      "message": "北京居住证签注，网上办理步骤是什么？",
+      "expected": true,
+      "request_id": "1b0b23bc-da9b-4f07-809b-c1b7570142f7"
+    },
+    {
+      "name": "address_change",
+      "message": "我在北京，居住证还在有效期内，地址变更网上办理流程是什么？",
+      "expected": true,
+      "request_id": "dbd9e5c9-230b-43f6-91e7-7c9a7df50484"
+    },
+    {
+      "name": "expired_address",
+      "message": "我在北京，居住证已经过期了，地址变更网上办理流程是什么？",
+      "expected": false,
+      "request_id": "b22e18e4-7529-467c-8b0a-d0cc861f70db"
+    }
+  ],
+  "health": {
+    "status": "ok",
+    "data_mode": "draft",
+    "model": "qwen-plus",
+    "knowledge_documents": 17,
+    "knowledge_sections": 136,
+    "loaded_collection": "beijing_guide_pilot_expanded_f798f177ba3f",
+    "session_storage": "mysql",
+    "vector_model_loaded": false,
+    "retrieval_mode": "direct_fields",
+    "runtime_identity": {
+      "schema_version": 1,
+      "startup_code_sha256": "9428fd28f6be0a544b9cea99b4452e1548a7c55d5344592477ae482bb0f35e33",
+      "disk_code_sha256": "9428fd28f6be0a544b9cea99b4452e1548a7c55d5344592477ae482bb0f35e33",
+      "code_matches_disk": true
+    }
+  }
+}

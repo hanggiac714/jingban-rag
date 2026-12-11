@@ -1,0 +1,93 @@
+[
+  {
+    "source_id": "ID001",
+    "title": "公民申领居民身份证（京籍）_办理指南_首都之窗_北京市人民政府门户网站",
+    "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/sfz/blzn/201806/t20180622_1857527.html",
+    "reviewed_on": "2026-10-26",
+    "acquisition_method": "web_tool_extracted_text",
+    "raw_html_available": false,
+    "snapshot_path": "evidence/ID001.txt",
+    "line_count": 63,
+    "archive_status": "unverified",
+    "effective_status": "unverified",
+    "production_ready": false
+  },
+  {
+    "source_id": "ID002",
+    "title": "公民申领居民身份证（非京籍）_办理指南_首都之窗_北京市人民政府门户网站",
+    "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/sfz/blzn/202609/t20260923_4878113.html",
+    "reviewed_on": "2026-10-26",
+    "acquisition_method": "web_tool_extracted_text",
+    "raw_html_available": false,
+    "snapshot_path": "evidence/ID002.txt",
+    "line_count": 41,
+    "archive_status": "unverified",
+    "effective_status": "unverified",
+    "production_ready": false
+  },
+  {
+    "source_id": "ID003",
+    "title": "公民换领居民身份证（京籍）_办理指南_首都之窗_北京市人民政府门户网站",
+    "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/sfz/blzn/201806/t20180622_1857526.html",
+    "reviewed_on": "2026-10-26",
+    "acquisition_method": "web_tool_extracted_text",
+    "raw_html_available": false,
+    "snapshot_path": "evidence/ID003.txt",
+    "line_count": 70,
+    "archive_status": "unverified",
+    "effective_status": "unverified",
+    "production_ready": false
+  },
+  {
+    "source_id": "ID004",
+    "title": "公民换领居民身份证（非京籍）_办理指南_首都之窗_北京市人民政府门户网站",
+    "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/sfz/blzn/201806/t20180622_1857525.html",
+    "reviewed_on": "2026-10-26",
+    "acquisition_method": "web_tool_extracted_text",
+    "raw_html_available": false,
+    "snapshot_path": "evidence/ID004.txt",
+    "line_count": 69,
+    "archive_status": "unverified",
+    "effective_status": "unverified",
+    "production_ready": false
+  },
+  {
+    "source_id": "ID005",
+    "title": "公民补领居民身份证（京籍）_办理指南_首都之窗_北京市人民政府门户网站",
+    "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/sfz/blzn/201806/t20180622_1857524.html",
+    "reviewed_on": "2026-10-26",
+    "acquisition_method": "web_tool_extracted_text",
+    "raw_html_available": false,
+    "snapshot_path": "evidence/ID005.txt",
+    "line_count": 71,
+    "archive_status": "unverified",
+    "effective_status": "unverified",
+    "production_ready": false
+  },
+  {
+    "source_id": "ID006",
+    "title": "公民补领居民身份证（非京籍）_办理指南_首都之窗_北京市人民政府门户网站",
+    "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/sfz/blzn/201806/t20180622_1857523.html",
+    "reviewed_on": "2026-10-26",
+    "acquisition_method": "web_tool_extracted_text",
+    "raw_html_available": false,
+    "snapshot_path": "evidence/ID006.txt",
+    "line_count": 67,
+    "archive_status": "unverified",
+    "effective_status": "unverified",
+    "production_ready": false
+  },
+  {
+    "source_id": "ID007",
+    "title": "公民申领临时身份证（京籍）_办理指南_首都之窗_北京市人民政府门户网站",
+    "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/sfz/blzn/201806/t20180622_1857522.html",
+    "reviewed_on": "2026-10-26",
+    "acquisition_method": "web_tool_extracted_text",
+    "raw_html_available": false,
+    "snapshot_path": "evidence/ID007.txt",
+    "line_count": 65,
+    "archive_status": "unverified",
+    "effective_status": "unverified",
+    "production_ready": false
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "acquisition_method": "web_tool_selected_text_excerpts",
+  "checked_on": "2026-10-29",
+  "complete_page": false,
+  "excerpts": [
+    {
+      "partial_line": true,
+      "quote": "查看全部材料",
+      "source_line": 115
+    },
+    {
+      "partial_line": true,
+      "quote": "该事项无需提交申请材料",
+      "source_line": 123
+    },
+    {
+      "partial_line": true,
+      "quote": "审查与决定",
+      "source_line": 86
+    }
+  ],
+  "live_dynamic_expansion_verified": false,
+  "observation": "提取结果同时含情形引导与无材料占位，不能推导免交全部材料；承诺时限带办理环节限定。市级受理范围不能泛化为任意区窗口。",
+  "raw_html_available": false,
+  "source_id": "PORTAL",
+  "title": "北京市级申办港澳通行证政务事项文字提取",
+  "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110000000000/a3b7e06c-e60a-4251-bcff-d816333aa8f0.html"
+}

@@ -1,0 +1,6 @@
+# Python 3.12; direct dependencies matching the validated local environment.
+# This is not a full transitive lockfile or proof of a clean installation.
+# Validated Windows/Python 3.12 snapshot: requirements/lock-windows-py312.txt
+-r requirements/runtime.txt
+-r requirements/retrieval.txt
+-r requirements/evaluation.txt

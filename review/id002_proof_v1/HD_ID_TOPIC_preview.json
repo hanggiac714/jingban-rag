@@ -1,0 +1,859 @@
+{
+  "blocks": [
+    {
+      "block_id": 0,
+      "kind": "heading",
+      "location": {
+        "html_block": 5,
+        "tag": "h2"
+      },
+      "text": "网络身份证来了"
+    },
+    {
+      "block_id": 1,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 4,
+        "tag": "div",
+        "text_run": 0
+      },
+      "text": "更多 >"
+    },
+    {
+      "block_id": 2,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 9,
+        "tag": "p"
+      },
+      "text": "《国家网络身份认证公共服务管理办法》自2025年7月15日起施行。在互联网服务中需要登记、核验用户真实身份信息的，可以使用网号、网证依法进行登记、核验。目前，国家网络身份认证公共服务已在部分互联网平台和政务服务、教育考试、文化旅游、医疗卫生、邮政寄递等行业领域开展了试点应用。"
+    },
+    {
+      "block_id": 3,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 20,
+        "tag": "div",
+        "text_run": 0
+      },
+      "text": "国家网络身份认证公共服务与现有认证方式相比，有什么优势？"
+    },
+    {
+      "block_id": 4,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 23,
+        "tag": "div",
+        "text_run": 0
+      },
+      "text": "国家网络身份认证公共服务以保护个人信息安全为首要目标，以匿名化的方式进行身份认证、身份登记，与其他身份认证服务相比具有以下特点..."
+    },
+    {
+      "block_id": 5,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 24,
+        "tag": "div",
+        "text_run": 0
+      },
+      "text": "国家网络身份认证公共服务目前采取了哪些措施确保数据安全？"
+    },
+    {
+      "block_id": 6,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 27,
+        "tag": "div",
+        "text_run": 0
+      },
+      "text": "国家网络身份认证公共服务平台建立了较为完善的安全防护体系，对数据进行分级分类，开展全生命周期安全保护和监测审计，及时修复安全风险和漏洞，能够有效保护数据安全。"
+    },
+    {
+      "block_id": 7,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 28,
+        "tag": "div",
+        "text_run": 0
+      },
+      "text": "推行国家网络身份认证公共服务有哪些法律依据？"
+    },
+    {
+      "block_id": 8,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 31,
+        "tag": "div",
+        "text_run": 0
+      },
+      "text": "国家网络身份认证公共服务具有充足的法律依据。《网络安全法》第24条规定“国家实施网络可信身份战略，支持研究开发安全、方便的电子身份认证技术，推动不同电子身份认证之间的互认”..."
+    },
+    {
+      "block_id": 9,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 32,
+        "tag": "div",
+        "text_run": 0
+      },
+      "text": "《管理办法》对国家网络身份认证公共服务平台保护数据安全，是如何规定的？"
+    },
+    {
+      "block_id": 10,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 35,
+        "tag": "div",
+        "text_run": 0
+      },
+      "text": "《管理办法》严格依照《数据安全法》等法律规定，要求国家网络身份认证公共服务平台采取有力措施，保护数据安全。"
+    },
+    {
+      "block_id": 11,
+      "kind": "heading",
+      "location": {
+        "html_block": 39,
+        "tag": "h2"
+      },
+      "text": "实体身份证换领申领"
+    },
+    {
+      "block_id": 12,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 46,
+        "tag": "div",
+        "text_run": 0
+      },
+      "text": "申领居民身份证"
+    },
+    {
+      "block_id": 13,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 47,
+        "tag": "div",
+        "text_run": 0
+      },
+      "text": "立即办理 >"
+    },
+    {
+      "block_id": 14,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 53,
+        "tag": "div",
+        "text_run": 0
+      },
+      "text": "换领居民身份证"
+    },
+    {
+      "block_id": 15,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 54,
+        "tag": "div",
+        "text_run": 0
+      },
+      "text": "立即办理 >"
+    },
+    {
+      "block_id": 16,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 60,
+        "tag": "div",
+        "text_run": 0
+      },
+      "text": "补领居民身份证"
+    },
+    {
+      "block_id": 17,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 61,
+        "tag": "div",
+        "text_run": 0
+      },
+      "text": "立即办理 >"
+    },
+    {
+      "block_id": 18,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 67,
+        "tag": "div",
+        "text_run": 0
+      },
+      "text": "临时居民身份证"
+    },
+    {
+      "block_id": 19,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 68,
+        "tag": "div",
+        "text_run": 0
+      },
+      "text": "立即办理 >"
+    },
+    {
+      "block_id": 20,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 74,
+        "tag": "div",
+        "text_run": 0
+      },
+      "text": "手把手教您网上办"
+    },
+    {
+      "block_id": 21,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 75,
+        "tag": "div",
+        "text_run": 0
+      },
+      "text": "立即办理 >"
+    },
+    {
+      "block_id": 22,
+      "kind": "heading",
+      "location": {
+        "html_block": 82,
+        "tag": "h2"
+      },
+      "text": "到现场办证简单流程"
+    },
+    {
+      "block_id": 23,
+      "kind": "heading",
+      "location": {
+        "html_block": 87,
+        "tag": "h3"
+      },
+      "text": "现场拍照要求"
+    },
+    {
+      "block_id": 24,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 89,
+        "tag": "p"
+      },
+      "text": "着装要求：\n不着制式服装；不着浅色衣物；不着高领或无袖衣物；不佩戴帽子；不佩戴美瞳、有色隐形眼镜；常戴眼镜的居民应配戴眼镜，但避免镜片反光。"
+    },
+    {
+      "block_id": 25,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 91,
+        "tag": "p"
+      },
+      "text": "饰物：\n不佩戴耳环、耳钉、项链、发箍等非永久性饰物。"
+    },
+    {
+      "block_id": 26,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 93,
+        "tag": "p"
+      },
+      "text": "妆容：\n不得化浓妆；染发不得与头发原色存在显著差异（白发染成黑发除外）；长发者应露出两耳；发型不得梳过高。"
+    },
+    {
+      "block_id": 27,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 95,
+        "tag": "p"
+      },
+      "text": "仪态：\n神态自然，头和脸不得歪斜和侧转。"
+    },
+    {
+      "block_id": 28,
+      "kind": "heading",
+      "location": {
+        "html_block": 99,
+        "tag": "h3"
+      },
+      "text": "录指纹"
+    },
+    {
+      "block_id": 29,
+      "kind": "heading",
+      "location": {
+        "html_block": 102,
+        "tag": "h3"
+      },
+      "text": "交费"
+    },
+    {
+      "block_id": 30,
+      "kind": "heading",
+      "location": {
+        "html_block": 105,
+        "tag": "h3"
+      },
+      "text": "工作人员给您出具身份证领取凭证条"
+    },
+    {
+      "block_id": 31,
+      "kind": "heading",
+      "location": {
+        "html_block": 108,
+        "tag": "h3"
+      },
+      "text": "身份证领取"
+    },
+    {
+      "block_id": 32,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 110,
+        "tag": "p"
+      },
+      "text": "本市户籍\n公民领取时间为：10个工作日；"
+    },
+    {
+      "block_id": 33,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 112,
+        "tag": "p"
+      },
+      "text": "异地户籍\n公民领取时间为：20个工作日。"
+    },
+    {
+      "block_id": 34,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 115,
+        "tag": "p"
+      },
+      "text": "温馨提示：\n年满十六周岁的公民在申请领取、换领、补领《中华人民共和国居民身份证》期间，急需使用《中华人民共和国居民身份证》的，可以申请领取《中华人民共和国临时居民身份证》；未满十六周岁的公民，由监护人代为申领。申领人可以就近向增设了《中华人民共和国临时居民身份证》受理窗口的派出所申请办理。费用为10元（现金、微信或支付宝支付）。"
+    },
+    {
+      "block_id": 35,
+      "kind": "heading",
+      "location": {
+        "html_block": 119,
+        "tag": "h3"
+      },
+      "text": "办理地点"
+    },
+    {
+      "block_id": 36,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 121,
+        "tag": "p"
+      },
+      "text": "申领、换领、补领《中华人民共和国居民身份证》可就近任意派出所办理。"
+    },
+    {
+      "block_id": 37,
+      "kind": "heading",
+      "location": {
+        "html_block": 124,
+        "tag": "h3"
+      },
+      "text": "不需要提前预约"
+    },
+    {
+      "block_id": 38,
+      "kind": "heading",
+      "location": {
+        "html_block": 128,
+        "tag": "h2"
+      },
+      "text": "常见问题"
+    },
+    {
+      "block_id": 39,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 132,
+        "tag": "div",
+        "text_run": 0
+      },
+      "text": "身份证能否异地补办？"
+    },
+    {
+      "block_id": 40,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 134,
+        "tag": "div",
+        "text_run": 0
+      },
+      "text": "2017年7月1日，各地公安机关全面启动居民身份证异地受理、挂失申报和丢失招领工作，对离开常住户口所在地到其他省..."
+    },
+    {
+      "block_id": 41,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 136,
+        "tag": "div",
+        "text_run": 0
+      },
+      "text": "目前居民身份证有效期限有哪几种？"
+    },
+    {
+      "block_id": 42,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 138,
+        "tag": "div",
+        "text_run": 0
+      },
+      "text": "《中华人民共和国居民身份证法》第五条规定，十六周岁以上公民的居民身份证的有效期为十年、二十年、长期。十六周岁至二十五周岁的，发给有效期十年的居民身份证..."
+    },
+    {
+      "block_id": 43,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 140,
+        "tag": "div",
+        "text_run": 0
+      },
+      "text": "办理居民身份证是否必须到户籍所在地派出所，还是全市任意一家均可？"
+    },
+    {
+      "block_id": 44,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 142,
+        "tag": "div",
+        "text_run": 0
+      },
+      "text": "办理居民身份证可就近前往本市任意户籍派出所办理。外省市户籍居民在京首次申领居民身份证的，到居住地户籍派出所办理。换领身份证..."
+    },
+    {
+      "block_id": 45,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 144,
+        "tag": "div",
+        "text_run": 0
+      },
+      "text": "换证时个人照片必须现场拍摄吗？怎样能拍摄一张自己满意的身份证照片？"
+    },
+    {
+      "block_id": 46,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 146,
+        "tag": "div",
+        "text_run": 0
+      },
+      "text": "换领居民身份证时需要本人前往户籍派出所拍摄照片。为提升采像质量，目前在拍摄“多拍优先”的基础上，试点在办证业务比较集中的派出所和社区警务站设置居民身份证自助办理机，让群众对居民身份证照片的采集有更多的选择方式..."
+    },
+    {
+      "block_id": 47,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 148,
+        "tag": "div",
+        "text_run": 0
+      },
+      "text": "20年来不少市民居住地出现变更，新身份证上的住址是沿用旧身份证上的住址，还是以户口簿现住址为准？"
+    },
+    {
+      "block_id": 48,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 150,
+        "tag": "div",
+        "text_run": 0
+      },
+      "text": "《中华人民共和国居民身份证法》第三条规定，居民身份证登记的项目包括：姓名、性别、民族、出生日期、常住户口所在地住址、公民身份号码、本人相片、指纹信息、证件的有效期和签发机关..."
+    },
+    {
+      "block_id": 49,
+      "kind": "heading",
+      "location": {
+        "html_block": 156,
+        "tag": "h2"
+      },
+      "text": "身份证换领的不同场景"
+    },
+    {
+      "block_id": 50,
+      "kind": "heading",
+      "location": {
+        "html_block": 161,
+        "tag": "h3"
+      },
+      "text": "不满16周岁首次申领"
+    },
+    {
+      "block_id": 51,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 163,
+        "tag": "p"
+      },
+      "text": "本市公民首次申领的：\n在监护人陪同的前提下，监护人需要带本人身份证，监护关系材料；"
+    },
+    {
+      "block_id": 52,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 165,
+        "tag": "p"
+      },
+      "text": "异地公民首次申领的：\n在监护人陪同的前提下，监护人需要带本人身份证，再带上首次申领人的户口本、出生证明、证明首次申领人与监护人的关系证明。"
+    },
+    {
+      "block_id": 53,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 167,
+        "tag": "p"
+      },
+      "text": "首次申领需提供申领人《居民户口簿》。"
+    },
+    {
+      "block_id": 54,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 170,
+        "tag": "p"
+      },
+      "text": "温馨提示：\n现场可复印身份证，为节省您的办理时间，您可提前带上身份证的复印件，免去到办证现场复印身份证的时间。"
+    },
+    {
+      "block_id": 55,
+      "kind": "heading",
+      "location": {
+        "html_block": 174,
+        "tag": "h3"
+      },
+      "text": "到期换领"
+    },
+    {
+      "block_id": 56,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 176,
+        "tag": "p"
+      },
+      "text": "《中华人民共和国居民身份证法》第五条规定，十六周岁以上公民的居民身份证的有效期为十年，二十年，长期，十六周岁至二十五周岁的，发给有效期十年的居民身份证；二十六周岁至四十五周岁的，发给有效期二十年的居民身份证；四十六周岁以上的，发给长期有效的居民身份证。未满十六周岁的公民，自愿申请领取居民身份证的，发给有效期五年的居民身份证。"
+    },
+    {
+      "block_id": 57,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 178,
+        "tag": "p"
+      },
+      "text": "温馨提示：\n1. 需要带旧身份证，本人到场；2. 交费20元（现金、微信或支付宝支付）。"
+    },
+    {
+      "block_id": 58,
+      "kind": "heading",
+      "location": {
+        "html_block": 182,
+        "tag": "h3"
+      },
+      "text": "丢失补领或损坏换领、姓名变更等其他原因换领"
+    },
+    {
+      "block_id": 59,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 184,
+        "tag": "p"
+      },
+      "text": "丢失补领或损坏换领"
+    },
+    {
+      "block_id": 60,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 186,
+        "tag": "p"
+      },
+      "text": "(1)本人到场；"
+    },
+    {
+      "block_id": 61,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 187,
+        "tag": "p"
+      },
+      "text": "(2)需提供丢失补领或损坏换领《中华人民共和国居民身份证》书面申请；"
+    },
+    {
+      "block_id": 62,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 188,
+        "tag": "p"
+      },
+      "text": "(3)交费40元(现金、微信或支付宝支付)。"
+    },
+    {
+      "block_id": 63,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 189,
+        "tag": "p"
+      },
+      "text": "姓名变更换领"
+    },
+    {
+      "block_id": 64,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 191,
+        "tag": "p"
+      },
+      "text": "(1)提交书面申请材料，带本人户口本、身份证复印件，派出所受理上报后，由分局进行审批；"
+    },
+    {
+      "block_id": 65,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 192,
+        "tag": "p"
+      },
+      "text": "(2)交费20元(现金、微信或支付宝支付)。"
+    },
+    {
+      "block_id": 66,
+      "kind": "heading",
+      "location": {
+        "html_block": 195,
+        "tag": "h3"
+      },
+      "text": "临时居民身份证申领"
+    },
+    {
+      "block_id": 67,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 197,
+        "tag": "p"
+      },
+      "text": "(1)\n年满十六周岁的公民\n在申请领取、换领、补领《中华人民共和国居民身份证》期间，急需使用《中华人民共和国居民身份证》的，可以申请领取《中华人民共和国临时居民身份证》；"
+    },
+    {
+      "block_id": 68,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 199,
+        "tag": "p"
+      },
+      "text": "(2)\n未满十六周岁的公民\n，由监护人代为申领；"
+    },
+    {
+      "block_id": 69,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 201,
+        "tag": "p"
+      },
+      "text": "(3)申领人可以就近向增设了《中华人民共和国临时居民身份证》受理窗口的派出所申请办理。费用为10元（现金、微信或支付宝支付）。"
+    },
+    {
+      "block_id": 70,
+      "kind": "heading",
+      "location": {
+        "html_block": 205,
+        "tag": "h2"
+      },
+      "text": "办理地点"
+    },
+    {
+      "block_id": 71,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 204,
+        "tag": "div",
+        "text_run": 0
+      },
+      "text": "更多 >"
+    },
+    {
+      "block_id": 72,
+      "kind": "heading",
+      "location": {
+        "html_block": 211,
+        "tag": "h3"
+      },
+      "text": "北京市公安局海淀分局花园路派出所"
+    },
+    {
+      "block_id": 73,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 213,
+        "tag": "p"
+      },
+      "text": "海淀区花园东路9号"
+    },
+    {
+      "block_id": 74,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 214,
+        "tag": "p"
+      },
+      "text": "全天: 上午9:00-12:00,下午14:00-17:30"
+    },
+    {
+      "block_id": 75,
+      "kind": "heading",
+      "location": {
+        "html_block": 217,
+        "tag": "h3"
+      },
+      "text": "北京市公安局海淀分局中关村派出所"
+    },
+    {
+      "block_id": 76,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 219,
+        "tag": "p"
+      },
+      "text": "海淀区中关村南三街甲15号"
+    },
+    {
+      "block_id": 77,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 220,
+        "tag": "p"
+      },
+      "text": "全天: 上午9:00-12:00,下午14:00-17:30"
+    },
+    {
+      "block_id": 78,
+      "kind": "heading",
+      "location": {
+        "html_block": 223,
+        "tag": "h3"
+      },
+      "text": "北京市公安局海淀分局西三旗派出所"
+    },
+    {
+      "block_id": 79,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 225,
+        "tag": "p"
+      },
+      "text": "海淀区西三旗花园三里75号"
+    },
+    {
+      "block_id": 80,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 226,
+        "tag": "p"
+      },
+      "text": "全天: 上午9:00-12:00,下午14:00-17:30"
+    },
+    {
+      "block_id": 81,
+      "kind": "heading",
+      "location": {
+        "html_block": 229,
+        "tag": "h3"
+      },
+      "text": "北京市公安局海淀分局西北旺派出所"
+    },
+    {
+      "block_id": 82,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 231,
+        "tag": "p"
+      },
+      "text": "海淀区唐家岭北环路2号院1号楼"
+    },
+    {
+      "block_id": 83,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 232,
+        "tag": "p"
+      },
+      "text": "全天: 上午9:00-12:00,下午14:00-17:30"
+    },
+    {
+      "block_id": 84,
+      "kind": "heading",
+      "location": {
+        "html_block": 235,
+        "tag": "h3"
+      },
+      "text": "北京市公安局海淀分局四季青派出所"
+    },
+    {
+      "block_id": 85,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 237,
+        "tag": "p"
+      },
+      "text": "海淀区常润路36号"
+    },
+    {
+      "block_id": 86,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 238,
+        "tag": "p"
+      },
+      "text": "全天: 上午9:00-12:00,下午14:00-17:30"
+    },
+    {
+      "block_id": 87,
+      "kind": "heading",
+      "location": {
+        "html_block": 241,
+        "tag": "h3"
+      },
+      "text": "北京市公安局海淀分局永定路派出所"
+    },
+    {
+      "block_id": 88,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 243,
+        "tag": "p"
+      },
+      "text": "海淀区西四环中路43号"
+    },
+    {
+      "block_id": 89,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 244,
+        "tag": "p"
+      },
+      "text": "全天: 上午9:00-12:00,下午14:00-17:30"
+    }
+  ],
+  "character_count": 2737,
+  "filename": "HD_ID_TOPIC.html",
+  "ocr_performed": false,
+  "parser_version": "preview-v3",
+  "preview_id": "b80a4f73ac8e8a5d711a4a60e36894b0690077b9b53e0d246fbc7207dfc93fef",
+  "risk_findings": [],
+  "source_file": "source.html",
+  "source_sha256": "cd46117f9137f339ca241368293ea23442e12d25e9a6503011a32750cb576d1c",
+  "source_url": "https://www.bjhd.gov.cn/ztzx/2025/webIdCard/",
+  "title": "身份证换领申领服务站",
+  "warnings": [
+    "未识别稳定正文容器，使用页面正文回退；请检查导航和重复内容",
+    "正文含图片，图片中的文字未执行OCR",
+    "网页解析不执行JavaScript，无法据此确认动态材料或归档标识的实际显示状态"
+  ]
+}

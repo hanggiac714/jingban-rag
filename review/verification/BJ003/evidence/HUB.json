@@ -1,0 +1,22 @@
+{
+  "acquisition_method": "web_tool_selected_text_excerpts",
+  "checked_on": "2026-10-29",
+  "complete_page": false,
+  "excerpts": [
+    {
+      "partial_line": true,
+      "quote": "我的居住地址变了",
+      "source_line": 18
+    },
+    {
+      "partial_line": true,
+      "quote": "已归档",
+      "source_line": 40
+    }
+  ],
+  "live_dynamic_expansion_verified": false,
+  "raw_html_available": false,
+  "source_id": "HUB",
+  "title": "居住证办理专题的事项入口对照",
+  "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/"
+}

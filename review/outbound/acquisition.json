@@ -1,0 +1,26 @@
+{
+  "checked_on": "2026-10-27",
+  "acquisition_method": "web_tool_line_excerpt",
+  "complete_page_snapshots": false,
+  "raw_html_available": false,
+  "sources": [
+    {
+      "sid": "NIA_PASSPORT",
+      "url": "https://www.nia.gov.cn/n741445/n741604/n741648/c816419/content.html",
+      "captured_lines": 230,
+      "snapshot_path": "review/outbound/evidence/NIA_PASSPORT.txt"
+    },
+    {
+      "sid": "NIA_HK",
+      "url": "https://www.nia.gov.cn/n741440/n741587/n1316094/n1355872/c1559612/content.html",
+      "captured_lines": 201,
+      "snapshot_path": "review/outbound/evidence/NIA_HK.txt"
+    },
+    {
+      "sid": "NIA_PASSPORT_ALT",
+      "url": "https://www.nia.gov.cn/n741445/n741604/n1787214/c1817831/content.html",
+      "captured_lines": 193,
+      "snapshot_path": "review/outbound/evidence/NIA_PASSPORT_ALT.txt"
+    }
+  ]
+}

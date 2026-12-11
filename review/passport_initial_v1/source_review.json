@@ -1,0 +1,45 @@
+{
+  "checked_on": "2026-11-05",
+  "sections": [
+    {
+      "section_id": "PP001:eligibility",
+      "normalized_text_present": true
+    },
+    {
+      "section_id": "PP001:materials",
+      "normalized_text_present": true
+    },
+    {
+      "section_id": "PP001:delivery",
+      "normalized_text_present": true
+    },
+    {
+      "section_id": "PP001:validity",
+      "normalized_text_present": true
+    },
+    {
+      "section_id": "PP001:processing_time",
+      "normalized_text_present": true
+    },
+    {
+      "section_id": "PP001:fees",
+      "normalized_text_present": true
+    }
+  ],
+  "archive_observation": [
+    {
+      "alt": "已归档",
+      "height": 0,
+      "parent_display": "none",
+      "width": 0
+    }
+  ],
+  "grants_publication": false,
+  "raw_html_saved": false,
+  "evidence_hashes": {
+    "archive-observation.json": "266c5042f67af6f9e07bd53c6113d5182e326b615887c66180acfb4b2063f639",
+    "materials.jpg": "323c698e0b948923a493ecb5087b0bf94e01c9fc84ec9f580858cb325ccf1caf",
+    "official-dom.txt": "71df9fe22270b0b9a4638bcbee6e1a7d171e5995ab92da904e9cdc5cace0456f",
+    "official-visible.txt": "07a5a43c203a2e0959e38561ba9861b3d20925e6a8f71b4201947945eef0486a"
+  }
+}

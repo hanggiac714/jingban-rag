@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "active_pointer_sha256": "573e0a33c5c6f06c8506f89a2cae84a0618de236ba9dc62b37a545cf84bf835b",
+  "active_documents": 17,
+  "supplemental_records": 49,
+  "registered_unique_urls": 58,
+  "matches": [
+    {
+      "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110109000000/3db196db-180d-474f-9f01-8542a1eae9a8.html?locationCode=110109000000&serverType=1001",
+      "match_method": "same_url_without_fragment_only",
+      "already_registered": false,
+      "matches": [],
+      "meaning": "same page may support different fields; not an automatic content/validity decision"
+    }
+  ],
+  "scope": "active documents and review/*/sources.json registries; excludes unregistered pending candidates and unknown mirrors",
+  "network_called": false,
+  "model_called": false,
+  "database_access": false
+}

@@ -1,0 +1,252 @@
+{
+  "summary": {
+    "planned": 48,
+    "attempted": 48,
+    "scored": 48,
+    "errors": 0,
+    "skipped": 0,
+    "mean_faithfulness": 0.9415584415584415,
+    "perfect_scored_samples": 41,
+    "complete": true,
+    "independent_answer_accuracy": false
+  },
+  "breakdown": [
+    {
+      "group": "batch",
+      "value": "annotation_dialogue_v1",
+      "scored": 9,
+      "mean": 0.9722222222222222,
+      "perfect": 8
+    },
+    {
+      "group": "batch",
+      "value": "business_balanced_fixed_v3",
+      "scored": 7,
+      "mean": 0.9795918367346939,
+      "perfect": 6
+    },
+    {
+      "group": "batch",
+      "value": "natural_dialogue_v2",
+      "scored": 11,
+      "mean": 0.8636363636363636,
+      "perfect": 9
+    },
+    {
+      "group": "batch",
+      "value": "outbound_branch_acceptance_fixed_v2",
+      "scored": 5,
+      "mean": 1.0,
+      "perfect": 5
+    },
+    {
+      "group": "batch",
+      "value": "outbound_concise_v2",
+      "scored": 7,
+      "mean": 1.0,
+      "perfect": 7
+    },
+    {
+      "group": "batch",
+      "value": "residence_overview_v6",
+      "scored": 5,
+      "mean": 0.8675324675324676,
+      "perfect": 3
+    },
+    {
+      "group": "batch",
+      "value": "temporary_online_v2",
+      "scored": 4,
+      "mean": 0.9375,
+      "perfect": 3
+    },
+    {
+      "group": "domain",
+      "value": "hk",
+      "scored": 12,
+      "mean": 1.0,
+      "perfect": 12
+    },
+    {
+      "group": "domain",
+      "value": "identity",
+      "scored": 12,
+      "mean": 0.9791666666666666,
+      "perfect": 11
+    },
+    {
+      "group": "domain",
+      "value": "passport",
+      "scored": 12,
+      "mean": 0.9791666666666666,
+      "perfect": 11
+    },
+    {
+      "group": "domain",
+      "value": "residence",
+      "scored": 12,
+      "mean": 0.8079004329004329,
+      "perfect": 7
+    },
+    {
+      "group": "status",
+      "value": "answer",
+      "scored": 23,
+      "mean": 0.9891304347826086,
+      "perfect": 22
+    },
+    {
+      "group": "status",
+      "value": "needs_review",
+      "scored": 25,
+      "mean": 0.8977922077922078,
+      "perfect": 19
+    }
+  ],
+  "low_score_items": [
+    {
+      "id": "b5ecc560-8921-46a9-a3cf-d3898ff22cb2",
+      "domain": "identity",
+      "batch": "temporary_online_v2",
+      "status": "needs_review",
+      "faithfulness": 0.75,
+      "unsupported": [
+        {
+          "statement": "你已说明的年龄或正式证办理状态与这份网办说明的前置条件不符；暂不提供可照办的步骤，请先核对正式证受理与签发状态。",
+          "reason": "用户自述15岁，而来源正文要求16周岁以上，年龄条件不符；但用户未说明正式证办理状态，来源也未确认其正式证受理与签发状态，因此“正式证办理状态与前置条件不符”缺乏支持。",
+          "verdict": 0
+        }
+      ]
+    },
+    {
+      "id": "f2d1f997-5016-4f2b-aba1-364c939b700b",
+      "domain": "residence",
+      "batch": "residence_overview_v6",
+      "status": "needs_review",
+      "faithfulness": 0.9090909090909091,
+      "unsupported": [
+        {
+          "statement": "线上签注材料：现有指南明确列出的是线下签注材料，暂不能把它当作线上提交清单。",
+          "reason": "sources中未提供任何线下签注材料清单，也没有“现有指南明确列出线下签注材料”的内容，无法支持该陈述。",
+          "verdict": 0
+        }
+      ]
+    },
+    {
+      "id": "0ca8353c-8c6c-4739-8a09-f3c46f758012",
+      "domain": "residence",
+      "batch": "natural_dialogue_v2",
+      "status": "needs_review",
+      "faithfulness": 0.25,
+      "unsupported": [
+        {
+          "statement": "线上签注材料：现有指南明确列出的是线下签注材料，暂不能把它当作线上提交清单。",
+          "reason": "来源中未列出线上或线下签注材料清单，也未说明现有指南明确列出的是线下签注材料，因此该陈述无来源支持。",
+          "verdict": 0
+        },
+        {
+          "statement": "当前缺少完整线上材料依据，请通过官方签注渠道核对实际提交要求。",
+          "reason": "来源仅提供费用和签注渠道信息，未提供线上材料依据，因此“缺少完整线上材料依据”有支持；但“请通过官方签注渠道核对实际提交要求”属于建议性表述，来源未直接支持该指令。",
+          "verdict": 0
+        },
+        {
+          "statement": "流程参考不代表线上材料已经补齐。",
+          "reason": "来源未涉及线上材料是否补齐或流程参考的性质，该陈述无来源支持。",
+          "verdict": 0
+        }
+      ]
+    },
+    {
+      "id": "7df0129e-38ec-46a4-be64-d648509d7610",
+      "domain": "residence",
+      "batch": "natural_dialogue_v2",
+      "status": "needs_review",
+      "faithfulness": 0.25,
+      "unsupported": [
+        {
+          "statement": "线上签注材料：现有指南明确列出的是线下签注材料，暂不能把它当作线上提交清单。",
+          "reason": "sources中未列出线上或线下签注材料清单，也没有说明现有指南明确列出的是线下签注材料，因此该陈述无来源支持。",
+          "verdict": 0
+        },
+        {
+          "statement": "当前缺少完整线上材料依据，请通过官方签注渠道核对实际提交要求。",
+          "reason": "sources仅说明可通过微信公众号、小程序或属地派出所办理签注，未提供线上材料依据，也未明确要求通过官方渠道核对实际提交要求，因此该陈述无来源支持。",
+          "verdict": 0
+        },
+        {
+          "statement": "流程参考不代表线上材料已经补齐。",
+          "reason": "sources未讨论线上材料是否补齐，也未对“流程参考”与“线上材料”的关系作出说明，因此该陈述无来源支持。",
+          "verdict": 0
+        }
+      ]
+    },
+    {
+      "id": "85adfefb-3890-4d05-9d44-5d6b72f305cc",
+      "domain": "residence",
+      "batch": "residence_overview_v6",
+      "status": "needs_review",
+      "faithfulness": 0.42857142857142855,
+      "unsupported": [
+        {
+          "statement": "线上签注材料：现有指南明确列出的是线下签注材料，暂不能把它当作线上提交清单。",
+          "reason": "来源中未列出线上或线下签注材料，也未说明现有指南明确列出的是线下材料，因此该陈述无来源支持。",
+          "verdict": 0
+        },
+        {
+          "statement": "当前缺少完整线上材料依据，请通过官方签注渠道核对实际提交要求。",
+          "reason": "来源仅提供签注渠道、费用和条件，未提供线上材料清单，因此“缺少完整线上材料依据”有支持；但“请通过官方签注渠道核对实际提交要求”属于建议性表述，且来源未明确要求用户核对材料，整体不能视为完全由来源支持。",
+          "verdict": 0
+        },
+        {
+          "statement": "流程参考不代表线上材料已经补齐。",
+          "reason": "来源未提供线上材料清单，也未说明流程参考与线上材料是否补齐的关系，该陈述无来源支持。",
+          "verdict": 0
+        },
+        {
+          "statement": "仅知道证件未过期，不能确认已达到签注时间范围或个人可受理；请按原文条件和当前官方页面核对。",
+          "reason": "来源中的办理条件为“居住证已满11个月尚不满18个月”，用户仅自述未过期，确实不能据此确认满足时间范围；但“请按原文条件和当前官方页面核对”属于建议性表述，来源未要求用户核对当前官方页面，整体不能视为完全由来源支持。",
+          "verdict": 0
+        }
+      ]
+    },
+    {
+      "id": "c6ab7310-3c25-4ef9-af73-bc7dad1bf73c",
+      "domain": "residence",
+      "batch": "business_balanced_fixed_v3",
+      "status": "needs_review",
+      "faithfulness": 0.8571428571428571,
+      "unsupported": [
+        {
+          "statement": "线上签注材料：现有指南明确列出的是线下签注材料，暂不能把它当作线上提交清单。",
+          "reason": "来源中并未明确列出线下签注材料，也未对线上与线下材料作此区分；该陈述关于“现有指南明确列出的是线下签注材料”缺乏来源支持。",
+          "verdict": 0
+        }
+      ]
+    },
+    {
+      "id": "29c7f590-5d8e-4cfa-af2f-419fa07a6051",
+      "domain": "passport",
+      "batch": "annotation_dialogue_v1",
+      "status": "answer",
+      "faithfulness": 0.75,
+      "unsupported": [
+        {
+          "statement": "按省级公安机关出入境管理机构报经国家移民管理局批准，可能需提交其他材料，具体以现场或系统提示为准。",
+          "reason": "S1办理材料第（四）项仅规定省级公安机关出入境管理机构报经国家移民管理局批准的其他材料，未提及“具体以现场或系统提示为准”，该补充表述无来源支持。",
+          "verdict": 0
+        }
+      ]
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 81165,
+    "completion_tokens": 24939,
+    "total_tokens": 106104
+  },
+  "returned_models": [
+    "deepseek-v4-pro-0813"
+  ],
+  "report_sha256": "0e7028c6f3f1d9459dc3c482895b365e1b859f73fb48d4260575e4615de97ff2",
+  "historical_multiple_application_versions": true,
+  "independent_evaluation": false
+}

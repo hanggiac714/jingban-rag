@@ -1,0 +1,21 @@
+{
+  "completed_business_rows": 48,
+  "business_errors_final_run": 0,
+  "retained_earlier_business_errors": 1,
+  "calibration_pairs_final": 7,
+  "calibration_pairs_passed_final": 7,
+  "scoring_and_calibration_api_calls": 154,
+  "scoring_and_calibration_usage": {
+    "prompt_tokens": 116902,
+    "completion_tokens": 51656,
+    "total_tokens": 168558
+  },
+  "connectivity_probe_calls": 2,
+  "connectivity_probe_tokens": 111,
+  "price_estimated": false,
+  "credential_logged": false,
+  "model": "deepseek-v4-pro-0813",
+  "endpoint_host": "maas.qianwenaiapi.com",
+  "thinking_disabled_final": true,
+  "max_output_tokens_final": 8192
+}

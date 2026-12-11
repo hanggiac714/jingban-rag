@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "active_pointer_sha256": "573e0a33c5c6f06c8506f89a2cae84a0618de236ba9dc62b37a545cf84bf835b",
+  "active_documents": 17,
+  "supplemental_records": 50,
+  "registered_unique_urls": 59,
+  "matches": [
+    {
+      "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110109000000/3db196db-180d-474f-9f01-8542a1eae9a8.html?locationCode=110109000000&serverType=1001",
+      "match_method": "same_url_without_fragment_only",
+      "already_registered": true,
+      "matches": [
+        {
+          "source_id": "BJHMMTG_OFFICE",
+          "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110109000000/3db196db-180d-474f-9f01-8542a1eae9a8.html?locationCode=110109000000&serverType=1001",
+          "registry": "review/hk_locations/sources.json",
+          "kind": "supplemental_record",
+          "snapshot_sha256": "f0582d388d2d50f62bda0873d20c903ff2b113686309be7c07b917cba94094f4",
+          "scope": "仅展示该港澳通行证官方事项页所列办公信息；不确认个人、签注或具体办理类型可在该窗口受理，出发前须核对官方预约与当前办公安排。",
+          "supports_docs": [
+            "HM001",
+            "HM002",
+            "HM003"
+          ]
+        }
+      ],
+      "meaning": "same page may support different fields; not an automatic content/validity decision"
+    }
+  ],
+  "scope": "active documents and review/*/sources.json registries; excludes unregistered pending candidates and unknown mirrors",
+  "network_called": false,
+  "model_called": false,
+  "database_access": false
+}

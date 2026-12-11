@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "scope": "id002_proof_v1",
+  "files": {
+    "review/id002_proof_v1/acquire.py": "d203bf6ecb810a98ad1ffe11e43b493b41f87634aebd4ee6b64ced5a4c1df1e1",
+    "review/id002_proof_v1/acquisition.json": "46ee95f8d9c232349aefe4eb5e450c84d7a28621a6960265ca55beeebbb65fd5",
+    "review/id002_proof_v1/after_parser.json": "c76de329fd3a8d8da04d417509745666be9686b771e849c9a1879eada7b3ffad",
+    "review/id002_proof_v1/before_parser.json": "c1796d104c29677479b8046cd6be76fdb4fd8df39bdb7decc9fa23238fa3f1fa",
+    "review/id002_proof_v1/HD_ID_FAQ.html": "f4bc819ac725bf4c5b99b76227218f119d056da4550960f17d99ed019243e05c",
+    "review/id002_proof_v1/HD_ID_FAQ_preview.json": "d52e608f635dc7e4ef603d455dbac53545331aa53bb9dc1228330aa1bee188cc",
+    "review/id002_proof_v1/HD_ID_TOPIC.html": "cd46117f9137f339ca241368293ea23442e12d25e9a6503011a32750cb576d1c",
+    "review/id002_proof_v1/HD_ID_TOPIC_preview.json": "9b7bd6a78dac357ed643a8ba86017162bf3b48bca38265fe0c55592ada89686e",
+    "review/id002_proof_v1/preparation_receipt.json": "d9ada09ceda6a4127fb4ea1587eb40b36fee31afdc818e30404c3b2f50c7c882",
+    "review/id002_proof_v1/prepare.py": "faca6e1a0765ed9c517810f1e8c634e91dfff5763d0b7c37a9086b05a1b84085",
+    "review/id002_proof_v1/runtime_receipt.json": "4f2c139e6f0d3862ee13d09543b1460eb3eeaddea53133daafa730bee8f856fe",
+    "review/id002_proof_v1/source_decisions.json": "6eeb47f98ccc2735974edb8bdcb644a00582d33784d56b1365a8b87e2f7e605d",
+    "review/id002_proof_v1/verify_runtime.py": "869a3a0be350fa7d6c9e7edf1dd244cd09aeab9fed5725c1952eeae8c09a5fdb",
+    "review/id002_proof_v1/待补证事项.md": "f79cb3089f26c02f760009fedb9126d92846e2c7ebf80d72a65b35d56f48f10e",
+    "review/id002_proof_v1/采集与解析验收.md": "162918972cf78068cc14aaaec8aa94d83b63dcec6831eb169b31bf0334477c1a",
+    "document_import.py": "b68122dd748961d98a00edda04c295958a5ca6fbdec9d0f542151a1dd27d520b",
+    "test_document_import.py": "dc46fe74bb6bb93f9bfabf3e2993b58221d4833affce78397e0cc035f92035b2",
+    "run/id002_proof_full.log": "797448f0860e8fffd2fe44de9f8c0afc377deeb8fb3f98599815cc9c1f23fd50",
+    "README.md": "a62f54775400cd8ec3fbef2086c892f5f0d480adb773413cf013f77d21edded5",
+    "docs/自动解析与导入预览.md": "1f96ff5a86ed149f952c0bfbf29fbedcb22e94a40e8928e74f22c95faadf5165",
+    "docs/阶段进度.md": "e17fc232cdef0ec965aa5ff1a8740c162cc524ba2ff3b0d8211b13786b6925f2"
+  }
+}

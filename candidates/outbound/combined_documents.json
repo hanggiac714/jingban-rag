@@ -1,0 +1,2275 @@
+[
+  {
+    "acquisition_method": "web_tool_extracted_text",
+    "archive_marker_in_extracted_text": true,
+    "archive_status": "unverified",
+    "blockers": [
+      "raw_html_unavailable",
+      "archive_visibility_unverified",
+      "current_applicability_unverified"
+    ],
+    "collected_on": "2026-10-26",
+    "collection_timezone": "Asia/Shanghai",
+    "doc_id": "BJ001",
+    "effective_status": "unverified",
+    "material_rules": [
+      {
+        "evidence": {
+          "line_end": 36,
+          "line_start": 32,
+          "quote": "　　1.身份证明\n\n　　本人居民身份证或居民户口簿或原籍公安机关出具的身份证明。\n\n　　注：网上申请居住证，需本人的二代居民身份证。",
+          "snapshot_path": "evidence/BJ001.txt",
+          "source_id": "BJ001"
+        },
+        "logic": "any_of",
+        "rule_id": "BJ001:identity_offline",
+        "subject": "identity",
+        "when": {
+          "channel": "offline"
+        }
+      },
+      {
+        "evidence": {
+          "line_end": 36,
+          "line_start": 34,
+          "quote": "　　本人居民身份证或居民户口簿或原籍公安机关出具的身份证明。\n\n　　注：网上申请居住证，需本人的二代居民身份证。",
+          "snapshot_path": "evidence/BJ001.txt",
+          "source_id": "BJ001"
+        },
+        "logic": "channel_specific",
+        "rule_id": "BJ001:identity_online",
+        "subject": "identity",
+        "when": {
+          "channel": "online"
+        }
+      },
+      {
+        "evidence": {
+          "line_end": 42,
+          "line_start": 38,
+          "quote": "　　2.居住时间证明\n\n　　有效期已满5个月且不到7个月的《北京市居住登记卡》，或在京连续缴纳6个月纳税凭证或社保凭证，或有效的《工作居住证》。\n\n　　注：连续缴纳6个月的起止时间是指，申领当月的上上月前推连续缴纳6个月。",
+          "snapshot_path": "evidence/BJ001.txt",
+          "source_id": "BJ001"
+        },
+        "logic": "any_of",
+        "rule_id": "BJ001:residence_duration",
+        "subject": "residence_duration",
+        "when": {}
+      },
+      {
+        "evidence": {
+          "line_end": 68,
+          "line_start": 44,
+          "quote": "　　3.合法稳定就业、合法稳定住所、连续就读证明之一：\n\n　　(1)若以《北京市居住登记卡》作为居住时间证明：\n\n　　①选择合法稳定就业的，即提供下列任一形式材料：\n\n　　a.加盖在京用人单位公章且有6个月以上尚未履行期限的劳动合同或聘用合同或劳动关系证明；\n\n　　b.由本市工商管理部门核发的距经营期限届满不少于6个月的营业执照；\n\n　　②选择合法稳定住所的，即提供下列任一形式材料：\n\n　　a.居住自有住房的：提供《房屋所有权证》或《不动产权证书》，若尚未取得《房屋所有权证》或《不动产权证书》，提供商品房买卖网签合同；\n　　b.租住房屋的：租住居民户房屋的，提供《房屋所有权证》或《不动产权证书》或商品房买卖网签合同的原件或复印件，以及尚有6个月以上租期且记载有房屋详细地址，出租人和承租人双方姓名、居民身份证号码、联系方式、租赁期限的房屋租赁合同或协议；租住农村宅基地房屋的，提供房屋所有人《居民户口簿》首页和本人页复印件，以及尚有6个月以上租期且记载有房屋详细地址，出租人和承租人双方姓名、居民身份证号码、联系方式、租赁期限的房屋租赁合同或协议；\n\n　　c.居住在学校、医院、研究所等机关、企事业单位的：提供加盖单位人事或保卫部门公章的居住证明。\n\n　　③选择连续就读的，即提供下列任一形式材料：\n\n　　a.在本市小学、中学取得学籍并就读的提供由学校出具的本人学生证（包含中小学学生卡）。\n\n　　b.在本市中等职业学校、普通高等学校和具有研究生培养资格的科研机构取得学籍并接受全日制学历教育的，提供所在学校或科研机构出具的本人学生证。\n\n　　注：办理人选择合法稳定就业或连续就读，若现住地址与《北京市居住登记卡》不一致，还须提供与所填现住地址一致的在京住所证明。\n　　(2)若以纳税凭证或社保凭证或有效的工作居住证作为居住时间证明的，可按合法稳定就业申领居住证，纳税凭证或社保凭证或有效的工作居住证亦可作为合法稳定就业证明，办理人还需提供在京住所证明。",
+          "snapshot_path": "evidence/BJ001.txt",
+          "source_id": "BJ001"
+        },
+        "logic": "source_text_only",
+        "rule_id": "BJ001:basis_branches",
+        "subject": "qualification_basis",
+        "when": {}
+      },
+      {
+        "evidence": {
+          "line_end": 72,
+          "line_start": 70,
+          "quote": "　　4.个人近期照片\n\n　　如线下办理，需携带本人近期1寸白底正面免冠彩色证件照片1张。",
+          "snapshot_path": "evidence/BJ001.txt",
+          "source_id": "BJ001"
+        },
+        "logic": "required_if",
+        "rule_id": "BJ001:photo_offline",
+        "subject": "photo",
+        "when": {
+          "channel": "offline"
+        }
+      },
+      {
+        "evidence": {
+          "line_end": 80,
+          "line_start": 74,
+          "quote": "　　5.代办人证明(如代办需提供)\n\n　　(1)代办人的居民身份证或居民户口簿或原籍公安机关出具的身份证明；\n\n　　(2)医学出生证明、居民户口簿、结婚证等能够证明存在监护、亲属关系的证明；\n\n　　(3)书面委托书(未满16周岁未成年人除外)。",
+          "snapshot_path": "evidence/BJ001.txt",
+          "source_id": "BJ001"
+        },
+        "logic": "conditional_package",
+        "rule_id": "BJ001:proxy_package",
+        "subject": "proxy_documents",
+        "when": {
+          "proxy": true
+        }
+      }
+    ],
+    "matter_id": "pilot:BJ001",
+    "official_matter_code": null,
+    "page_display_date": "2025-11-04",
+    "parser_version": "section-parser-v1",
+    "production_ready": false,
+    "raw_html_available": false,
+    "region": {
+      "city": "北京市",
+      "district": null
+    },
+    "review_state": "draft",
+    "sections": [
+      {
+        "evidence_lines": [
+          15,
+          17,
+          19,
+          21
+        ],
+        "heading": "办理条件：",
+        "heading_line": 13,
+        "kind": "eligibility",
+        "section_id": "BJ001:eligibility",
+        "text": "符合以下条件之一的，可以申领《北京市居住证》(包括卡换证)：\n1.来京人员在京居住6个月以上，并符合在京有合法稳定就业、合法稳定住所、连续就读条件之一，可向所在居住地公安派出所申领《北京市居住证》。\n2.申请人的《北京市居住登记卡》有效期已满5个月且不到7个月，同时符合“在京有合法稳定就业、合法稳定住所、连续就读”条件之一的，可申请办理《北京市居住登记卡》换领《北京市居住证》。\n注：外国人、港澳台居民和华侨的服务管理，按照国家有关规定执行。"
+      },
+      {
+        "evidence_lines": [
+          25,
+          27,
+          28
+        ],
+        "heading": "办理方式：",
+        "heading_line": 23,
+        "kind": "handling_method",
+        "section_id": "BJ001:handling_method",
+        "text": "1.本人办理：不符合委托代办条件的，由本人办理。\n2.委托代办：未满16周岁的未成年人、行动不便的老年人和残疾人等，可以由其监护人、近亲属代为申领《北京市居住证》。\n注：网上申请只接受本人持二代身份证办理，不能代办。"
+      },
+      {
+        "evidence_lines": [
+          32,
+          34,
+          36,
+          38,
+          40,
+          42,
+          44,
+          46,
+          48,
+          50,
+          52,
+          54,
+          56,
+          57,
+          59,
+          61,
+          63,
+          65,
+          67,
+          68,
+          70,
+          72,
+          74,
+          76,
+          78,
+          80
+        ],
+        "heading": "需要什么材料？",
+        "heading_line": 30,
+        "kind": "materials",
+        "section_id": "BJ001:materials",
+        "text": "1.身份证明\n本人居民身份证或居民户口簿或原籍公安机关出具的身份证明。\n注：网上申请居住证，需本人的二代居民身份证。\n2.居住时间证明\n有效期已满5个月且不到7个月的《北京市居住登记卡》，或在京连续缴纳6个月纳税凭证或社保凭证，或有效的《工作居住证》。\n注：连续缴纳6个月的起止时间是指，申领当月的上上月前推连续缴纳6个月。\n3.合法稳定就业、合法稳定住所、连续就读证明之一：\n(1)若以《北京市居住登记卡》作为居住时间证明：\n①选择合法稳定就业的，即提供下列任一形式材料：\na.加盖在京用人单位公章且有6个月以上尚未履行期限的劳动合同或聘用合同或劳动关系证明；\nb.由本市工商管理部门核发的距经营期限届满不少于6个月的营业执照；\n②选择合法稳定住所的，即提供下列任一形式材料：\na.居住自有住房的：提供《房屋所有权证》或《不动产权证书》，若尚未取得《房屋所有权证》或《不动产权证书》，提供商品房买卖网签合同；\nb.租住房屋的：租住居民户房屋的，提供《房屋所有权证》或《不动产权证书》或商品房买卖网签合同的原件或复印件，以及尚有6个月以上租期且记载有房屋详细地址，出租人和承租人双方姓名、居民身份证号码、联系方式、租赁期限的房屋租赁合同或协议；租住农村宅基地房屋的，提供房屋所有人《居民户口簿》首页和本人页复印件，以及尚有6个月以上租期且记载有房屋详细地址，出租人和承租人双方姓名、居民身份证号码、联系方式、租赁期限的房屋租赁合同或协议；\nc.居住在学校、医院、研究所等机关、企事业单位的：提供加盖单位人事或保卫部门公章的居住证明。\n③选择连续就读的，即提供下列任一形式材料：\na.在本市小学、中学取得学籍并就读的提供由学校出具的本人学生证（包含中小学学生卡）。\nb.在本市中等职业学校、普通高等学校和具有研究生培养资格的科研机构取得学籍并接受全日制学历教育的，提供所在学校或科研机构出具的本人学生证。\n注：办理人选择合法稳定就业或连续就读，若现住地址与《北京市居住登记卡》不一致，还须提供与所填现住地址一致的在京住所证明。\n(2)若以纳税凭证或社保凭证或有效的工作居住证作为居住时间证明的，可按合法稳定就业申领居住证，纳税凭证或社保凭证或有效的工作居住证亦可作为合法稳定就业证明，办理人还需提供在京住所证明。\n4.个人近期照片\n如线下办理，需携带本人近期1寸白底正面免冠彩色证件照片1张。\n5.代办人证明(如代办需提供)\n(1)代办人的居民身份证或居民户口簿或原籍公安机关出具的身份证明；\n(2)医学出生证明、居民户口簿、结婚证等能够证明存在监护、亲属关系的证明；\n(3)书面委托书(未满16周岁未成年人除外)。"
+      },
+      {
+        "evidence_lines": [
+          84,
+          86
+        ],
+        "heading": "去哪儿办理？",
+        "heading_line": 82,
+        "kind": "channels",
+        "section_id": "BJ001:channels",
+        "text": "1.通过“北京市居住证”微信公众号、“京通”小程序申请电子居住证。\n2.针对日常不使用智能手机，或不方便申领电子证照人员，我市居住证办理窗口将继续受理证卡申领手续。"
+      },
+      {
+        "evidence_lines": [
+          90
+        ],
+        "heading": "多久能办好？",
+        "heading_line": 88,
+        "kind": "processing_time",
+        "section_id": "BJ001:processing_time",
+        "text": "审核通过的，8个工作日内在线制作《居住证》。"
+      },
+      {
+        "evidence_lines": [
+          94
+        ],
+        "heading": "怎么查看电子居住证？",
+        "heading_line": 92,
+        "kind": "display",
+        "section_id": "BJ001:display",
+        "text": "申请人可通过“京通”小程序查看电子居住证。"
+      },
+      {
+        "evidence_lines": [
+          98
+        ],
+        "heading": "有效期多长？",
+        "heading_line": 96,
+        "kind": "validity",
+        "section_id": "BJ001:validity",
+        "text": "自签发或签注之日起1年内有效。"
+      },
+      {
+        "evidence_lines": [
+          102
+        ],
+        "heading": "费用是多少？",
+        "heading_line": 100,
+        "kind": "fees",
+        "section_id": "BJ001:fees",
+        "text": "不收费。"
+      },
+      {
+        "evidence_lines": [
+          105
+        ],
+        "heading": "哪里可以咨询居住证(卡)业务？",
+        "heading_line": 104,
+        "kind": "consultation",
+        "section_id": "BJ001:consultation",
+        "text": "您可以咨询在京居住地所属户籍派出所。"
+      },
+      {
+        "evidence_lines": [
+          109,
+          111,
+          113,
+          115,
+          117
+        ],
+        "heading": "相关提示：",
+        "heading_line": 107,
+        "kind": "notes",
+        "section_id": "BJ001:notes",
+        "text": "1.来京人员在申领《北京市居住证》和办理变更、签注等手续过程中，应当对提交证件、证明的真实性、合法性负责。\n2.有效期满后持有人拟在京连续居住的，应于期满前30日内办理签注手续。\n【6†点击查看居住证签注办理指南】\n3.《北京市居住证》到期未办理签注手续超过6个月的，原持有人应当重新申报暂住登记、领取《北京市居住登记卡》，待符合条件后，重新申领居住证。\n4.在网上申请办理居住证时，在选择“居住时间证明类型”时，如果您选择了“在京连续6个月缴纳社保(含三险：工伤、失业、养老)“作为时间证明，后台会自动判断您是否符合条件，无须再拍照或上传连续6个月缴纳社保的凭证。"
+      }
+    ],
+    "snapshot_path": "evidence/BJ001.txt",
+    "snapshot_sha256": "bb8b920e1c8eb47f886365a6d896132147364006c2a612bae82ad911120f59d6",
+    "source_kind": "official_guide",
+    "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/blzn/201806/t20180622_1857738.html",
+    "title": "居住证申领",
+    "valid_from": null,
+    "valid_to": null,
+    "version_id": "extracted-bb8b920e1c8eb47f",
+    "version_id_meaning": "extracted snapshot content hash, not official policy version"
+  },
+  {
+    "acquisition_method": "web_tool_extracted_text",
+    "archive_marker_in_extracted_text": true,
+    "archive_status": "unverified",
+    "blockers": [
+      "raw_html_unavailable",
+      "archive_visibility_unverified",
+      "current_applicability_unverified"
+    ],
+    "collected_on": "2026-10-26",
+    "collection_timezone": "Asia/Shanghai",
+    "doc_id": "BJ002",
+    "effective_status": "unverified",
+    "material_rules": [
+      {
+        "evidence": {
+          "line_end": 34,
+          "line_start": 31,
+          "quote": "　　一、属地签注\n\n　　1.需提供申请人的居住证和身份证明(《居民身份证》或《居民户口簿》或原籍公安机关出具的身份证明)。\n　　2.申请人现住地址未发生变化的，不需提供住所证明；申请人现住地址发生变化的，需提供在京现住所的证明材料(自有住房的：提供房屋所有权证明，可不限房屋性质、类型，能证明所有权即可；租住房屋的：提供房屋租赁合同或协议；寄住或借住的：提供房屋所有人或户主出具的寄住或借住证明；居住在单位内部的：提供单位出具的加盖单位公章的居住证明)。",
+          "snapshot_path": "evidence/BJ002.txt",
+          "source_id": "BJ002"
+        },
+        "logic": "source_text_only",
+        "rule_id": "BJ002:local_base",
+        "subject": "identity_and_permit",
+        "when": {
+          "venue": "local"
+        }
+      },
+      {
+        "evidence": {
+          "line_end": 34,
+          "line_start": 34,
+          "quote": "　　2.申请人现住地址未发生变化的，不需提供住所证明；申请人现住地址发生变化的，需提供在京现住所的证明材料(自有住房的：提供房屋所有权证明，可不限房屋性质、类型，能证明所有权即可；租住房屋的：提供房屋租赁合同或协议；寄住或借住的：提供房屋所有人或户主出具的寄住或借住证明；居住在单位内部的：提供单位出具的加盖单位公章的居住证明)。",
+          "snapshot_path": "evidence/BJ002.txt",
+          "source_id": "BJ002"
+        },
+        "logic": "not_required_if",
+        "rule_id": "BJ002:unchanged_address",
+        "subject": "residence_proof",
+        "when": {
+          "address_changed": false,
+          "venue": "local"
+        }
+      },
+      {
+        "evidence": {
+          "line_end": 34,
+          "line_start": 34,
+          "quote": "　　2.申请人现住地址未发生变化的，不需提供住所证明；申请人现住地址发生变化的，需提供在京现住所的证明材料(自有住房的：提供房屋所有权证明，可不限房屋性质、类型，能证明所有权即可；租住房屋的：提供房屋租赁合同或协议；寄住或借住的：提供房屋所有人或户主出具的寄住或借住证明；居住在单位内部的：提供单位出具的加盖单位公章的居住证明)。",
+          "snapshot_path": "evidence/BJ002.txt",
+          "source_id": "BJ002"
+        },
+        "logic": "required_if",
+        "rule_id": "BJ002:changed_address",
+        "subject": "residence_proof",
+        "when": {
+          "address_changed": true,
+          "venue": "local"
+        }
+      },
+      {
+        "evidence": {
+          "line_end": 42,
+          "line_start": 36,
+          "quote": "　　3.由监护人、近亲属代办的，需审核以下材料并入户核实：\n\n　　①代办人的身份证明(《居民身份证》或《居民户口簿》或原籍公安机关出具的身份证明)。\n\n　　②医学出生证明、《居民户口簿》、《结婚证》等能够证明监护、近亲属关系存在的证明。\n\n　　③申领人授权代办人的书面委托书(未满16周岁未成年人除外)。",
+          "snapshot_path": "evidence/BJ002.txt",
+          "source_id": "BJ002"
+        },
+        "logic": "conditional_package",
+        "rule_id": "BJ002:proxy_package",
+        "subject": "proxy_documents",
+        "when": {
+          "proxy": true
+        }
+      },
+      {
+        "evidence": {
+          "line_end": 46,
+          "line_start": 44,
+          "quote": "　　二、异地签注(申请人身份信息和现住地址均未发生变化，即居住证卡面除“有效期限”以外项目均未发生变化)\n\n　　需提供申请人的居住证和身份证明(《居民身份证》或《居民户口簿》或原籍公安机关出具的身份证明)。",
+          "snapshot_path": "evidence/BJ002.txt",
+          "source_id": "BJ002"
+        },
+        "logic": "source_text_only",
+        "rule_id": "BJ002:nonlocal_case",
+        "subject": "venue_scope",
+        "when": {
+          "venue": "other_beijing_station"
+        }
+      }
+    ],
+    "matter_id": "pilot:BJ002",
+    "official_matter_code": null,
+    "page_display_date": "2025-11-04",
+    "parser_version": "section-parser-v1",
+    "production_ready": false,
+    "raw_html_available": false,
+    "region": {
+      "city": "北京市",
+      "district": null
+    },
+    "review_state": "draft",
+    "sections": [
+      {
+        "evidence_lines": [
+          15
+        ],
+        "heading": "办理条件：",
+        "heading_line": 13,
+        "kind": "eligibility",
+        "section_id": "BJ002:eligibility",
+        "text": "居住证已满11个月尚不满18个月，有效期满后持证人拟在京连续居住的。"
+      },
+      {
+        "evidence_lines": [
+          19,
+          21
+        ],
+        "heading": "办理方式：",
+        "heading_line": 17,
+        "kind": "handling_method",
+        "section_id": "BJ002:handling_method",
+        "text": "1.本人办理：不符合委托代办条件的，由本人办理。\n2.委托代办：未满16周岁的未成年人、行动不便的老年人和残疾人等，可以由其监护人、近亲属代为签注。"
+      },
+      {
+        "evidence_lines": [
+          25
+        ],
+        "heading": "签注方式：",
+        "heading_line": 23,
+        "kind": "endorsement_channels",
+        "section_id": "BJ002:endorsement_channels",
+        "text": "通过“北京市居住证”微信公众号、“京通”小程序进行网上签注，或到属地派出所办理居住证签注业务。"
+      },
+      {
+        "evidence_lines": [
+          29,
+          31,
+          33,
+          34,
+          36,
+          38,
+          40,
+          42,
+          44,
+          46
+        ],
+        "heading": "线下办理材料：",
+        "heading_line": 27,
+        "kind": "offline_materials",
+        "section_id": "BJ002:offline_materials",
+        "text": "居住证签注分为属地签注(是指申请人到现住地所属派出所办理)和异地签注(是指申请人到现住地所属派出所之外我市任意派出所办理)。\n一、属地签注\n1.需提供申请人的居住证和身份证明(《居民身份证》或《居民户口簿》或原籍公安机关出具的身份证明)。\n2.申请人现住地址未发生变化的，不需提供住所证明；申请人现住地址发生变化的，需提供在京现住所的证明材料(自有住房的：提供房屋所有权证明，可不限房屋性质、类型，能证明所有权即可；租住房屋的：提供房屋租赁合同或协议；寄住或借住的：提供房屋所有人或户主出具的寄住或借住证明；居住在单位内部的：提供单位出具的加盖单位公章的居住证明)。\n3.由监护人、近亲属代办的，需审核以下材料并入户核实：\n①代办人的身份证明(《居民身份证》或《居民户口簿》或原籍公安机关出具的身份证明)。\n②医学出生证明、《居民户口簿》、《结婚证》等能够证明监护、近亲属关系存在的证明。\n③申领人授权代办人的书面委托书(未满16周岁未成年人除外)。\n二、异地签注(申请人身份信息和现住地址均未发生变化，即居住证卡面除“有效期限”以外项目均未发生变化)\n需提供申请人的居住证和身份证明(《居民身份证》或《居民户口簿》或原籍公安机关出具的身份证明)。"
+      },
+      {
+        "evidence_lines": [
+          50,
+          51
+        ],
+        "heading": "去哪儿办理？",
+        "heading_line": 48,
+        "kind": "channels",
+        "section_id": "BJ002:channels",
+        "text": "1.通过“北京市居住证”微信公众号、“京通”小程序申请电子居住证。\n2.针对日常不使用智能手机，或不方便申领电子证照人员，我市居住证办理窗口将继续受理证卡申领手续。"
+      },
+      {
+        "evidence_lines": [
+          55
+        ],
+        "heading": "多久能办好？",
+        "heading_line": 53,
+        "kind": "processing_time",
+        "section_id": "BJ002:processing_time",
+        "text": "审核通过的，8个工作日内通过“京通”小程序查看居住证。"
+      },
+      {
+        "evidence_lines": [
+          59
+        ],
+        "heading": "有效期是多长时间？",
+        "heading_line": 57,
+        "kind": "validity",
+        "section_id": "BJ002:validity",
+        "text": "居住证有效期为一年，到期应到公安机关办理签注。"
+      },
+      {
+        "evidence_lines": [
+          63
+        ],
+        "heading": "费用是多少？",
+        "heading_line": 61,
+        "kind": "fees",
+        "section_id": "BJ002:fees",
+        "text": "不收费。"
+      },
+      {
+        "evidence_lines": [
+          67
+        ],
+        "heading": "哪里可以咨询居住证(卡)业务？",
+        "heading_line": 65,
+        "kind": "consultation",
+        "section_id": "BJ002:consultation",
+        "text": "您可以咨询在京居住地所属户籍派出所。"
+      },
+      {
+        "evidence_lines": [
+          71,
+          73,
+          75,
+          76
+        ],
+        "heading": "相关提示：",
+        "heading_line": 69,
+        "kind": "notes",
+        "section_id": "BJ002:notes",
+        "text": "1.根据国务院《居住证暂行条例》，居住证需要年度签注。在有效截止日期前后一个月签注，均属于正常签注，时间连续；逾期一个月签注，时间将中断；逾期六个月的，需重新申领。\n2.居住证持有人在京的居住年限，自补办签注手续之日起连续计算。\n3.《北京市居住证》使用功能中止超过6个月的，原持有人应当依照《北京市办理暂住登记和居住证实施细则(试行)》第五条的规定，重新申报暂住登记并领取《北京市居住登记卡》，待符合《北京市居住证》申领条件后，重新申领居住证。持证人在京的居住年限重新计算。\n4.自2021年6月1日起，恢复居住证(卡)的正常签注。请及时通过“北京市居住证”微信公众号、“京通”小程序办理签注。不会上网、不会使用智能手机办理签注的人员，可到居住地户籍派出所居住证业务窗口办理。"
+      }
+    ],
+    "snapshot_path": "evidence/BJ002.txt",
+    "snapshot_sha256": "7dbef720d8776524b0b2c98d6aa6bbc592e5e9b84ec3fe84a1cb16f74ca48b2e",
+    "source_kind": "official_guide",
+    "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/blzn/201806/t20180622_1857737.html",
+    "title": "居住证签注",
+    "valid_from": null,
+    "valid_to": null,
+    "version_id": "extracted-7dbef720d8776524",
+    "version_id_meaning": "extracted snapshot content hash, not official policy version"
+  },
+  {
+    "acquisition_method": "web_tool_extracted_text",
+    "archive_marker_in_extracted_text": true,
+    "archive_status": "unverified",
+    "blockers": [
+      "raw_html_unavailable",
+      "archive_visibility_unverified",
+      "current_applicability_unverified"
+    ],
+    "collected_on": "2026-10-26",
+    "collection_timezone": "Asia/Shanghai",
+    "doc_id": "BJ003",
+    "effective_status": "unverified",
+    "material_rules": [
+      {
+        "evidence": {
+          "line_end": 29,
+          "line_start": 27,
+          "quote": "　　2.身份证明\n\n　　本人居民身份证或居民户口簿或原籍公安机关出具的身份证明。",
+          "snapshot_path": "evidence/BJ003.txt",
+          "source_id": "BJ003"
+        },
+        "logic": "any_of",
+        "rule_id": "BJ003:identity",
+        "subject": "identity",
+        "when": {}
+      },
+      {
+        "evidence": {
+          "line_end": 36,
+          "line_start": 31,
+          "quote": "　　3.在京合法稳定住所证明\n\n　　①自有住房的：提供《房屋所有权证》或《不动产权证书》，尚未取得《房屋所有权证》或《不动产权证书》的，提供商品房买卖网签合同。\n　　②租住房屋的：租住居民户房屋的，提供《房屋所有权证》或《不动产权证书》或商品房买卖网签合同的原件或复印件，以及尚有6个月以上租赁期限且记载有房屋详细地址，出租人和承租人双方姓名、居民身份证号码、联系方式、租赁期限的房屋租赁合同或协议；租住农村宅基地房屋的，提供房屋所有人居民户口簿首页和本人页的复印件，以及尚有6个月以上租赁期限且记载有房屋详细地址，出租人和承租人双方姓名、居民身份证号码、联系方式、租赁期限的房屋租赁合同或协议。\n\n　　③居住在学校、医院、研究所等机关、企事业单位的：提供加盖单位人事、保卫部门公章的居住证明。",
+          "snapshot_path": "evidence/BJ003.txt",
+          "source_id": "BJ003"
+        },
+        "logic": "source_text_only",
+        "rule_id": "BJ003:housing_branches",
+        "subject": "residence_proof",
+        "when": {}
+      },
+      {
+        "evidence": {
+          "line_end": 44,
+          "line_start": 38,
+          "quote": "　　4.代办人证明(如代办需提供)\n\n　　(1)代办人的居民身份证或居民户口簿或原籍公安机关出具的身份证明；\n\n　　(2)医学出生证明、居民户口簿、结婚证等能够证明存在监护、亲属关系的证明；\n\n　　(3)书面委托书(未满16周岁未成年人除外)。",
+          "snapshot_path": "evidence/BJ003.txt",
+          "source_id": "BJ003"
+        },
+        "logic": "conditional_package",
+        "rule_id": "BJ003:proxy_package",
+        "subject": "proxy_documents",
+        "when": {
+          "proxy": true
+        }
+      }
+    ],
+    "matter_id": "pilot:BJ003",
+    "official_matter_code": null,
+    "page_display_date": "2025-11-04",
+    "parser_version": "section-parser-v1",
+    "production_ready": false,
+    "raw_html_available": false,
+    "region": {
+      "city": "北京市",
+      "district": null
+    },
+    "review_state": "draft",
+    "sections": [
+      {
+        "evidence_lines": [
+          15
+        ],
+        "heading": "办理条件：",
+        "heading_line": 13,
+        "kind": "eligibility",
+        "section_id": "BJ003:eligibility",
+        "text": "居住证在有效期内，持有人在本市的居住地址发生变化。"
+      },
+      {
+        "evidence_lines": [
+          19,
+          21
+        ],
+        "heading": "办理方式：",
+        "heading_line": 17,
+        "kind": "handling_method",
+        "section_id": "BJ003:handling_method",
+        "text": "1.本人办理：不符合委托代办条件的，由本人办理。\n2.委托代办：未满16周岁的未成年人、行动不便的老年人和残疾人等，可以由其监护人、近亲属代为变更。"
+      },
+      {
+        "evidence_lines": [
+          25,
+          27,
+          29,
+          31,
+          33,
+          34,
+          36,
+          38,
+          40,
+          42,
+          44
+        ],
+        "heading": "需要什么材料？",
+        "heading_line": 23,
+        "kind": "materials",
+        "section_id": "BJ003:materials",
+        "text": "1.本人电子居住证\n2.身份证明\n本人居民身份证或居民户口簿或原籍公安机关出具的身份证明。\n3.在京合法稳定住所证明\n①自有住房的：提供《房屋所有权证》或《不动产权证书》，尚未取得《房屋所有权证》或《不动产权证书》的，提供商品房买卖网签合同。\n②租住房屋的：租住居民户房屋的，提供《房屋所有权证》或《不动产权证书》或商品房买卖网签合同的原件或复印件，以及尚有6个月以上租赁期限且记载有房屋详细地址，出租人和承租人双方姓名、居民身份证号码、联系方式、租赁期限的房屋租赁合同或协议；租住农村宅基地房屋的，提供房屋所有人居民户口簿首页和本人页的复印件，以及尚有6个月以上租赁期限且记载有房屋详细地址，出租人和承租人双方姓名、居民身份证号码、联系方式、租赁期限的房屋租赁合同或协议。\n③居住在学校、医院、研究所等机关、企事业单位的：提供加盖单位人事、保卫部门公章的居住证明。\n4.代办人证明(如代办需提供)\n(1)代办人的居民身份证或居民户口簿或原籍公安机关出具的身份证明；\n(2)医学出生证明、居民户口簿、结婚证等能够证明存在监护、亲属关系的证明；\n(3)书面委托书(未满16周岁未成年人除外)。"
+      },
+      {
+        "evidence_lines": [
+          48,
+          50
+        ],
+        "heading": "去哪儿办理？",
+        "heading_line": 46,
+        "kind": "channels",
+        "section_id": "BJ003:channels",
+        "text": "1.通过“北京市居住证”微信公众号、“京通”小程序申请电子居住证。\n2.针对日常不使用智能手机，或不方便申领电子证照人员，我市居住证办理窗口将继续受理证卡申领手续。"
+      },
+      {
+        "evidence_lines": [
+          53
+        ],
+        "heading": "费用是多少？",
+        "heading_line": 52,
+        "kind": "fees",
+        "section_id": "BJ003:fees",
+        "text": "办理变更手续不收取费用。"
+      },
+      {
+        "evidence_lines": [
+          57
+        ],
+        "heading": "多久能办好？",
+        "heading_line": 55,
+        "kind": "processing_time",
+        "section_id": "BJ003:processing_time",
+        "text": "审核通过的，8个工作日内通过“京通”小程序查看居住证。"
+      },
+      {
+        "evidence_lines": [
+          61
+        ],
+        "heading": "哪里可以咨询居住证(卡)业务？",
+        "heading_line": 59,
+        "kind": "consultation",
+        "section_id": "BJ003:consultation",
+        "text": "您可以咨询在京居住地所属户籍派出所。"
+      }
+    ],
+    "snapshot_path": "evidence/BJ003.txt",
+    "snapshot_sha256": "d74b8a3d0d08c4e03382c4463156135b917f3d467f0ab4e1682af5163eafaf39",
+    "source_kind": "official_guide",
+    "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/blzn/201806/t20180622_1857736.html",
+    "title": "居住地址变更",
+    "valid_from": null,
+    "valid_to": null,
+    "version_id": "extracted-d74b8a3d0d08c4e0",
+    "version_id_meaning": "extracted snapshot content hash, not official policy version"
+  },
+  {
+    "acquisition_method": "web_tool_extracted_text",
+    "archive_status": "unverified",
+    "collected_on": "2026-10-26",
+    "collection_timezone": "Asia/Shanghai",
+    "doc_id": "ID001",
+    "document_type": "identity_card",
+    "effective_status": "unverified",
+    "hukou": "beijing",
+    "material_rules": [],
+    "matter_id": "pilot:ID001",
+    "missing_sections": [],
+    "official_matter_code": null,
+    "operation": "initial",
+    "page_display_date": "2025-03-03",
+    "production_ready": false,
+    "raw_html_available": false,
+    "region": {
+      "city": "北京市",
+      "district": null
+    },
+    "review_state": "draft",
+    "sections": [
+      {
+        "evidence_lines": [
+          15
+        ],
+        "heading": "办理条件：",
+        "heading_line": 13,
+        "kind": "eligibility",
+        "section_id": "ID001:eligibility",
+        "text": "本市居民首次申领居民身份证。"
+      },
+      {
+        "evidence_lines": [
+          19
+        ],
+        "heading": "办理材料：",
+        "heading_line": 17,
+        "kind": "materials",
+        "section_id": "ID001:materials",
+        "text": "申领人持本人《居民户口簿》现场办理；未满十六周岁的公民，申请申领《居民身份证》的，由监护人带领其现场办理，并提供监护人《居民身份证》原件。"
+      },
+      {
+        "evidence_lines": [
+          23
+        ],
+        "heading": "办理地点：",
+        "heading_line": 21,
+        "kind": "locations",
+        "section_id": "ID001:locations",
+        "text": "可就近选择任意户籍派出所。"
+      },
+      {
+        "evidence_lines": [
+          27
+        ],
+        "heading": "办理时间：",
+        "heading_line": 25,
+        "kind": "office_hours",
+        "section_id": "ID001:office_hours",
+        "text": "城镇地区派出所户籍接待室每周七天对外办公，郊区分局户政大厅周一至周五办公，农村地区派出所双休日实行预约办事制度。"
+      },
+      {
+        "evidence_lines": [
+          31
+        ],
+        "heading": "办理流程：",
+        "heading_line": 29,
+        "kind": "procedure",
+        "section_id": "ID001:procedure",
+        "text": "现场领取并填写《居民身份证申领登记表》，现场进行指纹采集、人像采集等工作，并领取凭证。自受理之日起10个工作日发放证件。申请人持领取凭证领取身份证。"
+      },
+      {
+        "evidence_lines": [
+          35,
+          37,
+          38,
+          40
+        ],
+        "heading": "有效期：",
+        "heading_line": 33,
+        "kind": "validity",
+        "section_id": "ID001:validity",
+        "text": "未满十六周岁的公民，有效期五年；\n十六周岁至二十五周岁，有效期十年；\n二十六周岁至四十五周岁，有效期二十年；\n四十六周岁以上的，长期有效。"
+      },
+      {
+        "evidence_lines": [
+          44
+        ],
+        "heading": "办理时限：",
+        "heading_line": 42,
+        "kind": "processing_time",
+        "section_id": "ID001:processing_time",
+        "text": "自受理之日起10个工作日发放证件。"
+      },
+      {
+        "evidence_lines": [
+          48
+        ],
+        "heading": "办理费用：",
+        "heading_line": 46,
+        "kind": "fees",
+        "section_id": "ID001:fees",
+        "text": "免费。"
+      },
+      {
+        "evidence_lines": [
+          52
+        ],
+        "heading": "办理依据：",
+        "heading_line": 50,
+        "kind": "legal_basis",
+        "section_id": "ID001:legal_basis",
+        "text": "《中华人民共和国居民身份证法》"
+      }
+    ],
+    "snapshot_path": "candidates/identity/evidence/ID001.txt",
+    "snapshot_sha256": "cce7c49b8e195b199587e8608de86dc3cbfaa9ce23096b1614d3665825ede7b7",
+    "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/sfz/blzn/201806/t20180622_1857527.html",
+    "title": "公民申领居民身份证（京籍）",
+    "version_id": "extracted-cce7c49b8e195b19"
+  },
+  {
+    "acquisition_method": "web_tool_extracted_text",
+    "archive_status": "unverified",
+    "collected_on": "2026-10-26",
+    "collection_timezone": "Asia/Shanghai",
+    "doc_id": "ID002",
+    "document_type": "identity_card",
+    "effective_status": "unverified",
+    "hukou": "non_beijing",
+    "material_rules": [],
+    "matter_id": "pilot:ID002",
+    "missing_sections": [
+      "fees"
+    ],
+    "official_matter_code": null,
+    "operation": "initial",
+    "page_display_date": "2026-09-23",
+    "production_ready": false,
+    "raw_html_available": false,
+    "region": {
+      "city": "北京市",
+      "district": null
+    },
+    "review_state": "draft",
+    "sections": [
+      {
+        "evidence_lines": [
+          13
+        ],
+        "heading": "适用对象（原文导语）",
+        "heading_inferred": true,
+        "heading_line": 13,
+        "kind": "eligibility",
+        "section_id": "ID002:eligibility",
+        "text": "长期在京工作、学习、居住的外省市户籍居民可在居住地户籍派出所办理首次申领居民身份证。"
+      },
+      {
+        "evidence_lines": [
+          17,
+          19
+        ],
+        "heading": "首次申领所需材料",
+        "heading_line": 15,
+        "kind": "materials",
+        "section_id": "ID002:materials",
+        "text": "年满16周岁公民申请办证，需提供申请人《居民户口簿》以及合法稳定就业、就学、居住的其中一种证明材料。\n未满16周岁公民申请办证，需监护人陪同申请人前往居住地派出所户籍窗口办理，提供申请人《居民户口簿》（如未登记与监护人亲属关系还需提交出生医学证明等其他证明监护关系的材料）；监护人居民身份证、《居民户口簿》以及合法稳定就业、就学、居住的其中一种证明材料。"
+      },
+      {
+        "evidence_lines": [
+          22
+        ],
+        "heading": "办理流程",
+        "heading_line": 21,
+        "kind": "procedure",
+        "section_id": "ID002:procedure",
+        "text": "申请人前往受理点交验申请材料，并确保提交材料的准确性、真实性，现场签订《首次申领居民身份证“跨省通办”告知承诺书》。经审核符合规定的，现场采集申领人人像、指纹信息。其中，未满16周岁公民自愿申领的，须拍照留存与监护人同框的图像信息。申领人（监护人）核对《居民身份证受理登记表》，确认信息无误后签字。"
+      },
+      {
+        "evidence_lines": [
+          26
+        ],
+        "heading": "领取时限",
+        "heading_line": 24,
+        "kind": "processing_time",
+        "section_id": "ID002:processing_time",
+        "text": "经申领人常住户口所在地公安机关审核签发通过后20天领取居民身份证。"
+      },
+      {
+        "evidence_lines": [
+          30,
+          32
+        ],
+        "heading": "领取方式",
+        "heading_line": 28,
+        "kind": "delivery",
+        "section_id": "ID002:delivery",
+        "text": "本人到派出所领取或寄递到家。\n未满十六周岁领取居民身份证，由监护人代为领取，需提供《居民身份证领取凭证》及监护人的居民身份证原件。"
+      },
+      {
+        "evidence_lines": [
+          13
+        ],
+        "heading": "办理地点（原文导语）",
+        "heading_inferred": true,
+        "heading_line": 13,
+        "kind": "locations",
+        "section_id": "ID002:locations",
+        "text": "长期在京工作、学习、居住的外省市户籍居民可在居住地户籍派出所办理首次申领居民身份证。"
+      }
+    ],
+    "snapshot_path": "candidates/identity/evidence/ID002.txt",
+    "snapshot_sha256": "e1599c386d004033941f819498a2901832d36dbb9d8e7a74d3580e3206a8e72e",
+    "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/sfz/blzn/202609/t20260923_4878113.html",
+    "title": "公民申领居民身份证（非京籍）",
+    "version_id": "extracted-e1599c386d004033"
+  },
+  {
+    "acquisition_method": "web_tool_extracted_text",
+    "archive_status": "unverified",
+    "collected_on": "2026-10-26",
+    "collection_timezone": "Asia/Shanghai",
+    "doc_id": "ID003",
+    "document_type": "identity_card",
+    "effective_status": "unverified",
+    "hukou": "beijing",
+    "material_rules": [],
+    "matter_id": "pilot:ID003",
+    "missing_sections": [],
+    "official_matter_code": null,
+    "operation": "renewal",
+    "page_display_date": "2025-03-03",
+    "production_ready": false,
+    "raw_html_available": false,
+    "region": {
+      "city": "北京市",
+      "district": null
+    },
+    "review_state": "draft",
+    "sections": [
+      {
+        "evidence_lines": [
+          15
+        ],
+        "heading": "办理条件：",
+        "heading_line": 13,
+        "kind": "eligibility",
+        "section_id": "ID003:eligibility",
+        "text": "国家决定换发新一代居民身份证、居民身份证有效期满、公民姓名变更或者证件严重损坏不能辨认；居民身份证登记项目出现错误的，公民应当申请换领《居民身份证》。"
+      },
+      {
+        "evidence_lines": [
+          19
+        ],
+        "heading": "办理材料：",
+        "heading_line": 17,
+        "kind": "materials",
+        "section_id": "ID003:materials",
+        "text": "申领人持原《居民身份证》现场办理；未满十六周岁的公民，申请换领《居民身份证》的，由监护人带领其现场办理，并提供监护人《居民身份证》原件。"
+      },
+      {
+        "evidence_lines": [
+          23
+        ],
+        "heading": "办理地点：",
+        "heading_line": 21,
+        "kind": "locations",
+        "section_id": "ID003:locations",
+        "text": "可就近选择任意户籍派出所。"
+      },
+      {
+        "evidence_lines": [
+          27
+        ],
+        "heading": "办理时间：",
+        "heading_line": 25,
+        "kind": "office_hours",
+        "section_id": "ID003:office_hours",
+        "text": "城镇地区派出所户籍接待室每周七天对外办公，郊区分局户政大厅周一至周五办公，农村地区派出所双休日实行预约办事制度。"
+      },
+      {
+        "evidence_lines": [
+          30
+        ],
+        "heading": "办理流程：",
+        "heading_line": 29,
+        "kind": "procedure",
+        "section_id": "ID003:procedure",
+        "text": "申领人持原《居民身份证》现场办理，现场进行指纹采集、人像采集等工作，并领取凭证。自受理之日起10个工作日发放证件。申请人持领取凭证领取身份证。领取新证时，须交回旧证。"
+      },
+      {
+        "evidence_lines": [
+          34,
+          36,
+          38,
+          40
+        ],
+        "heading": "有效期：",
+        "heading_line": 32,
+        "kind": "validity",
+        "section_id": "ID003:validity",
+        "text": "未满十六周岁的公民，有效期五年；\n十六周岁至二十五周岁，有效期十年；\n二十六周岁至四十五周岁，有效期二十年；\n四十六周岁以上的，长期有效。"
+      },
+      {
+        "evidence_lines": [
+          44
+        ],
+        "heading": "办理时限：",
+        "heading_line": 42,
+        "kind": "processing_time",
+        "section_id": "ID003:processing_time",
+        "text": "自受理之日起10个工作日发放证件。"
+      },
+      {
+        "evidence_lines": [
+          48
+        ],
+        "heading": "办理费用：",
+        "heading_line": 46,
+        "kind": "fees",
+        "section_id": "ID003:fees",
+        "text": "损坏换领每证40元、其他原因换领证件每证20元。"
+      },
+      {
+        "evidence_lines": [
+          52
+        ],
+        "heading": "收费依据：",
+        "heading_line": 50,
+        "kind": "fee_basis",
+        "section_id": "ID003:fee_basis",
+        "text": "《国家发展改革委、财政部关于居民身份证收费标准及有关问题的通知》(特急发改价格[2003]2322号)；"
+      },
+      {
+        "evidence_lines": [
+          56
+        ],
+        "heading": "办理依据：",
+        "heading_line": 54,
+        "kind": "legal_basis",
+        "section_id": "ID003:legal_basis",
+        "text": "《中华人民共和国居民身份证法》"
+      },
+      {
+        "evidence_lines": [
+          58,
+          60
+        ],
+        "heading": "提示",
+        "heading_inferred": true,
+        "heading_line": 58,
+        "kind": "notes",
+        "section_id": "ID003:notes",
+        "text": "提示：本市户籍居民符合以下条件可在网上办理居民身份证损坏换领业务：\n本市户籍居民，16周岁以上，5年之内办理过居民身份证，5年之内采集过居民身份证照片，至少有一枚指纹注册成功。"
+      }
+    ],
+    "snapshot_path": "candidates/identity/evidence/ID003.txt",
+    "snapshot_sha256": "53cdc8f43e460a51cff2490ad2b606e8b263670ab15f28be7dab81a3b99beb5f",
+    "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/sfz/blzn/201806/t20180622_1857526.html",
+    "title": "公民换领居民身份证（京籍）",
+    "version_id": "extracted-53cdc8f43e460a51"
+  },
+  {
+    "acquisition_method": "web_tool_extracted_text",
+    "archive_status": "unverified",
+    "collected_on": "2026-10-26",
+    "collection_timezone": "Asia/Shanghai",
+    "doc_id": "ID004",
+    "document_type": "identity_card",
+    "effective_status": "unverified",
+    "hukou": "non_beijing",
+    "material_rules": [],
+    "matter_id": "pilot:ID004",
+    "missing_sections": [],
+    "official_matter_code": null,
+    "operation": "renewal",
+    "page_display_date": "2025-03-03",
+    "production_ready": false,
+    "raw_html_available": false,
+    "region": {
+      "city": "北京市",
+      "district": null
+    },
+    "review_state": "draft",
+    "sections": [
+      {
+        "evidence_lines": [
+          15
+        ],
+        "heading": "办理条件：",
+        "heading_line": 13,
+        "kind": "eligibility",
+        "section_id": "ID004:eligibility",
+        "text": "在京长期居住、就业、就学的外省市户籍公民因《居民身份证》有效期满、证件严重损坏不能辨认的。"
+      },
+      {
+        "evidence_lines": [
+          19,
+          21
+        ],
+        "heading": "办理材料：",
+        "heading_line": 17,
+        "kind": "materials",
+        "section_id": "ID004:materials",
+        "text": "1.申领人原《居民身份证》；\n2.未满十六周岁的公民，申请换领《居民身份证》的，由监护人带领其现场办理，并提供监护人《居民身份证》原件。"
+      },
+      {
+        "evidence_lines": [
+          25
+        ],
+        "heading": "办理地点：",
+        "heading_line": 23,
+        "kind": "locations",
+        "section_id": "ID004:locations",
+        "text": "城区任意户籍派出所，远郊区城镇派出所或分局户政大厅。"
+      },
+      {
+        "evidence_lines": [
+          29
+        ],
+        "heading": "办理时间：",
+        "heading_line": 27,
+        "kind": "office_hours",
+        "section_id": "ID004:office_hours",
+        "text": "城镇地区派出所户籍接待室每周七天对外办公，郊区分局户政大厅周一至周五办公，农村地区派出所双休日实行预约办事制度。"
+      },
+      {
+        "evidence_lines": [
+          33
+        ],
+        "heading": "办理流程：",
+        "heading_line": 31,
+        "kind": "procedure",
+        "section_id": "ID004:procedure",
+        "text": "申领人持原《居民身份证》现场办理。现场进行指纹采集、人像采集等工作，并领取凭证。待原籍公安机关审核签发后二十日后，凭借领取凭证现场领取身份证。领取新证时，须交回旧证。"
+      },
+      {
+        "evidence_lines": [
+          36,
+          38,
+          40,
+          42
+        ],
+        "heading": "有效期：",
+        "heading_line": 35,
+        "kind": "validity",
+        "section_id": "ID004:validity",
+        "text": "未满十六周岁的公民，有效期五年；\n十六周岁至二十五周岁，有效期十年；\n二十六周岁至四十五周岁，有效期二十年；\n四十六周岁以上的，长期有效。"
+      },
+      {
+        "evidence_lines": [
+          46
+        ],
+        "heading": "办理时限：",
+        "heading_line": 44,
+        "kind": "processing_time",
+        "section_id": "ID004:processing_time",
+        "text": "原籍公安机关审核签发后二十日内发放证件。"
+      },
+      {
+        "evidence_lines": [
+          50
+        ],
+        "heading": "办理费用：",
+        "heading_line": 48,
+        "kind": "fees",
+        "section_id": "ID004:fees",
+        "text": "换领居民身份证收取工本费每证20元；损坏换领居民身份证收取工本费每证40元。"
+      },
+      {
+        "evidence_lines": [
+          54
+        ],
+        "heading": "收费依据：",
+        "heading_line": 52,
+        "kind": "fee_basis",
+        "section_id": "ID004:fee_basis",
+        "text": "《国家发展改革委、财政部关于居民身份证收费标准及有关问题的通知》（特急发改价格[2003]2322号）。"
+      },
+      {
+        "evidence_lines": [
+          58
+        ],
+        "heading": "办理依据：",
+        "heading_line": 56,
+        "kind": "legal_basis",
+        "section_id": "ID004:legal_basis",
+        "text": "《中华人民共和国居民身份证法》；《公安部关于建立居民身份证异地受理挂失申报和丢失招领制度的意见》（公通字[2015]34号）"
+      },
+      {
+        "evidence_lines": [
+          60
+        ],
+        "heading": "提示",
+        "heading_inferred": true,
+        "heading_line": 60,
+        "kind": "notes",
+        "section_id": "ID004:notes",
+        "text": "提示：领取新证时，须交回原证。"
+      }
+    ],
+    "snapshot_path": "candidates/identity/evidence/ID004.txt",
+    "snapshot_sha256": "8e342038d3ead871c1ffdb8457befa0364a0df6a618863b6ee0086495f81a9d4",
+    "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/sfz/blzn/201806/t20180622_1857525.html",
+    "title": "公民换领居民身份证（非京籍）",
+    "version_id": "extracted-8e342038d3ead871"
+  },
+  {
+    "acquisition_method": "web_tool_extracted_text",
+    "archive_status": "unverified",
+    "collected_on": "2026-10-26",
+    "collection_timezone": "Asia/Shanghai",
+    "doc_id": "ID005",
+    "document_type": "identity_card",
+    "effective_status": "unverified",
+    "hukou": "beijing",
+    "material_rules": [],
+    "matter_id": "pilot:ID005",
+    "missing_sections": [],
+    "official_matter_code": null,
+    "operation": "replacement",
+    "page_display_date": "2025-03-03",
+    "production_ready": false,
+    "raw_html_available": false,
+    "region": {
+      "city": "北京市",
+      "district": null
+    },
+    "review_state": "draft",
+    "sections": [
+      {
+        "evidence_lines": [
+          15
+        ],
+        "heading": "办理条件：",
+        "heading_line": 13,
+        "kind": "eligibility",
+        "section_id": "ID005:eligibility",
+        "text": "本市居民《居民身份证》丢失。"
+      },
+      {
+        "evidence_lines": [
+          19
+        ],
+        "heading": "办理材料：",
+        "heading_line": 17,
+        "kind": "materials",
+        "section_id": "ID005:materials",
+        "text": "申领人本人现场办理，并填写《丢失补领居民身份证申请书》纸质版；未满十六周岁的公民，申请补领《居民身份证》的，由监护人带领其现场办理，并提供监护人《居民身份证》原件。"
+      },
+      {
+        "evidence_lines": [
+          23
+        ],
+        "heading": "办理地点：",
+        "heading_line": 21,
+        "kind": "locations",
+        "section_id": "ID005:locations",
+        "text": "申领人常住户口所在地或本市辖区内的工作地、居住地等任意一个派出所。"
+      },
+      {
+        "evidence_lines": [
+          27
+        ],
+        "heading": "办理时间：",
+        "heading_line": 25,
+        "kind": "office_hours",
+        "section_id": "ID005:office_hours",
+        "text": "城镇地区派出所户籍接待室每周7天对外办公，农村地区派出所双休日实行预约办事制度。"
+      },
+      {
+        "evidence_lines": [
+          31
+        ],
+        "heading": "办理流程：",
+        "heading_line": 29,
+        "kind": "procedure",
+        "section_id": "ID005:procedure",
+        "text": "现场领取并填写《丢失补领居民身份证申请书》，现场进行指纹采集、人像采集等工作，并领取凭证。自受理之日起10个工作日发放证件。申请人持领取凭证领取身份证。"
+      },
+      {
+        "evidence_lines": [
+          35,
+          36,
+          38,
+          40
+        ],
+        "heading": "有效期：",
+        "heading_line": 33,
+        "kind": "validity",
+        "section_id": "ID005:validity",
+        "text": "未满十六周岁的公民，有效期五年；\n十六周岁至二十五周岁，有效期十年；\n二十六周岁至四十五周岁，有效期二十年；\n四十六周岁以上的，长期有效。"
+      },
+      {
+        "evidence_lines": [
+          44
+        ],
+        "heading": "办理时限：",
+        "heading_line": 42,
+        "kind": "processing_time",
+        "section_id": "ID005:processing_time",
+        "text": "自受理之日起10个工作日发放证件。"
+      },
+      {
+        "evidence_lines": [
+          48
+        ],
+        "heading": "办理费用：",
+        "heading_line": 46,
+        "kind": "fees",
+        "section_id": "ID005:fees",
+        "text": "每证40元。"
+      },
+      {
+        "evidence_lines": [
+          52
+        ],
+        "heading": "收费依据：",
+        "heading_line": 50,
+        "kind": "fee_basis",
+        "section_id": "ID005:fee_basis",
+        "text": "《国家发展改革委、财政部关于居民身份证收费标准及有关问题的通知》（特急发改价格[2003]2322号）。"
+      },
+      {
+        "evidence_lines": [
+          56
+        ],
+        "heading": "办理依据：",
+        "heading_line": 54,
+        "kind": "legal_basis",
+        "section_id": "ID005:legal_basis",
+        "text": "《中华人民共和国居民身份证法》"
+      },
+      {
+        "evidence_lines": [
+          58,
+          60
+        ],
+        "heading": "提示",
+        "heading_inferred": true,
+        "heading_line": 58,
+        "kind": "notes",
+        "section_id": "ID005:notes",
+        "text": "提示：本市户籍居民符合以下条件可在网上办理居民身份证丢失补领业务：\n本市户籍居民，16周岁以上，5年之内办理过居民身份证，5年之内采集过居民身份证照片，至少有一枚指纹注册成功。"
+      }
+    ],
+    "snapshot_path": "candidates/identity/evidence/ID005.txt",
+    "snapshot_sha256": "0445a904b8a07627bb9806d26bc1205ba4e9a9d908b8ab496aad86f8c92824d7",
+    "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/sfz/blzn/201806/t20180622_1857524.html",
+    "title": "公民补领居民身份证（京籍）",
+    "version_id": "extracted-0445a904b8a07627"
+  },
+  {
+    "acquisition_method": "web_tool_extracted_text",
+    "archive_status": "unverified",
+    "collected_on": "2026-10-26",
+    "collection_timezone": "Asia/Shanghai",
+    "doc_id": "ID006",
+    "document_type": "identity_card",
+    "effective_status": "unverified",
+    "hukou": "non_beijing",
+    "material_rules": [],
+    "matter_id": "pilot:ID006",
+    "missing_sections": [],
+    "official_matter_code": null,
+    "operation": "replacement",
+    "page_display_date": "2025-03-03",
+    "production_ready": false,
+    "raw_html_available": false,
+    "region": {
+      "city": "北京市",
+      "district": null
+    },
+    "review_state": "draft",
+    "sections": [
+      {
+        "evidence_lines": [
+          15,
+          17
+        ],
+        "heading": "办理条件：",
+        "heading_line": 13,
+        "kind": "eligibility",
+        "section_id": "ID006:eligibility",
+        "text": "在京长期居住、就业、就学的外省市户籍公民因《居民身份证》丢失的；\n异地《居民身份证》丢失需先行办理挂失登记。"
+      },
+      {
+        "evidence_lines": [
+          21
+        ],
+        "heading": "办理材料：",
+        "heading_line": 19,
+        "kind": "materials",
+        "section_id": "ID006:materials",
+        "text": "《居民户口簿》或北京市核发的有效期内的《工作居住证》或《居住证》或《居住登记卡》现场办理；未满十六周岁的公民，申请补领《居民身份证》的，由监护人带领其现场办理，并提供监护人《居民身份证》原件。"
+      },
+      {
+        "evidence_lines": [
+          25
+        ],
+        "heading": "办理地点：",
+        "heading_line": 23,
+        "kind": "locations",
+        "section_id": "ID006:locations",
+        "text": "城区任意户籍派出所，远郊区城镇派出所或分局户政大厅。"
+      },
+      {
+        "evidence_lines": [
+          29
+        ],
+        "heading": "办理时间：",
+        "heading_line": 27,
+        "kind": "office_hours",
+        "section_id": "ID006:office_hours",
+        "text": "城镇地区派出所户籍接待室每周七天对外办公，郊区分局户政大厅周一至周五办公，农村地区派出所双休日实行预约办事制度。"
+      },
+      {
+        "evidence_lines": [
+          32
+        ],
+        "heading": "办理流程：",
+        "heading_line": 31,
+        "kind": "procedure",
+        "section_id": "ID006:procedure",
+        "text": "现场领取《丢失补领居民身份证申请书》并进行填写，现场进行指纹采集、人像采集等工作，并领取凭证。待原籍公安机关审核签发后二十日后，凭借领取凭证现场领取身份证。"
+      },
+      {
+        "evidence_lines": [
+          36,
+          38,
+          40,
+          42
+        ],
+        "heading": "有效期：",
+        "heading_line": 34,
+        "kind": "validity",
+        "section_id": "ID006:validity",
+        "text": "未满十六周岁的公民，有效期五年；\n十六周岁至二十五周岁，有效期十年；\n二十六周岁至四十五周岁，有效期二十年；\n四十六周岁以上的，长期有效。"
+      },
+      {
+        "evidence_lines": [
+          46
+        ],
+        "heading": "办理时限：",
+        "heading_line": 44,
+        "kind": "processing_time",
+        "section_id": "ID006:processing_time",
+        "text": "原籍公安机关审核签发后二十日内发放证件。"
+      },
+      {
+        "evidence_lines": [
+          50
+        ],
+        "heading": "办理费用：",
+        "heading_line": 48,
+        "kind": "fees",
+        "section_id": "ID006:fees",
+        "text": "每证40元。"
+      },
+      {
+        "evidence_lines": [
+          54
+        ],
+        "heading": "收费依据：",
+        "heading_line": 52,
+        "kind": "fee_basis",
+        "section_id": "ID006:fee_basis",
+        "text": "《国家发展改革委、财政部关于居民身份证收费标准及有关问题的通知》（特急发改价格[2003]2322号）；"
+      },
+      {
+        "evidence_lines": [
+          58
+        ],
+        "heading": "办理依据：",
+        "heading_line": 56,
+        "kind": "legal_basis",
+        "section_id": "ID006:legal_basis",
+        "text": "《中华人民共和国居民身份证法》；《公安部关于建立居民身份证异地受理挂失申报和丢失招领制度的意见》（公通字[2015]34号）。"
+      }
+    ],
+    "snapshot_path": "candidates/identity/evidence/ID006.txt",
+    "snapshot_sha256": "3c8725bc69507720a03aa77f9cae8bcb58383a725c14c8672e5f8d642aecebe8",
+    "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/sfz/blzn/201806/t20180622_1857523.html",
+    "title": "公民补领居民身份证（非京籍）",
+    "version_id": "extracted-3c8725bc69507720"
+  },
+  {
+    "acquisition_method": "web_tool_extracted_text",
+    "archive_status": "unverified",
+    "collected_on": "2026-10-26",
+    "collection_timezone": "Asia/Shanghai",
+    "doc_id": "ID007",
+    "document_type": "identity_card",
+    "effective_status": "unverified",
+    "hukou": "beijing",
+    "material_rules": [],
+    "matter_id": "pilot:ID007",
+    "missing_sections": [],
+    "official_matter_code": null,
+    "operation": "temporary",
+    "page_display_date": "2025-03-04",
+    "production_ready": false,
+    "raw_html_available": false,
+    "region": {
+      "city": "北京市",
+      "district": null
+    },
+    "review_state": "draft",
+    "sections": [
+      {
+        "evidence_lines": [
+          15
+        ],
+        "heading": "办理条件：",
+        "heading_line": 13,
+        "kind": "eligibility",
+        "section_id": "ID007:eligibility",
+        "text": "公民在申请领取、换领、补领居民身份证期间，急需使用居民身份证的，可以申请领取临时居民身份证。"
+      },
+      {
+        "evidence_lines": [
+          19
+        ],
+        "heading": "办理材料：",
+        "heading_line": 17,
+        "kind": "materials",
+        "section_id": "ID007:materials",
+        "text": "申领人《居民身份证领取凭证》纸质版。未满十六周岁自愿申领临时居民身份证的，由其监护人代为申请办理并提供监护人居民身份证原件。"
+      },
+      {
+        "evidence_lines": [
+          23
+        ],
+        "heading": "办理地点：",
+        "heading_line": 21,
+        "kind": "locations",
+        "section_id": "ID007:locations",
+        "text": "可就近选择任意一个增设临时居民身份证办理窗口的派出所或分局户政大厅。"
+      },
+      {
+        "evidence_lines": [
+          27
+        ],
+        "heading": "办理时间：",
+        "heading_line": 25,
+        "kind": "office_hours",
+        "section_id": "ID007:office_hours",
+        "text": "城镇地区派出所户籍接待室每周7天对外办公，农村地区派出所双休日实行预约办事制度。"
+      },
+      {
+        "evidence_lines": [
+          31
+        ],
+        "heading": "办理流程：",
+        "heading_line": 29,
+        "kind": "procedure",
+        "section_id": "ID007:procedure",
+        "text": "凭《居民身份证领取凭证》即可办理，两个工作小时发放证件。"
+      },
+      {
+        "evidence_lines": [
+          35
+        ],
+        "heading": "办理时限：",
+        "heading_line": 33,
+        "kind": "processing_time",
+        "section_id": "ID007:processing_time",
+        "text": "两个工作小时发放证件。"
+      },
+      {
+        "evidence_lines": [
+          39
+        ],
+        "heading": "办理费用：",
+        "heading_line": 37,
+        "kind": "fees",
+        "section_id": "ID007:fees",
+        "text": "每证10元。"
+      },
+      {
+        "evidence_lines": [
+          42
+        ],
+        "heading": "收费依据：",
+        "heading_line": 41,
+        "kind": "fee_basis",
+        "section_id": "ID007:fee_basis",
+        "text": "《国家发展改革委、财政部关于居民身份证收费标准及有关问题的通知》(特急发改价格[2003]2322号)；"
+      },
+      {
+        "evidence_lines": [
+          46,
+          48
+        ],
+        "heading": "办理依据：",
+        "heading_line": 44,
+        "kind": "legal_basis",
+        "section_id": "ID007:legal_basis",
+        "text": "1.《中华人民共和国居民身份证法》；\n2.《中华人民共和国临时居民身份证管理办法》。"
+      },
+      {
+        "evidence_lines": [
+          50,
+          52,
+          54
+        ],
+        "heading": "提示",
+        "heading_inferred": true,
+        "heading_line": 50,
+        "kind": "notes",
+        "section_id": "ID007:notes",
+        "text": "提示：1.临时居民身份证有效期三个月。\n2.本市户籍居民符合以下条件可在网上办理临时居民身份证：\n本市户籍居民，16周岁以上，已在本市办理居民身份证申领、换领、补领业务且证件未制作完成，急需使用居民身份证的。"
+      }
+    ],
+    "snapshot_path": "candidates/identity/evidence/ID007.txt",
+    "snapshot_sha256": "b8debe2f8e2862cd007e7de466e4de5feea88bbf17bb0b92381882027d8cf413",
+    "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/sfz/blzn/201806/t20180622_1857522.html",
+    "title": "公民申领临时身份证（京籍）",
+    "version_id": "extracted-b8debe2f8e2862cd"
+  },
+  {
+    "acquisition_method": "web_tool_extracted_text",
+    "archive_status": "unverified",
+    "blockers": [
+      "raw_html_unavailable",
+      "archive_visibility_unverified",
+      "current_applicability_unverified",
+      "materials_completeness_unverified"
+    ],
+    "collected_on": "2026-10-27",
+    "collection_timezone": "Asia/Shanghai",
+    "doc_id": "PP001",
+    "document_type": "passport",
+    "effective_status": "unverified",
+    "material_rules": [],
+    "matter_id": "pilot:PP001",
+    "official_matter_code": null,
+    "operation": "initial",
+    "page_display_date": "2025-11-24",
+    "parser_version": "outbound-headings-v1",
+    "production_ready": false,
+    "raw_html_available": false,
+    "region": {
+      "city": "北京市",
+      "district": null
+    },
+    "review_state": "draft",
+    "sections": [
+      {
+        "evidence_lines": [
+          15
+        ],
+        "heading": "申请条件",
+        "kind": "eligibility",
+        "section_id": "PP001:eligibility",
+        "text": "中国公民因前往外国定居、探亲、学习、就业、旅行、从事商务活动等非公务原因出国的，即可凭身份证提出申请普通护照。登记备案的国家工作人员、现役军人还需征得所在单位同意后方可提出申请。"
+      },
+      {
+        "evidence_lines": [
+          19,
+          21,
+          23,
+          25,
+          26,
+          28,
+          30,
+          32,
+          34,
+          36
+        ],
+        "heading": "办理材料",
+        "kind": "materials",
+        "section_id": "PP001:materials",
+        "text": "（一）符合《出入境证件相片照相指引》标准的照片；\n（二）中国公民出入境证件申请表；\n（三）居民身份证；在居民身份证领取、换领、补领期间，可以提交临时居民身份证；\n（四）省级公安机关出入境管理机构报经国家移民管理局批准的其他材料。\n（五）未满十六周岁的，由其监护人陪同，除提交上述申请材料外，还应提交监护证明（如出生证明、户口簿等），以及监护人的居民身份证或者护照等身份证明及复印件；监护人无法陪同的，可以委托他人陪同，但还应当提交监护人委托书，以及陪同人的居民身份证或者护照等身份证明。\n（六）登记备案的国家工作人员的除提交（一）、（二）、（三）、（四）项的申请材料外，还应提交本人所属工作单位或者上级主管单位按照人事管理权限审批后出具的同意办理普通护照的意见；\n（七）现役军人除其提交第（一）、（二）项的申请材料外、还应提交本人的身份证明（如身份证、军官证等）及复印件，以及具有审批权的军队系统主管部门出具的同意办理普通护照的意见。\n注：1.外文资料需翻译成中文。\n2.2019年1月1日后在京完成《普通护照》、《往来港澳通行证》、《往来台湾通行证》申办并提交过监护关系凭证的，再次在京申办上述三类证件，可免予提交监护关系凭证。\n如有疑问，可拨打对外咨询监督电话010-12367。"
+      },
+      {
+        "evidence_lines": [
+          40,
+          41
+        ],
+        "heading": "快递服务",
+        "kind": "delivery",
+        "section_id": "PP001:delivery",
+        "text": "取件提供快递服务，证件邮递业务的办理原则为申请人自愿选择，由中国邮政EMS公司承担。\n网上预约办理的申请人、60周岁以上老人、残疾人、16岁以下申请人等4类人群可享受免费快递证件服务(免费速递区域限北京市内)。"
+      },
+      {
+        "evidence_lines": [
+          45
+        ],
+        "heading": "有效期",
+        "kind": "validity",
+        "section_id": "PP001:validity",
+        "text": "16岁以上护照有效期为10年；16岁以下护照有效期为5年。"
+      },
+      {
+        "evidence_lines": [
+          49
+        ],
+        "heading": "办结时限",
+        "kind": "processing_time",
+        "section_id": "PP001:processing_time",
+        "text": "居民在户籍地公安机关出入境管理机构申请普通护照应当自受理申请材料之日起7个工作日内审批签发并制作普通护照。跨省异地申请普通护照的签发时限为20日。"
+      },
+      {
+        "evidence_lines": [
+          53
+        ],
+        "heading": "收费标准",
+        "kind": "fees",
+        "section_id": "PP001:fees",
+        "text": "护照120元/本。"
+      }
+    ],
+    "snapshot_path": "candidates/outbound/evidence/PP001.txt",
+    "snapshot_sha256": "4260d6846e68fc1e702c32c226f3d33e043e0552348cca7fdcb89b6d60969963",
+    "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/hz/blzn/201905/t20190522_1845633.html",
+    "title": "护照首次申领办理材料",
+    "version_id": "extracted-4260d6846e68fc1e702c32c2"
+  },
+  {
+    "acquisition_method": "web_tool_extracted_text",
+    "archive_status": "unverified",
+    "blockers": [
+      "raw_html_unavailable",
+      "archive_visibility_unverified",
+      "current_applicability_unverified",
+      "materials_completeness_unverified"
+    ],
+    "collected_on": "2026-10-27",
+    "collection_timezone": "Asia/Shanghai",
+    "doc_id": "PP002",
+    "document_type": "passport",
+    "effective_status": "unverified",
+    "material_rules": [],
+    "matter_id": "pilot:PP002",
+    "official_matter_code": null,
+    "operation": "renewal",
+    "page_display_date": "2025-11-24",
+    "parser_version": "outbound-headings-v1",
+    "production_ready": false,
+    "raw_html_available": false,
+    "region": {
+      "city": "北京市",
+      "district": null
+    },
+    "review_state": "draft",
+    "sections": [
+      {
+        "evidence_lines": [
+          15,
+          17,
+          19,
+          21,
+          23,
+          25
+        ],
+        "heading": "申请条件",
+        "kind": "eligibility",
+        "section_id": "PP002:eligibility",
+        "text": "具有以下条件之一可申请换发普通护照：\n1、签证页即将使用完毕的。\n2、有效期不足六个月的，或者有效期在六个月以上但有材料证明该有效期不符合前往国要求的。\n3、户口簿上的姓名、性别、身份证号码、出生地、出生日期发生变化或者申请人面像发生较大变化的。\n4、申请人手指伤病痊愈后可以采集指纹的；\n5、公安部出入境管理机构认可的其他情形。"
+      },
+      {
+        "evidence_lines": [
+          29,
+          31,
+          33,
+          35,
+          36,
+          38,
+          40,
+          42,
+          44,
+          45,
+          47,
+          49
+        ],
+        "heading": "办理材料",
+        "kind": "materials",
+        "section_id": "PP002:materials",
+        "text": "（一）符合《出入境证件相片照相指引》标准的照片；\n（二）中国公民出入境证件申请表；\n（三）居民身份证；在居民身份证领取、换领、补领期间，可以提交临时居民身份证；\n（四）省级公安机关出入境管理机构报经国家移民管理局批准的其他材料。\n（五）未满十六周岁的，由其监护人陪同，除提交上述申请材料外，还应提交监护证明（如出生证明、户口簿等），以及监护人的居民身份证或者护照等身份证明及复印件；监护人无法陪同的，可以委托他人陪同，但还应当提交监护人委托书，以及陪同人的居民身份证或者护照等身份证明。\n（六）登记备案的国家工作人员的除提交（一）、（二）、（三）、（四）项的申请材料外，还应提交本人所属工作单位或者上级主管单位按照人事管理权限审批后出具的同意办理普通护照的意见；\n（七）现役军人除其提交第（一）、（二）项的申请材料外、还应提交本人的身份证明（如身份证、军官证等）及复印件，以及具有审批权的军队系统主管部门出具的同意办理普通护照的意见。\n（八）换发普通护照的除提交（一）、（二）、（三）、（四）项的申请材料外，还需提交原普通护照及复印件。定居国外的中国公民短期回国申请换发普通护照的，还需提交定居国外的有效证明和暂住地公安机关出具的暂住证明。\n注：1.外文资料需翻译成中文。\n2.2019年1月1日后在京完成《普通护照》、《往来港澳通行证》、《往来台湾通行证》申办并提交过监护关系凭证的，再次在京申办上述三类证件，可免予提交监护关系凭证。\n3.因相貌发生较大变化的需已在户政部门更换人口系统照片；因人口信息发生变更申请换发护照的情况，需先行前往户政部门同时变更身份证和户口簿。\n如有疑问，可拨打对外咨询监督电话010-12367。"
+      },
+      {
+        "evidence_lines": [
+          53,
+          55
+        ],
+        "heading": "快递服务",
+        "kind": "delivery",
+        "section_id": "PP002:delivery",
+        "text": "取件提供快递服务，证件邮递业务的办理原则为申请人自愿选择，由中国邮政EMS公司承担。\n网上预约办理的申请人、60周岁以上老人、残疾人、16岁以下申请人等4类人群可享受免费快递证件服务(免费速递区域限北京市内)。"
+      },
+      {
+        "evidence_lines": [
+          59
+        ],
+        "heading": "有效期",
+        "kind": "validity",
+        "section_id": "PP002:validity",
+        "text": "16岁以上护照有效期为10年；16岁以下护照有效期为5年。"
+      },
+      {
+        "evidence_lines": [
+          63
+        ],
+        "heading": "办结时限",
+        "kind": "processing_time",
+        "section_id": "PP002:processing_time",
+        "text": "居民在户籍地公安机关出入境管理机构申请普通护照应当自受理申请材料之日起7个工作日内审批签发并制作普通护照。跨省异地申请普通护照的签发时限为20日。"
+      },
+      {
+        "evidence_lines": [
+          67
+        ],
+        "heading": "收费标准",
+        "kind": "fees",
+        "section_id": "PP002:fees",
+        "text": "护照120元/本。"
+      }
+    ],
+    "snapshot_path": "candidates/outbound/evidence/PP002.txt",
+    "snapshot_sha256": "e7262d69c5c4ab205fbcff81b52202dadcfb4c8e5e3cb7f66f4872aaedf1142a",
+    "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/hz/blzn/201905/t20190522_1845634.html",
+    "title": "护照换发办理材料",
+    "version_id": "extracted-e7262d69c5c4ab205fbcff81"
+  },
+  {
+    "acquisition_method": "web_tool_extracted_text",
+    "archive_status": "unverified",
+    "blockers": [
+      "raw_html_unavailable",
+      "archive_visibility_unverified",
+      "current_applicability_unverified",
+      "materials_completeness_unverified"
+    ],
+    "collected_on": "2026-10-27",
+    "collection_timezone": "Asia/Shanghai",
+    "doc_id": "PP003",
+    "document_type": "passport",
+    "effective_status": "unverified",
+    "material_rules": [],
+    "matter_id": "pilot:PP003",
+    "official_matter_code": null,
+    "operation": "replacement",
+    "page_display_date": "2025-11-24",
+    "parser_version": "outbound-headings-v1",
+    "production_ready": false,
+    "raw_html_available": false,
+    "region": {
+      "city": "北京市",
+      "district": null
+    },
+    "review_state": "draft",
+    "sections": [
+      {
+        "evidence_lines": [
+          15
+        ],
+        "heading": "申请条件",
+        "kind": "eligibility",
+        "section_id": "PP003:eligibility",
+        "text": "普通护照损毁、遗失、或者被盗可申请补发普通护照。"
+      },
+      {
+        "evidence_lines": [
+          19,
+          21,
+          23,
+          25,
+          27,
+          28,
+          30,
+          32,
+          34,
+          36,
+          38
+        ],
+        "heading": "办理材料",
+        "kind": "materials",
+        "section_id": "PP003:materials",
+        "text": "（一）符合《出入境证件相片照相指引》标准的照片；\n（二）中国公民出入境证件申请表；\n（三）居民身份证；在居民身份证领取、换领、补领期间，可以提交临时居民身份证；\n（四）省级公安机关出入境管理机构报经国家移民管理局批准的其他材料。\n（五）未满十六周岁的，由其监护人陪同，除提交上述申请材料外，还应提交监护证明（如出生证明、户口簿等），以及监护人的居民身份证或者护照等身份证明及复印件；监护人无法陪同的，可以委托他人陪同，但还应当提交监护人委托书，以及陪同人的居民身份证或者护照等身份证明。\n（六）登记备案的国家工作人员的除提交（一）、（二）、（三）、（四）项的申请材料外，还应提交本人所属工作单位或者上级主管单位按照人事管理权限审批后出具的同意办理普通护照的意见；\n（七）现役军人除其提交第（一）、（二）项的申请材料外、还应提交本人的身份证明（如身份证、军官证等）及复印件，以及具有审批权的军队系统主管部门出具的同意办理普通护照的意见。\n（八）补发普通护照的除提交（一）、（二）、（三）、（四）项的申请材料外，还需提交原普通护照损毁、遗失或被盗的情况说明；因普通护照损毁申请补发的，还需提交损毁的普通护照。定居国外的中国公民短期回国申请补发普通护照的，还需提交定居国外的有效证明和暂住地公安机关出具的暂住证明。\n注：1.外文资料需翻译成中文。\n2.2019年1月1日后在京完成《普通护照》、《往来港澳通行证》、《往来台湾通行证》申办并提交过监护关系凭证的，再次在京申办上述三类证件，可免予提交监护关系凭证。\n如有疑问，可拨打对外咨询监督电话010-12367。"
+      },
+      {
+        "evidence_lines": [
+          42,
+          43
+        ],
+        "heading": "快递服务",
+        "kind": "delivery",
+        "section_id": "PP003:delivery",
+        "text": "取件提供快递服务，证件邮递业务的办理原则为申请人自愿选择，由中国邮政EMS公司承担。\n网上预约办理的申请人、60周岁以上老人、残疾人、16岁以下申请人等4类人群可享受免费快递证件服务(免费速递区域限北京市内)。"
+      },
+      {
+        "evidence_lines": [
+          47
+        ],
+        "heading": "有效期",
+        "kind": "validity",
+        "section_id": "PP003:validity",
+        "text": "16岁以上护照有效期为10年；16岁以下护照有效期为5年。"
+      },
+      {
+        "evidence_lines": [
+          51
+        ],
+        "heading": "办结时限",
+        "kind": "processing_time",
+        "section_id": "PP003:processing_time",
+        "text": "居民在户籍地公安机关出入境管理机构申请普通护照应当自受理申请材料之日起7个工作日内审批签发并制作普通护照。跨省异地申请普通护照的签发时限为20日。"
+      },
+      {
+        "evidence_lines": [
+          55
+        ],
+        "heading": "收费标准",
+        "kind": "fees",
+        "section_id": "PP003:fees",
+        "text": "护照120元/本。"
+      }
+    ],
+    "snapshot_path": "candidates/outbound/evidence/PP003.txt",
+    "snapshot_sha256": "cf5cc2f47dd8ef7326f2b5037801eee9f413727280c549873fdcec011789464e",
+    "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/hz/blzn/201905/t20190522_1845635.html",
+    "title": "护照补领办理材料",
+    "version_id": "extracted-cf5cc2f47dd8ef7326f2b503"
+  },
+  {
+    "acquisition_method": "web_tool_extracted_text",
+    "archive_status": "unverified",
+    "blockers": [
+      "raw_html_unavailable",
+      "archive_visibility_unverified",
+      "current_applicability_unverified",
+      "materials_completeness_unverified",
+      "fee_text_typo_requires_review",
+      "historical_note_requires_review"
+    ],
+    "collected_on": "2026-10-27",
+    "collection_timezone": "Asia/Shanghai",
+    "doc_id": "HM001",
+    "document_type": "hk_macao_permit",
+    "effective_status": "unverified",
+    "material_rules": [],
+    "matter_id": "pilot:HM001",
+    "official_matter_code": null,
+    "operation": "initial",
+    "page_display_date": "2025-11-24",
+    "parser_version": "outbound-headings-v1",
+    "production_ready": false,
+    "raw_html_available": false,
+    "region": {
+      "city": "北京市",
+      "district": null
+    },
+    "review_state": "draft",
+    "sections": [
+      {
+        "evidence_lines": [
+          15
+        ],
+        "heading": "申请条件",
+        "kind": "eligibility",
+        "section_id": "HM001:eligibility",
+        "text": "之前未申领过《往来港澳通行证》和所持《往来港澳通行证》过期失效的，可申请首次办理（失效重新申领）通行证。"
+      },
+      {
+        "evidence_lines": [
+          19,
+          21,
+          23,
+          25,
+          27,
+          29,
+          30,
+          32,
+          34,
+          36,
+          38,
+          40
+        ],
+        "heading": "办理材料",
+        "kind": "materials",
+        "section_id": "HM001:materials",
+        "text": "内地居民单独申请往来港澳通行证需提供：\n1.填写《中国公民出入境证件申请表》；\n2.提交符合《出入境证件相片照相指引》标准的申请人照片；\n3.交验申请人居民身份证原件，申请人未满16周岁也可交验居民户口簿，军人应交验军人身份证明。上述身份证件须留存复印件或者电子扫描图片；\n4.按规定提交或者核验指纹信息。\n军人、登记备案的国家工作人员，应当提交本人所属单位或者上级主管单位按照人事管理权限审批后出具的同意办理出入境证件的函。未实行按需申领护照地区的内地居民，还须按照有关规定出具相关证明材料。\n5.因证件过期再次申请办理往来港澳通行证的需携带原往来港澳通行证原件。\n注：\n1.外文资料需翻译成中文。\n2.未满16周岁未成年人应当由监护人或监护人委托他人陪同申请，提供出生证或能够直接载明监护关系的户口簿或监护关系公证书原件，并提交监护人居民身份证或护照原件，在申请表上填写监护人同意出境的意见。监护人委托他人陪同的，除上述材料外，还应提交监护人委托书，以及陪同人的居民身份证或护照原件。2019年1月1日后在京完成普通护照、往来港澳通行证、往来台湾通行证申办并提交过监护关系凭证的，再次在京申办上述三类证件，可免予提交监护关系凭证。\n3.因相貌发生较大变化的需已在户政部门更换人口系统照片；因人口信息发生变更申请换发护照的情况，需先行前往户政部门同时变更身份证和户口簿。\n如有疑问，可拨打对外咨询监督电话010-12367。"
+      },
+      {
+        "evidence_lines": [
+          44,
+          46
+        ],
+        "heading": "快递服务",
+        "kind": "delivery",
+        "section_id": "HM001:delivery",
+        "text": "取件提供快递服务，证件邮递业务的办理原则为申请人自愿选择，由中国邮政EMS公司承担。\n网上预约办理的申请人、60周岁以上老人、残疾人、16岁以下申请人等4类人群可享受免费快递证件服务(免费速递区域限北京市内)。"
+      },
+      {
+        "evidence_lines": [
+          49
+        ],
+        "heading": "有效期",
+        "kind": "validity",
+        "section_id": "HM001:validity",
+        "text": "16岁以上通行证有效期为10年；16岁以下通行证有效期为5年。"
+      },
+      {
+        "evidence_lines": [
+          53,
+          55
+        ],
+        "heading": "办结时限",
+        "kind": "processing_time",
+        "section_id": "HM001:processing_time",
+        "text": "办结时限为7个工作日。\n按照中华人民共和国出入境管理局有关规定在非常住户口所在地申请往来港澳通行证、签注的，公安机关出入境管理部门应当在20日内予以签发。"
+      },
+      {
+        "evidence_lines": [
+          59
+        ],
+        "heading": "收费标准",
+        "kind": "fees",
+        "section_id": "HM001:fees",
+        "text": "往来港澳通行证每证60元，一次有效签注每件15元，二次有效签注每件30元，短期（不超过一年）多次有效签注每件80元，一年以上（不含一年）两年以下（含两年）多次有效签注每件120元，两年以上三年以下（不含三年）多次有效签注每件160元，长期（三年以上，含三年）3多次有效签注每件240元。"
+      },
+      {
+        "evidence_lines": [
+          61
+        ],
+        "heading": "原页面历史说明，待核对",
+        "kind": "historical_note",
+        "section_id": "HM001:historical_note",
+        "text": "注：现用的本式往来港澳通行证将于2019年9月13日全部失效。有出行需求的持证人提前申请卡式电子往来港澳通行证，已办妥签注的本式往来港澳通行证在有效期内仍可继续使用。"
+      }
+    ],
+    "snapshot_path": "candidates/outbound/evidence/HM001.txt",
+    "snapshot_sha256": "1714e5f4aa6ffdc8bf57547e3f8a6426b6d78450e48e6d2070d96f6a9ca58849",
+    "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/ga/blzn/201905/t20190522_1845653.html",
+    "title": "往来港澳通行证首次申领办理材料",
+    "version_id": "extracted-1714e5f4aa6ffdc8bf57547e"
+  },
+  {
+    "acquisition_method": "web_tool_extracted_text",
+    "archive_status": "unverified",
+    "blockers": [
+      "raw_html_unavailable",
+      "archive_visibility_unverified",
+      "current_applicability_unverified",
+      "materials_completeness_unverified",
+      "fee_text_typo_requires_review"
+    ],
+    "collected_on": "2026-10-27",
+    "collection_timezone": "Asia/Shanghai",
+    "doc_id": "HM002",
+    "document_type": "hk_macao_permit",
+    "effective_status": "unverified",
+    "material_rules": [],
+    "matter_id": "pilot:HM002",
+    "official_matter_code": null,
+    "operation": "renewal",
+    "page_display_date": "2025-11-24",
+    "parser_version": "outbound-headings-v1",
+    "production_ready": false,
+    "raw_html_available": false,
+    "region": {
+      "city": "北京市",
+      "district": null
+    },
+    "review_state": "draft",
+    "sections": [
+      {
+        "evidence_lines": [
+          15
+        ],
+        "heading": "申请条件",
+        "kind": "eligibility",
+        "section_id": "HM002:eligibility",
+        "text": "往来港澳通行证损坏的；往来港澳通行证有效期不足6个月，或者短于拟申请签注有效期的；个人身份信息变更的；补充申请免登记使用港澳自助通关服务的；其他确需换发往来港澳通行证的情形。"
+      },
+      {
+        "evidence_lines": [
+          19,
+          21,
+          23,
+          25,
+          27,
+          28,
+          30,
+          32,
+          34,
+          36,
+          38
+        ],
+        "heading": "办理材料",
+        "kind": "materials",
+        "section_id": "HM002:materials",
+        "text": "1.填写《中国公民出入境证件申请表》；\n2.提交符合《出入境证件相片照相指引》标准的申请人照片；\n3.交验申请人居民身份证原件，申请人未满16周岁也可交验居民户口簿，军人应交验军人身份证明。上述身份证件须留存复印件或者电子扫描图片；\n4.按规定提交或者核验指纹信息。\n军人、登记备案的国家工作人员，应当提交本人所属单位或者上级主管单位按照人事管理权限审批后出具的同意办理出入境证件的函。未实行按需申领护照地区的内地居民，还须按照有关规定出具相关证明材料。\n5.原往来港澳通行证原件。\n注：\n1.外文资料需翻译成中文。\n2.未满16周岁未成年人应当由监护人或监护人委托他人陪同申请，提供出生证或能够直接载明监护关系的户口簿或监护关系公证书原件，并提交监护人居民身份证或护照原件，在申请表上填写监护人同意出境的意见。监护人委托他人陪同的，除上述材料外，还应提交监护人委托书，以及陪同人的居民身份证或护照原件。2019年1月1日后在京完成普通护照、往来港澳通行证、往来台湾通行证申办并提交过监护关系凭证的，再次在京申办上述三类证件，可免予提交监护关系凭证。\n3.因相貌发生较大变化的需已在户政部门更换人口系统照片；因人口信息发生变更申请换发护照的情况，需先行前往户政部门同时变更身份证和户口簿。\n如有疑问，可拨打对外咨询监督电话010-12367。"
+      },
+      {
+        "evidence_lines": [
+          42,
+          44
+        ],
+        "heading": "快递服务",
+        "kind": "delivery",
+        "section_id": "HM002:delivery",
+        "text": "取件提供快递服务，证件邮递业务的办理原则为申请人自愿选择，由中国邮政EMS公司承担。\n网上预约办理的申请人、60周岁以上老人、残疾人、16岁以下申请人等4类人群可享受免费快递证件服务(免费速递区域限北京市内)。"
+      },
+      {
+        "evidence_lines": [
+          47
+        ],
+        "heading": "有效期",
+        "kind": "validity",
+        "section_id": "HM002:validity",
+        "text": "16岁以上通行证有效期为10年；16岁以下通行证有效期为5年。"
+      },
+      {
+        "evidence_lines": [
+          51,
+          53
+        ],
+        "heading": "办结时限",
+        "kind": "processing_time",
+        "section_id": "HM002:processing_time",
+        "text": "办结时限为7个工作日。\n按照中华人民共和国出入境管理局有关规定在非常住户口所在地申请往来港澳通行证、签注的，公安机关出入境管理部门应当在20日内予以签发。"
+      },
+      {
+        "evidence_lines": [
+          57
+        ],
+        "heading": "收费标准",
+        "kind": "fees",
+        "section_id": "HM002:fees",
+        "text": "往来港澳通行证每证60元，一次有效签注每件15元，二次有效签注每件30元，短期（不超过一年）多次有效签注每件80元，一年以上（不含一年）两年以下（含两年）多次有效签注每件120元，两年以上三年以下（不含三年）多次有效签注每件160元，长期（三年以上，含三年）3多次有效签注每件240元。"
+      }
+    ],
+    "snapshot_path": "candidates/outbound/evidence/HM002.txt",
+    "snapshot_sha256": "76d9d6ef81c0a99644f3472bcfc3c256fd925f632e155369dc4d9b1831d1618c",
+    "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/ga/blzn/201905/t20190522_1845655.html",
+    "title": "往来港澳通行证换发办理材料",
+    "version_id": "extracted-76d9d6ef81c0a99644f3472b"
+  },
+  {
+    "acquisition_method": "web_tool_extracted_text",
+    "archive_status": "unverified",
+    "blockers": [
+      "raw_html_unavailable",
+      "archive_visibility_unverified",
+      "current_applicability_unverified",
+      "materials_completeness_unverified",
+      "fee_text_typo_requires_review"
+    ],
+    "collected_on": "2026-10-27",
+    "collection_timezone": "Asia/Shanghai",
+    "doc_id": "HM003",
+    "document_type": "hk_macao_permit",
+    "effective_status": "unverified",
+    "material_rules": [],
+    "matter_id": "pilot:HM003",
+    "official_matter_code": null,
+    "operation": "replacement",
+    "page_display_date": "2025-11-24",
+    "parser_version": "outbound-headings-v1",
+    "production_ready": false,
+    "raw_html_available": false,
+    "region": {
+      "city": "北京市",
+      "district": null
+    },
+    "review_state": "draft",
+    "sections": [
+      {
+        "evidence_lines": [
+          15
+        ],
+        "heading": "申请条件",
+        "kind": "eligibility",
+        "section_id": "HM003:eligibility",
+        "text": "所持《往来港澳通行证》在有效期内遗失的，可申请补发证件。"
+      },
+      {
+        "evidence_lines": [
+          19,
+          21,
+          23,
+          25,
+          27,
+          29,
+          31,
+          33,
+          34,
+          36
+        ],
+        "heading": "办理材料",
+        "kind": "materials",
+        "section_id": "HM003:materials",
+        "text": "1.填写《中国公民出入境证件申请表》；\n2.提交符合《出入境证件相片照相指引》标准的申请人照片；\n3.交验申请人居民身份证原件，申请人未满16周岁也可交验居民户口簿，军人应交验军人身份证明。上述身份证件须留存复印件或者电子扫描图片；\n4.按规定提交或者核验指纹信息。\n军人、登记备案的国家工作人员，应当提交本人所属单位或者上级主管单位按照人事管理权限审批后出具的同意办理出入境证件的函。未实行按需申领护照地区的内地居民，还须按照有关规定出具相关证明材料。\n5.如为境外遗失的情况，需提交境外签发的旅行证或回国凭证等回国证件原件。\n注：\n1.外文资料需翻译成中文。\n2.未满16周岁未成年人应当由监护人或监护人委托他人陪同申请，提供出生证或能够直接载明监护关系的户口簿或监护关系公证书原件，并提交监护人居民身份证或护照原件，在申请表上填写监护人同意出境的意见。监护人委托他人陪同的，除上述材料外，还应提交监护人委托书，以及陪同人的居民身份证或护照原件。2019年1月1日后在京完成普通护照、往来港澳通行证、往来台湾通行证申办并提交过监护关系凭证的，再次在京申办上述三类证件，可免予提交监护关系凭证。\n如有疑问，可拨打对外咨询监督电话010-12367。"
+      },
+      {
+        "evidence_lines": [
+          40,
+          42
+        ],
+        "heading": "快递服务",
+        "kind": "delivery",
+        "section_id": "HM003:delivery",
+        "text": "取件提供快递服务，证件邮递业务的办理原则为申请人自愿选择，由中国邮政EMS公司承担。\n网上预约办理的申请人、60周岁以上老人、残疾人、16岁以下申请人等4类人群可享受免费快递证件服务(免费速递区域限北京市内)。"
+      },
+      {
+        "evidence_lines": [
+          46
+        ],
+        "heading": "有效期",
+        "kind": "validity",
+        "section_id": "HM003:validity",
+        "text": "16岁以上通行证有效期为10年；16岁以下通行证有效期为5年。"
+      },
+      {
+        "evidence_lines": [
+          50,
+          52
+        ],
+        "heading": "办结时限",
+        "kind": "processing_time",
+        "section_id": "HM003:processing_time",
+        "text": "办结时限为7个工作日。\n按照中华人民共和国出入境管理局有关规定在非常住户口所在地申请往来港澳通行证、签注的，公安机关出入境管理部门应当在20日内予以签发。"
+      },
+      {
+        "evidence_lines": [
+          55
+        ],
+        "heading": "收费标准",
+        "kind": "fees",
+        "section_id": "HM003:fees",
+        "text": "往来港澳通行证每证60元，一次有效签注每件15元，二次有效签注每件30元，短期（不超过一年）多次有效签注每件80元，一年以上（不含一年）两年以下（含两年）多次有效签注每件120元，两年以上三年以下（不含三年）多次有效签注每件160元，长期（三年以上，含三年）3多次有效签注每件240元。"
+      }
+    ],
+    "snapshot_path": "candidates/outbound/evidence/HM003.txt",
+    "snapshot_sha256": "7f1db73dead85750725d7264162e5690d7222f6d5ad38ff0c6840efc1271aaac",
+    "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/ga/blzn/201905/t20190522_1845654.html",
+    "title": "往来港澳通行证补发办理材料",
+    "version_id": "extracted-7f1db73dead85750725d7264"
+  },
+  {
+    "acquisition_method": "web_tool_extracted_text",
+    "archive_status": "unverified",
+    "blockers": [
+      "raw_html_unavailable",
+      "archive_visibility_unverified",
+      "current_applicability_unverified",
+      "materials_completeness_unverified"
+    ],
+    "collected_on": "2026-10-27",
+    "collection_timezone": "Asia/Shanghai",
+    "doc_id": "OUTBOUND",
+    "document_type": "outbound_common",
+    "effective_status": "unverified",
+    "material_rules": [],
+    "matter_id": "pilot:OUTBOUND",
+    "official_matter_code": null,
+    "operation": "common",
+    "page_display_date": null,
+    "parser_version": "outbound-headings-v1",
+    "production_ready": false,
+    "raw_html_available": false,
+    "region": {
+      "city": "北京市",
+      "district": null
+    },
+    "review_state": "draft",
+    "sections": [
+      {
+        "evidence_lines": [
+          57,
+          58,
+          64,
+          68,
+          70
+        ],
+        "heading": "官方预约与办理地点",
+        "kind": "channels",
+        "section_id": "OUTBOUND:channels",
+        "text": "网上预约\n● 您可登录“国家移民管理局政务服务平台”网站（s.nia.gov.cn），通过“证件办理”栏目中“出入境证件预约申请”模块进行预约。同时，您也可通过“移民局12367”APP、微信和支付宝小程序，在“中国公民服务”栏目“现场办证预约”模块进行预约。\n请点击【12†国家移民管理局政务服务平台†s.nia.gov.cn】\n办理地点\n北京市各区分局出入境办理大厅及派出所受理点。（具体办理地点请点击下方地图查询查看详细办理地址）"
+      },
+      {
+        "evidence_lines": [
+          11,
+          12
+        ],
+        "heading": "网上换补发适用条件与城市范围",
+        "kind": "online_conditions",
+        "section_id": "OUTBOUND:online_conditions",
+        "text": "自2024年5月6日起，北京、天津、沈阳、哈尔滨、上海、南京、杭州、宁波、合肥、厦门、济南、青岛、郑州、广州、深圳、珠海、重庆、成都、昆明、西安20个城市16周岁以上户籍居民（国家工作人员和现役军人除外），曾经申领过中华人民共和国普通护照、往来港澳通行证、往来台湾通行证，证件仍在有效期内且申办过程中留存过指纹的，可在网上申请换发补发同类出入境证件。\n自2025年11月20日起，20个试点城市增加至50个。30个新增试点城市名单如下：河北石家庄，山西太原，内蒙古呼和浩特，辽宁大连，吉林长春，江苏无锡、徐州、常州、苏州，浙江湖州、嘉兴、绍兴、金华，江西南昌，山东烟台、潍坊，湖北武汉，湖南长沙，广东佛山、惠州、东莞、中山、江门、肇庆，广西南宁、桂林，海南海口，贵州贵阳，甘肃兰州，宁夏银川。"
+      },
+      {
+        "evidence_lines": [
+          19,
+          21,
+          104
+        ],
+        "heading": "户籍地特殊要求与本人办理提示",
+        "kind": "notes",
+        "section_id": "OUTBOUND:notes",
+        "text": "● 办理护照业务时，户籍地公安机关对办理材料有特殊要求的，申请手续与户籍地一致。\n● 16岁以下办理人员需监护人陪同办理。\n● 往来港澳通行证须申请人本人到公安机关申请办理，并按规定提交或者核验指纹信息，不能委托代办。"
+      },
+      {
+        "evidence_lines": [
+          78,
+          80,
+          84,
+          85
+        ],
+        "heading": "领取与寄递渠道",
+        "kind": "delivery",
+        "section_id": "OUTBOUND:delivery",
+        "text": "快递服务\n取件提供快递服务，证件邮递业务的办理原则为申请人自愿选择，由中国邮政EMS公司承担。\n温馨提示：\n网上预约办理的申请人、60周岁以上老人、残疾人、16岁以下申请人等4类人群可享受免费快递证件服务（免费速递区域限北京市内）。"
+      }
+    ],
+    "snapshot_path": "candidates/outbound/evidence/OUTBOUND.txt",
+    "snapshot_sha256": "bed9b0f56107876d461c0074c35857b3462272cec2e383b69f68442a9f438ce1",
+    "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/",
+    "title": "出境游办证全攻略：通用渠道与网办范围",
+    "version_id": "extracted-bed9b0f56107876d461c0074"
+  }
+]

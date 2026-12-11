@@ -1,0 +1,70 @@
+{
+  "doc_id": "ID003",
+  "checked_on": "2026-11-04",
+  "method": "real_browser_visible_text_screenshot_and_readonly_DOM",
+  "sections": [
+    {
+      "section_id": "ID003:eligibility",
+      "normalized_text_present": true
+    },
+    {
+      "section_id": "ID003:materials",
+      "normalized_text_present": true
+    },
+    {
+      "section_id": "ID003:locations",
+      "normalized_text_present": true
+    },
+    {
+      "section_id": "ID003:office_hours",
+      "normalized_text_present": true
+    },
+    {
+      "section_id": "ID003:procedure",
+      "normalized_text_present": true
+    },
+    {
+      "section_id": "ID003:validity",
+      "normalized_text_present": true
+    },
+    {
+      "section_id": "ID003:processing_time",
+      "normalized_text_present": true
+    },
+    {
+      "section_id": "ID003:fees",
+      "normalized_text_present": true
+    },
+    {
+      "section_id": "ID003:fee_basis",
+      "normalized_text_present": true
+    },
+    {
+      "section_id": "ID003:legal_basis",
+      "normalized_text_present": true
+    },
+    {
+      "section_id": "ID003:notes",
+      "normalized_text_present": true
+    }
+  ],
+  "archive_observation": {
+    "image_alt": "已归档",
+    "image_width": 0,
+    "image_height": 0,
+    "parent_display": "none",
+    "badge_visible": false,
+    "conclusion": "本次浏览器未显示归档标识，不等于政策有效性证明"
+  },
+  "raw_html_saved": false,
+  "grants_publication": false,
+  "active_pointer_sha256": "573e0a33c5c6f06c8506f89a2cae84a0618de236ba9dc62b37a545cf84bf835b",
+  "evidence_hashes": {
+    "official-guide-dom.txt": "32c80fee4cc5899c49389040222347c6fcdb7781f99e14d988914dfd801c44ea",
+    "official-guide-visible.txt": "3d5a620968ea31eb87ee7df1f632b411a650a1e70222e7930950d0445b7f3a21",
+    "official-guide.jpg": "935f7a3475725216c725bb2881c36135209f5ba4d6dd40961afb1edb6a657985",
+    "online-guide-dom.txt": "7e8fc4f05a3e1616a529d18d8acf09986e5ee8b0b60df3d3587ede461d5f4775",
+    "online-guide-visible.txt": "b8cae015a41a5a83a0af3daee9133bfcc9195688c2299624d28cdf9675e4a29a",
+    "online-guide.jpg": "856488253d5c4309f6fcec38b186af29a1a6612d5946933d86b5c30f0d25aa8a"
+  }
+}

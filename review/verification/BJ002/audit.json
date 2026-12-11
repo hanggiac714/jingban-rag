@@ -1,0 +1,72 @@
+{
+  "access_limitations": [
+    "本轮为官方网页文字提取重点字段核对，非原始HTML、完整页面快照或实际办件验证。",
+    "未进行当前页面动态情形选择、账号登录或个人材料提交。",
+    "既有采集环境的原始HTML与浏览器连接限制尚未解决，本轮没有再次尝试或绕过。"
+  ],
+  "applicable_scope": {
+    "document_type": null,
+    "hukou": null,
+    "operation": null,
+    "region": {
+      "city": "北京市",
+      "district": null
+    }
+  },
+  "checked_on": "2026-10-29",
+  "doc_id": "BJ002",
+  "document_text_sha256": "59d8f193dd089591608b67ebae5d80620b9db2ad03e10742c8d3e1987c7864c2",
+  "findings": [
+    {
+      "conclusion": "线下材料标题与线上渠道同时存在，不能将线下清单直接称为线上提交清单；异地签注范围要求身份与地址均未变化。",
+      "source_ids": [
+        "CITY"
+      ],
+      "status": "partially_crosschecked",
+      "topic": "材料与渠道"
+    },
+    {
+      "conclusion": "八个工作日句以审核通过为前提，不能从申请提交日起承诺八个工作日拿证。",
+      "source_ids": [
+        "CITY"
+      ],
+      "status": "partially_crosschecked",
+      "topic": "计时起点"
+    },
+    {
+      "conclusion": "签注有自己的证件状态与适用条件，不能使用首次申领流程填补签注手机操作步骤。",
+      "source_ids": [
+        "CITY"
+      ],
+      "status": "scope_requires_review",
+      "topic": "签注与首次申领"
+    },
+    {
+      "conclusion": "当前专题仍有该事项入口，但专题和指南文字提取均含归档图像标识；目录链接和展示日期都不能单独证明现行有效，未核实实际归档显示。",
+      "source_ids": [
+        "CITY",
+        "HUB"
+      ],
+      "status": "unresolved",
+      "topic": "目录、归档与现行性"
+    }
+  ],
+  "grants_approval": false,
+  "review_state": "needs_review",
+  "sources": [
+    {
+      "snapshot_path": "review/verification/BJ002/evidence/CITY.json",
+      "snapshot_sha256": "739f7b45750249f65278ade646d22c71d5167d8a02b17ba14bacffff4ce01a29",
+      "source_id": "CITY",
+      "title": "居住证签注指南重点字段重查",
+      "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/blzn/201806/t20180622_1857737.html"
+    },
+    {
+      "snapshot_path": "review/verification/BJ002/evidence/HUB.json",
+      "snapshot_sha256": "fd5f88e232f29734cc1499951f1aed294236deeaaaf2323487244e50fe395351",
+      "source_id": "HUB",
+      "title": "居住证办理专题的事项入口对照",
+      "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "checked_on": "2026-10-30",
+  "url": "https://www.bjwmb.gov.cn/wmdt/sjsq/10124339.html",
+  "page_date": "2026-04-15",
+  "web_tool_total_lines": 279,
+  "web_tool_complete_snapshot": "review/residence_flow/evidence/POLICE2026.txt",
+  "requests_attempt": {"status": 403, "response_bytes": 7384, "content_type": null},
+  "raw_html_available": false,
+  "error_body_used_as_evidence": false,
+  "already_registered_url_before_acquisition": false,
+  "other_mirrors_or_independent_policy_origin_verified": false,
+  "selected_lines": [106, 112, 114, 115, 117, 119],
+  "excluded_household_proof_result_lines": [121, 219],
+  "production_ready": false
+}

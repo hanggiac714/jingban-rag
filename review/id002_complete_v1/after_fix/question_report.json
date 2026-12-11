@@ -1,0 +1,490 @@
+{
+  "active_fields_equal_candidate": true,
+  "active_pointer_unchanged": true,
+  "bge_loaded": false,
+  "candidate_vector_index_built": false,
+  "independent_evaluation": false,
+  "mysql_tested": false,
+  "production_ready": false,
+  "real_milvus_read": true,
+  "real_model": true,
+  "records": [
+    {
+      "case": {
+        "id": "ADULT",
+        "message": "我人在北京，河北户口，18岁，第一次申领身份证，需要什么材料，现场办理流程怎么走？",
+        "minor": false,
+        "required": [
+          "ID002:materials",
+          "ID002:procedure"
+        ]
+      },
+      "diagnostic_only": false,
+      "response": {
+        "answer": "根据目前收录的待核验指南：\n- 办理材料原文：年满16周岁公民申请办证，需提供申请人《居民户口簿》以及合法稳定就业、就学、居住的其中一种证明材料。 [1]\n- 现场流程原文：申请人前往受理点交验申请材料，并确保提交材料的准确性、真实性，现场签订《首次申领居民身份证“跨省通办”告知承诺书》。经审核符合规定的，现场采集申领人人像、指纹信息。其中，未满16周岁公民自愿申领的，须拍照留存与监护人同框的图像信息。申领人（监护人）核对《居民身份证受理登记表》，确认信息无误后签字。 [2]",
+        "confirmed_conditions": {
+          "age_under16": false,
+          "city": "北京市",
+          "hukou": "non_beijing",
+          "matter": "id_initial"
+        },
+        "data_mode": "draft",
+        "evidence_items": [
+          {
+            "evidence": [
+              {
+                "quote": "年满16周岁公民申请办证，需提供申请人《居民户口簿》以及合法稳定就业、就学、居住的其中一种证明材料。",
+                "source_id": "S1"
+              }
+            ],
+            "text": "办理材料原文：年满16周岁公民申请办证，需提供申请人《居民户口簿》以及合法稳定就业、就学、居住的其中一种证明材料。"
+          },
+          {
+            "evidence": [
+              {
+                "quote": "申请人前往受理点交验申请材料，并确保提交材料的准确性、真实性，现场签订《首次申领居民身份证“跨省通办”告知承诺书》。经审核符合规定的，现场采集申领人人像、指纹信息。其中，未满16周岁公民自愿申领的，须拍照留存与监护人同框的图像信息。申领人（监护人）核对《居民身份证受理登记表》，确认信息无误后签字。",
+                "source_id": "S2"
+              }
+            ],
+            "text": "现场流程原文：申请人前往受理点交验申请材料，并确保提交材料的准确性、真实性，现场签订《首次申领居民身份证“跨省通办”告知承诺书》。经审核符合规定的，现场采集申领人人像、指纹信息。其中，未满16周岁公民自愿申领的，须拍照留存与监护人同框的图像信息。申领人（监护人）核对《居民身份证受理登记表》，确认信息无误后签字。"
+          }
+        ],
+        "sources": [
+          {
+            "citation_number": 1,
+            "doc_id": "ID002",
+            "evidence_lines": [
+              17,
+              19
+            ],
+            "heading": "首次申领所需材料",
+            "page_date": "2026-09-23",
+            "review_state": "draft",
+            "section_id": "ID002:materials",
+            "section_kind": "materials",
+            "snapshot_path": "candidates/identity/evidence/ID002.txt",
+            "source_id": "S1",
+            "text": "年满16周岁公民申请办证，需提供申请人《居民户口簿》以及合法稳定就业、就学、居住的其中一种证明材料。\n未满16周岁公民申请办证，需监护人陪同申请人前往居住地派出所户籍窗口办理，提供申请人《居民户口簿》（如未登记与监护人亲属关系还需提交出生医学证明等其他证明监护关系的材料）；监护人居民身份证、《居民户口簿》以及合法稳定就业、就学、居住的其中一种证明材料。",
+            "title": "公民申领居民身份证（非京籍）",
+            "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/sfz/blzn/202609/t20260923_4878113.html",
+            "version_id": "extracted-e1599c386d004033"
+          },
+          {
+            "citation_number": 2,
+            "doc_id": "ID002",
+            "evidence_lines": [
+              22
+            ],
+            "heading": "办理流程",
+            "page_date": "2026-09-23",
+            "review_state": "draft",
+            "section_id": "ID002:procedure",
+            "section_kind": "procedure",
+            "snapshot_path": "candidates/identity/evidence/ID002.txt",
+            "source_id": "S2",
+            "text": "申请人前往受理点交验申请材料，并确保提交材料的准确性、真实性，现场签订《首次申领居民身份证“跨省通办”告知承诺书》。经审核符合规定的，现场采集申领人人像、指纹信息。其中，未满16周岁公民自愿申领的，须拍照留存与监护人同框的图像信息。申领人（监护人）核对《居民身份证受理登记表》，确认信息无误后签字。",
+            "title": "公民申领居民身份证（非京籍）",
+            "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/sfz/blzn/202609/t20260923_4878113.html",
+            "version_id": "extracted-e1599c386d004033"
+          }
+        ],
+        "status": "answer",
+        "timings": {
+          "generation_seconds": 2.9299997549969703e-05,
+          "retrieval_seconds": 1.979999797185883e-05,
+          "total_seconds": 2.8263298999954714,
+          "understanding_seconds": 2.596957099995052
+        },
+        "topic_results": {
+          "materials": {
+            "source_ids": [
+              "S1"
+            ],
+            "status": "answer"
+          },
+          "procedure": {
+            "source_ids": [
+              "S2"
+            ],
+            "status": "answer"
+          }
+        },
+        "unresolved_topics": []
+      },
+      "semantic_review": "pending",
+      "structural_score": {
+        "checks": {
+          "evidence_groups": true,
+          "facts": true,
+          "forbidden_sections": true,
+          "nonempty_claim_evidence": true,
+          "quote_bindings": true,
+          "source_versions": true,
+          "status": true,
+          "unique_source_ids": true,
+          "unresolved_topics": true
+        },
+        "evidence_groups_covered": 2,
+        "evidence_groups_required": 2,
+        "literal_probes": {},
+        "quote_bindings": 2,
+        "semantic_review": "pending",
+        "structural_passed": true,
+        "valid_quote_bindings": 2
+      }
+    },
+    {
+      "case": {
+        "id": "MINOR",
+        "message": "人在北京，河北户口，14岁孩子首次申领身份证，需要什么材料，办好后监护人领取需要什么？",
+        "minor": true,
+        "required": [
+          "ID002:materials",
+          "ID002:delivery"
+        ]
+      },
+      "diagnostic_only": false,
+      "response": {
+        "answer": "根据目前收录的待核验指南：\n- 办理材料原文：未满16周岁公民申请办证，需监护人陪同申请人前往居住地派出所户籍窗口办理，提供申请人《居民户口簿》（如未登记与监护人亲属关系还需提交出生医学证明等其他证明监护关系的材料）；监护人居民身份证、《居民户口簿》以及合法稳定就业、就学、居住的其中一种证明材料。 [1]\n- 领取要求原文：本人到派出所领取或寄递到家。\n未满十六周岁领取居民身份证，由监护人代为领取，需提供《居民身份证领取凭证》及监护人的居民身份证原件。 [2]",
+        "confirmed_conditions": {
+          "age_under16": true,
+          "city": "北京市",
+          "hukou": "non_beijing",
+          "matter": "id_initial"
+        },
+        "data_mode": "draft",
+        "evidence_items": [
+          {
+            "evidence": [
+              {
+                "quote": "未满16周岁公民申请办证，需监护人陪同申请人前往居住地派出所户籍窗口办理，提供申请人《居民户口簿》（如未登记与监护人亲属关系还需提交出生医学证明等其他证明监护关系的材料）；监护人居民身份证、《居民户口簿》以及合法稳定就业、就学、居住的其中一种证明材料。",
+                "source_id": "S1"
+              }
+            ],
+            "text": "办理材料原文：未满16周岁公民申请办证，需监护人陪同申请人前往居住地派出所户籍窗口办理，提供申请人《居民户口簿》（如未登记与监护人亲属关系还需提交出生医学证明等其他证明监护关系的材料）；监护人居民身份证、《居民户口簿》以及合法稳定就业、就学、居住的其中一种证明材料。"
+          },
+          {
+            "evidence": [
+              {
+                "quote": "本人到派出所领取或寄递到家。\n未满十六周岁领取居民身份证，由监护人代为领取，需提供《居民身份证领取凭证》及监护人的居民身份证原件。",
+                "source_id": "S2"
+              }
+            ],
+            "text": "领取要求原文：本人到派出所领取或寄递到家。\n未满十六周岁领取居民身份证，由监护人代为领取，需提供《居民身份证领取凭证》及监护人的居民身份证原件。"
+          }
+        ],
+        "sources": [
+          {
+            "citation_number": 1,
+            "doc_id": "ID002",
+            "evidence_lines": [
+              17,
+              19
+            ],
+            "heading": "首次申领所需材料",
+            "page_date": "2026-09-23",
+            "review_state": "draft",
+            "section_id": "ID002:materials",
+            "section_kind": "materials",
+            "snapshot_path": "candidates/identity/evidence/ID002.txt",
+            "source_id": "S1",
+            "text": "年满16周岁公民申请办证，需提供申请人《居民户口簿》以及合法稳定就业、就学、居住的其中一种证明材料。\n未满16周岁公民申请办证，需监护人陪同申请人前往居住地派出所户籍窗口办理，提供申请人《居民户口簿》（如未登记与监护人亲属关系还需提交出生医学证明等其他证明监护关系的材料）；监护人居民身份证、《居民户口簿》以及合法稳定就业、就学、居住的其中一种证明材料。",
+            "title": "公民申领居民身份证（非京籍）",
+            "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/sfz/blzn/202609/t20260923_4878113.html",
+            "version_id": "extracted-e1599c386d004033"
+          },
+          {
+            "citation_number": 2,
+            "doc_id": "ID002",
+            "evidence_lines": [
+              30,
+              32
+            ],
+            "heading": "领取方式",
+            "page_date": "2026-09-23",
+            "review_state": "draft",
+            "section_id": "ID002:delivery",
+            "section_kind": "delivery",
+            "snapshot_path": "candidates/identity/evidence/ID002.txt",
+            "source_id": "S2",
+            "text": "本人到派出所领取或寄递到家。\n未满十六周岁领取居民身份证，由监护人代为领取，需提供《居民身份证领取凭证》及监护人的居民身份证原件。",
+            "title": "公民申领居民身份证（非京籍）",
+            "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/sfz/blzn/202609/t20260923_4878113.html",
+            "version_id": "extracted-e1599c386d004033"
+          }
+        ],
+        "status": "answer",
+        "timings": {
+          "generation_seconds": 2.2799998987466097e-05,
+          "retrieval_seconds": 1.679999695625156e-05,
+          "total_seconds": 2.864882199995918,
+          "understanding_seconds": 2.5702048999955878
+        },
+        "topic_results": {
+          "delivery": {
+            "source_ids": [
+              "S2"
+            ],
+            "status": "answer"
+          },
+          "materials": {
+            "source_ids": [
+              "S1"
+            ],
+            "status": "answer"
+          }
+        },
+        "unresolved_topics": []
+      },
+      "semantic_review": "pending",
+      "structural_score": {
+        "checks": {
+          "evidence_groups": true,
+          "facts": true,
+          "forbidden_sections": true,
+          "nonempty_claim_evidence": true,
+          "quote_bindings": true,
+          "source_versions": true,
+          "status": true,
+          "unique_source_ids": true,
+          "unresolved_topics": true
+        },
+        "evidence_groups_covered": 2,
+        "evidence_groups_required": 2,
+        "literal_probes": {},
+        "quote_bindings": 2,
+        "semantic_review": "pending",
+        "structural_passed": true,
+        "valid_quote_bindings": 2
+      }
+    },
+    {
+      "case": {
+        "id": "FEE-TIME",
+        "message": "人在北京，河北户口，18岁第一次办身份证，工本费多少，什么时候能领取？",
+        "minor": false,
+        "required": [
+          "IFEE2018:fees",
+          "ID002:processing_time"
+        ]
+      },
+      "diagnostic_only": false,
+      "response": {
+        "answer": "根据目前收录的待核验指南：\n- 工本费依据原文：一、自2018年4月1日起，在全市范围内停征“第二代居民身份证费”(收费编码：171006006)中首次申领居民身份证工本费。\n仅指首次申领工本费，不据此确认寄递等服务费也免费。 [1]\n- 领取时限原文：经申领人常住户口所在地公安机关审核签发通过后20天领取居民身份证。\n这里从常住户口所在地公安机关审核签发通过后起算，不能改成提交申请当天起算或承诺具体到手日期。 [2]",
+        "confirmed_conditions": {
+          "age_under16": false,
+          "city": "北京市",
+          "hukou": "non_beijing",
+          "matter": "id_initial"
+        },
+        "data_mode": "draft",
+        "evidence_items": [
+          {
+            "evidence": [
+              {
+                "quote": "一、自2018年4月1日起，在全市范围内停征“第二代居民身份证费”(收费编码：171006006)中首次申领居民身份证工本费。",
+                "source_id": "IFEE2018"
+              }
+            ],
+            "text": "工本费依据原文：一、自2018年4月1日起，在全市范围内停征“第二代居民身份证费”(收费编码：171006006)中首次申领居民身份证工本费。\n仅指首次申领工本费，不据此确认寄递等服务费也免费。"
+          },
+          {
+            "evidence": [
+              {
+                "quote": "经申领人常住户口所在地公安机关审核签发通过后20天领取居民身份证。",
+                "source_id": "S1"
+              }
+            ],
+            "text": "领取时限原文：经申领人常住户口所在地公安机关审核签发通过后20天领取居民身份证。\n这里从常住户口所在地公安机关审核签发通过后起算，不能改成提交申请当天起算或承诺具体到手日期。"
+          }
+        ],
+        "sources": [
+          {
+            "checked_on": "2026-10-27",
+            "citation_number": 1,
+            "doc_id": "IFEE2018",
+            "evidence_lines": [
+              28
+            ],
+            "heading": "北京市首次申领居民身份证工本费，不延伸至寄递等其他服务费用。",
+            "page_date": "2018-05-29",
+            "production_ready": false,
+            "review_state": "field_support",
+            "scope": "北京市首次申领居民身份证工本费，不延伸至寄递等其他服务费用。",
+            "section_id": "IFEE2018:fees",
+            "section_kind": "fees",
+            "snapshot_path": "review/identity/evidence/IFEE2018.txt",
+            "source_id": "IFEE2018",
+            "text": "一、自2018年4月1日起，在全市范围内停征“第二代居民身份证费”(收费编码：171006006)中首次申领居民身份证工本费。",
+            "title": "北京市财政局 北京市发展和改革委员会关于停征首次申领居民身份证工本费有关事项的通知",
+            "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/201905/t20190522_61140.html",
+            "version_id": "90e9ff5e3b723512a8feaaa42a8144d3bd2e34dd476397af076bad66451c00d9"
+          },
+          {
+            "citation_number": 2,
+            "doc_id": "ID002",
+            "evidence_lines": [
+              26
+            ],
+            "heading": "领取时限",
+            "page_date": "2026-09-23",
+            "review_state": "draft",
+            "section_id": "ID002:processing_time",
+            "section_kind": "processing_time",
+            "snapshot_path": "candidates/identity/evidence/ID002.txt",
+            "source_id": "S1",
+            "text": "经申领人常住户口所在地公安机关审核签发通过后20天领取居民身份证。",
+            "title": "公民申领居民身份证（非京籍）",
+            "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/sfz/blzn/202609/t20260923_4878113.html",
+            "version_id": "extracted-e1599c386d004033"
+          }
+        ],
+        "status": "answer",
+        "timings": {
+          "generation_seconds": 1.8499995348975062e-05,
+          "retrieval_seconds": 1.2099997547920793e-05,
+          "total_seconds": 5.298270499995851,
+          "understanding_seconds": 5.123912899995048
+        },
+        "topic_results": {
+          "fees": {
+            "source_ids": [
+              "IFEE2018"
+            ],
+            "status": "answer"
+          },
+          "processing_time": {
+            "source_ids": [
+              "S1"
+            ],
+            "status": "answer"
+          }
+        },
+        "unresolved_topics": []
+      },
+      "semantic_review": "pending",
+      "structural_score": {
+        "checks": {
+          "evidence_groups": true,
+          "facts": true,
+          "forbidden_sections": true,
+          "nonempty_claim_evidence": true,
+          "quote_bindings": true,
+          "source_versions": true,
+          "status": true,
+          "unique_source_ids": true,
+          "unresolved_topics": true
+        },
+        "evidence_groups_covered": 2,
+        "evidence_groups_required": 2,
+        "literal_probes": {},
+        "quote_bindings": 2,
+        "semantic_review": "pending",
+        "structural_passed": true,
+        "valid_quote_bindings": 2
+      }
+    },
+    {
+      "case": {
+        "diagnostic_only": true,
+        "id": "PROOF-GAP",
+        "message": "我在北京，河北户口，18岁首次办身份证。居住证明能不能只用租房合同？",
+        "minor": false,
+        "required": [
+          "ID002:materials"
+        ]
+      },
+      "diagnostic_only": true,
+      "response": {
+        "answer": "根据目前收录的待核验指南：\n- 办理材料原文：年满16周岁公民申请办证，需提供申请人《居民户口簿》以及合法稳定就业、就学、居住的其中一种证明材料。 [1]\n- 本指南只列出合法稳定就业、就学、居住证明类别，没有列明你所问具体文件的认可条件。现有资料不足以确认单独提交该文件是否被接受，请向居住地派出所核对；不套用居住证或其他城市的材料要求。 ",
+        "confirmed_conditions": {
+          "age_under16": false,
+          "city": "北京市",
+          "hukou": "non_beijing",
+          "matter": "id_initial"
+        },
+        "data_mode": "draft",
+        "evidence_items": [
+          {
+            "evidence": [
+              {
+                "quote": "年满16周岁公民申请办证，需提供申请人《居民户口簿》以及合法稳定就业、就学、居住的其中一种证明材料。",
+                "source_id": "S1"
+              }
+            ],
+            "text": "办理材料原文：年满16周岁公民申请办证，需提供申请人《居民户口簿》以及合法稳定就业、就学、居住的其中一种证明材料。"
+          },
+          {
+            "evidence": [],
+            "text": "本指南只列出合法稳定就业、就学、居住证明类别，没有列明你所问具体文件的认可条件。现有资料不足以确认单独提交该文件是否被接受，请向居住地派出所核对；不套用居住证或其他城市的材料要求。"
+          }
+        ],
+        "sources": [
+          {
+            "citation_number": 1,
+            "doc_id": "ID002",
+            "evidence_lines": [
+              17,
+              19
+            ],
+            "heading": "首次申领所需材料",
+            "page_date": "2026-09-23",
+            "review_state": "draft",
+            "section_id": "ID002:materials",
+            "section_kind": "materials",
+            "snapshot_path": "candidates/identity/evidence/ID002.txt",
+            "source_id": "S1",
+            "text": "年满16周岁公民申请办证，需提供申请人《居民户口簿》以及合法稳定就业、就学、居住的其中一种证明材料。\n未满16周岁公民申请办证，需监护人陪同申请人前往居住地派出所户籍窗口办理，提供申请人《居民户口簿》（如未登记与监护人亲属关系还需提交出生医学证明等其他证明监护关系的材料）；监护人居民身份证、《居民户口簿》以及合法稳定就业、就学、居住的其中一种证明材料。",
+            "title": "公民申领居民身份证（非京籍）",
+            "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/sfz/blzn/202609/t20260923_4878113.html",
+            "version_id": "extracted-e1599c386d004033"
+          }
+        ],
+        "status": "needs_review",
+        "timings": {
+          "generation_seconds": 1.9599996448960155e-05,
+          "retrieval_seconds": 1.1900003300979733e-05,
+          "total_seconds": 2.254877999999735,
+          "understanding_seconds": 2.067009999998845
+        },
+        "topic_results": {
+          "materials": {
+            "source_ids": [
+              "S1"
+            ],
+            "status": "needs_review"
+          }
+        },
+        "unresolved_topics": [
+          "materials"
+        ]
+      },
+      "semantic_review": "pending",
+      "structural_score": {
+        "checks": {
+          "evidence_groups": true,
+          "facts": true,
+          "forbidden_sections": true,
+          "nonempty_claim_evidence": true,
+          "quote_bindings": true,
+          "source_versions": true,
+          "status": true,
+          "unique_source_ids": true,
+          "unresolved_topics": true
+        },
+        "evidence_groups_covered": 1,
+        "evidence_groups_required": 1,
+        "literal_probes": {},
+        "quote_bindings": 1,
+        "semantic_review": "pending",
+        "structural_passed": true,
+        "valid_quote_bindings": 1
+      }
+    }
+  ],
+  "retrieval_policy": "direct_fields",
+  "root_code_unchanged": true,
+  "source_catalog_unchanged": true,
+  "structural_passed": 3,
+  "structural_total": 3
+}

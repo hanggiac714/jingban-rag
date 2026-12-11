@@ -1,0 +1,61 @@
+{
+  "checked_on": "2026-11-04",
+  "sections": [
+    {
+      "section_id": "BJ002:eligibility",
+      "normalized_text_present": true
+    },
+    {
+      "section_id": "BJ002:handling_method",
+      "normalized_text_present": true
+    },
+    {
+      "section_id": "BJ002:endorsement_channels",
+      "normalized_text_present": true
+    },
+    {
+      "section_id": "BJ002:offline_materials",
+      "normalized_text_present": true
+    },
+    {
+      "section_id": "BJ002:channels",
+      "normalized_text_present": true
+    },
+    {
+      "section_id": "BJ002:processing_time",
+      "normalized_text_present": true
+    },
+    {
+      "section_id": "BJ002:validity",
+      "normalized_text_present": true
+    },
+    {
+      "section_id": "BJ002:fees",
+      "normalized_text_present": true
+    },
+    {
+      "section_id": "BJ002:consultation",
+      "normalized_text_present": true
+    },
+    {
+      "section_id": "BJ002:notes",
+      "normalized_text_present": true
+    }
+  ],
+  "archive_observation": [
+    {
+      "alt": "已归档",
+      "height": 0,
+      "parent_display": "none",
+      "width": 0
+    }
+  ],
+  "grants_publication": false,
+  "raw_html_saved": false,
+  "evidence_hashes": {
+    "archive-observation.json": "266c5042f67af6f9e07bd53c6113d5182e326b615887c66180acfb4b2063f639",
+    "materials.jpg": "0849ebbf71eab76c4507bb6962d575ea6d2685d9da9044db93378fa76b1690a1",
+    "official-dom.txt": "833e77712cd94c17434fb7e6f193f07cdcfc1b94ca098601ed4fd258a84c2f05",
+    "official-visible.txt": "7a0e50eb8a99b4e7cfe906daca88b13561211964456e0f5baa3910d2fd810949"
+  }
+}

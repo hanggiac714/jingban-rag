@@ -1,0 +1,46 @@
+{
+  "blocks": [
+    {
+      "block_id": 0,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 2,
+        "tag": "div",
+        "text_run": 0
+      },
+      "text": "办理居民身份证可就近前往本市任意户籍派出所办理。"
+    },
+    {
+      "block_id": 1,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 3,
+        "tag": "div",
+        "text_run": 0
+      },
+      "text": "外省市户籍居民在京首次申领居民身份证的，到居住地户籍派出所办理。换领身份证同样在本市任意户籍派出所可以办理。"
+    },
+    {
+      "block_id": 2,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 4,
+        "tag": "p"
+      },
+      "text": "扫一扫在手机打开当前页"
+    }
+  ],
+  "character_count": 89,
+  "filename": "HD_ID_FAQ.html",
+  "ocr_performed": false,
+  "parser_version": "preview-v3",
+  "preview_id": "f2aca87c8bebd3c31ee894774c2dafe0cbba46747ac979869e49d648a9f34b9d",
+  "risk_findings": [],
+  "source_file": "source.html",
+  "source_sha256": "f4bc819ac725bf4c5b99b76227218f119d056da4550960f17d99ed019243e05c",
+  "source_url": "https://www.bjhd.gov.cn/ztzx/2025/webIdCard/cjwt/202508/t20250826_4784249.shtml",
+  "title": "办理居民身份证是否必须到户籍所在地派出所，还是全市任意一家均可？",
+  "warnings": [
+    "网页解析不执行JavaScript，无法据此确认动态材料或归档标识的实际显示状态"
+  ]
+}

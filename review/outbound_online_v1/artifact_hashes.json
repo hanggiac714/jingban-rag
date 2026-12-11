@@ -1,0 +1,9 @@
+{
+  "candidate_receipt.json": "b72932b2a97eb327bd3a3ae45d3541b80ebaa5f298f318fb57089726663c3328",
+  "fetch_receipt.json": "51d533d1a362a7c2200a4859b6e6fad85679e712a2ed995e510438b861243f6a",
+  "guide_summary.txt": "8268e0b14ad88d707db31f390e9f0f440118c9cd4a82d2327af756c483da0c62",
+  "prepare_candidate.py": "2e540fdbf56cf9795baa000eea04843fffc2ce869ecae6e1b0d5e1bc9d5169b0",
+  "preview_receipt.json": "0c362adc9ae574b06f5bee3d58bff8e8bac7035390d844d5db9d6b11c694de93",
+  "provenance.json": "ed8a3f552a7a0a2f60bd7c30b4036ef7f7667829c2887b0f7b08bd217b21b86d",
+  "核验与候选.md": "063d8ed5e88853e260e7de109fbff50c5a3300f42070db26bc61b4b52e321e85"
+}

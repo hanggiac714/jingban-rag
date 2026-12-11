@@ -1,0 +1,11 @@
+{
+  "evidence_bindings": 29,
+  "exact_evidence_bindings": true,
+  "embedded_data_equal": true,
+  "javascript_syntax_ok": true,
+  "active_pointer_unchanged": true,
+  "release_allowed": false,
+  "browser_interaction_tested": false,
+  "model_called": false,
+  "root_runtime_code_changed": false
+}

@@ -1,0 +1,2774 @@
+{
+  "active_pointer_sha256": "573e0a33c5c6f06c8506f89a2cae84a0618de236ba9dc62b37a545cf84bf835b",
+  "business_documents": 16,
+  "generated_at": "2026-10-30T17:05:59.795578+08:00",
+  "limits": "Authored scenario inventory, not an exhaustive Cartesian product or a success-rate benchmark. Evidence presence and verified applicability are separate.",
+  "overseas_scoped_references": [
+    {
+      "full_material_list_available": false,
+      "scope": "仅供已确认定居国外短期回国的中国公民查询港澳本证时参考；原通知针对在京居住华侨，未确认每位短期回国申请人满足该条件。不构成完整材料清单、年龄专项规则、个人受理资格或签注接入。",
+      "source_id": "BJOVERSEAS2026",
+      "supports_docs": [
+        "HM001",
+        "HM002",
+        "HM003"
+      ]
+    }
+  ],
+  "partial_residence_process_references": [
+    {
+      "channel": "offline",
+      "full_procedure_available": false,
+      "source_id": "RCFLOW2016",
+      "supports_docs": [
+        "BJ001"
+      ]
+    },
+    {
+      "channel": "online",
+      "full_procedure_available": false,
+      "source_id": "RCONLINE2026",
+      "supports_docs": [
+        "BJ001"
+      ]
+    },
+    {
+      "channel": "online",
+      "full_procedure_available": false,
+      "source_id": "RCGENERAL2020",
+      "supports_docs": [
+        "BJ002",
+        "BJ003"
+      ]
+    },
+    {
+      "channel": "online",
+      "full_procedure_available": false,
+      "source_id": "RCENTRY2026",
+      "supports_docs": [
+        "BJ002",
+        "BJ003"
+      ]
+    }
+  ],
+  "priorities": [
+    {
+      "documents": [
+        "BJ001",
+        "BJ002",
+        "BJ003",
+        "HM001",
+        "HM002",
+        "HM003",
+        "ID001",
+        "ID002",
+        "ID003",
+        "ID004",
+        "ID005",
+        "ID006",
+        "ID007",
+        "PP001",
+        "PP002",
+        "PP003"
+      ],
+      "gap": "现行性与归档标识核验",
+      "next_action": "核对原始页面、动态材料、归档显示及实际适用范围，不能因页面可读直接批准。",
+      "priority": "P0"
+    },
+    {
+      "documents": [
+        "BJ001",
+        "BJ002",
+        "BJ003"
+      ],
+      "gap": "居住证完整办理流程未单列",
+      "next_action": "先找官方完整步骤，办理方式和办理渠道不能替代完整流程。",
+      "priority": "P1"
+    },
+    {
+      "documents": [
+        "HM001",
+        "HM002",
+        "HM003"
+      ],
+      "gap": "港澳本证定居国外短期回国人员适用性",
+      "next_action": "单独核对身份和材料依据；通用内地居民材料不能自动算已覆盖该人群。",
+      "priority": "P1"
+    },
+    {
+      "documents": [
+        "ID001",
+        "ID002",
+        "ID003",
+        "ID004",
+        "ID005",
+        "ID006",
+        "ID007"
+      ],
+      "gap": "身份证代理情形专项不足",
+      "next_action": "未列入本轮人群矩阵，不计为已覆盖；先核对可代办情形和证据，再建专项题。",
+      "priority": "P1"
+    },
+    {
+      "documents": [
+        "PP001",
+        "PP002",
+        "PP003",
+        "HM001",
+        "HM002",
+        "HM003"
+      ],
+      "gap": "出入境完整线上流程",
+      "next_action": "已有现场流程和预约/网办条件，仍需完整线上操作步骤。",
+      "priority": "P2"
+    },
+    {
+      "districts": [
+        "东城区",
+        "大兴区",
+        "密云区",
+        "平谷区",
+        "延庆区",
+        "怀柔区",
+        "房山区",
+        "昌平区",
+        "石景山区",
+        "顺义区"
+      ],
+      "gap": "港澳本证区级办公缺口",
+      "next_action": "补独立本证事项来源，不能借用护照地址；优先与材料适用范围一起核对。",
+      "priority": "P2"
+    }
+  ],
+  "production_ready": false,
+  "rows": [
+    {
+      "code_scope": "已有条件路由，待情形核对",
+      "doc_id": "BJ001",
+      "facts": {
+        "proxy": false
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "BJ001:channels"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "BJ001:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "BJ001:materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": false,
+          "conditional_scopes": [],
+          "evidence_ids": []
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "BJ001:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": null,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "本人办理",
+      "title": "居住证申领",
+      "verified_current": false
+    },
+    {
+      "code_scope": "已有条件路由，待情形核对",
+      "doc_id": "BJ001",
+      "facts": {
+        "proxy": true
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "BJ001:channels"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "BJ001:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "BJ001:materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": false,
+          "conditional_scopes": [],
+          "evidence_ids": []
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "BJ001:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": null,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "代办情形",
+      "title": "居住证申领",
+      "verified_current": false
+    },
+    {
+      "code_scope": "已有条件路由，待情形核对",
+      "doc_id": "BJ002",
+      "facts": {
+        "proxy": false
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "BJ002:endorsement_channels",
+            "BJ002:channels"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "BJ002:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "BJ002:offline_materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": false,
+          "conditional_scopes": [],
+          "evidence_ids": []
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "BJ002:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": null,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "本人办理",
+      "title": "居住证签注",
+      "verified_current": false
+    },
+    {
+      "code_scope": "已有条件路由，待情形核对",
+      "doc_id": "BJ002",
+      "facts": {
+        "proxy": true
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "BJ002:endorsement_channels",
+            "BJ002:channels"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "BJ002:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "BJ002:offline_materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": false,
+          "conditional_scopes": [],
+          "evidence_ids": []
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "BJ002:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": null,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "代办情形",
+      "title": "居住证签注",
+      "verified_current": false
+    },
+    {
+      "code_scope": "已有条件路由，待情形核对",
+      "doc_id": "BJ003",
+      "facts": {
+        "proxy": false
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "BJ003:channels"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "BJ003:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "BJ003:materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": false,
+          "conditional_scopes": [],
+          "evidence_ids": []
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "BJ003:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": null,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "本人办理",
+      "title": "居住地址变更",
+      "verified_current": false
+    },
+    {
+      "code_scope": "已有条件路由，待情形核对",
+      "doc_id": "BJ003",
+      "facts": {
+        "proxy": true
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "BJ003:channels"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "BJ003:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "BJ003:materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": false,
+          "conditional_scopes": [],
+          "evidence_ids": []
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "BJ003:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": null,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "代办情形",
+      "title": "居住地址变更",
+      "verified_current": false
+    },
+    {
+      "code_scope": "当前明确保留材料缺口",
+      "doc_id": "BJ003",
+      "facts": {
+        "housing_type": "borrowed"
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "BJ003:channels"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "BJ003:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "BJ003:materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": false,
+          "conditional_scopes": [],
+          "evidence_ids": []
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "BJ003:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": null,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "新址寄住或借住",
+      "title": "居住地址变更",
+      "verified_current": false
+    },
+    {
+      "code_scope": "已有条件路由，待情形核对",
+      "doc_id": "ID001",
+      "facts": {
+        "age_under16": false,
+        "proxy": false
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID001:locations"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID001:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID001:materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID001:procedure"
+          ]
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID001:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": null,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "本人·成年",
+      "title": "公民申领居民身份证（京籍）",
+      "verified_current": false
+    },
+    {
+      "code_scope": "已有条件路由，待情形核对",
+      "doc_id": "ID001",
+      "facts": {
+        "age_under16": true
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID001:locations"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID001:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID001:materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID001:procedure"
+          ]
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID001:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": null,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "未满16周岁",
+      "title": "公民申领居民身份证（京籍）",
+      "verified_current": false
+    },
+    {
+      "code_scope": "已有条件路由，待情形核对",
+      "doc_id": "ID002",
+      "facts": {
+        "age_under16": false,
+        "proxy": false
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID002:locations"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [
+            "北京市首次申领居民身份证工本费，不延伸至寄递等其他服务费用。"
+          ],
+          "evidence_ids": [
+            "IFEE2018:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID002:materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID002:procedure"
+          ]
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID002:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": null,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "本人·成年",
+      "title": "公民申领居民身份证（非京籍）",
+      "verified_current": false
+    },
+    {
+      "code_scope": "已有条件路由，待情形核对",
+      "doc_id": "ID002",
+      "facts": {
+        "age_under16": true
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID002:locations"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [
+            "北京市首次申领居民身份证工本费，不延伸至寄递等其他服务费用。"
+          ],
+          "evidence_ids": [
+            "IFEE2018:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID002:materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID002:procedure"
+          ]
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID002:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": null,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "未满16周岁",
+      "title": "公民申领居民身份证（非京籍）",
+      "verified_current": false
+    },
+    {
+      "code_scope": "已有条件路由，待情形核对",
+      "doc_id": "ID003",
+      "facts": {
+        "age_under16": false,
+        "proxy": false
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID003:locations"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID003:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID003:materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID003:procedure"
+          ]
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID003:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": null,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "本人·成年",
+      "title": "公民换领居民身份证（京籍）",
+      "verified_current": false
+    },
+    {
+      "code_scope": "已有条件路由，待情形核对",
+      "doc_id": "ID003",
+      "facts": {
+        "age_under16": true
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID003:locations"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID003:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID003:materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID003:procedure"
+          ]
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID003:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": null,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "未满16周岁",
+      "title": "公民换领居民身份证（京籍）",
+      "verified_current": false
+    },
+    {
+      "code_scope": "已有条件路由，待情形核对",
+      "doc_id": "ID004",
+      "facts": {
+        "age_under16": false,
+        "proxy": false
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID004:locations"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID004:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID004:materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID004:procedure"
+          ]
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [
+            "全市专题的异地补领、换领提示；20日内从原籍审核签发通过后计，不自行换算工作日。"
+          ],
+          "evidence_ids": [
+            "ID004:processing_time",
+            "IHUBTIME:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": null,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "本人·成年",
+      "title": "公民换领居民身份证（非京籍）",
+      "verified_current": false
+    },
+    {
+      "code_scope": "已有条件路由，待情形核对",
+      "doc_id": "ID004",
+      "facts": {
+        "age_under16": true
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID004:locations"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID004:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID004:materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID004:procedure"
+          ]
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [
+            "全市专题的异地补领、换领提示；20日内从原籍审核签发通过后计，不自行换算工作日。"
+          ],
+          "evidence_ids": [
+            "ID004:processing_time",
+            "IHUBTIME:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": null,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "未满16周岁",
+      "title": "公民换领居民身份证（非京籍）",
+      "verified_current": false
+    },
+    {
+      "code_scope": "已有条件路由，待情形核对",
+      "doc_id": "ID005",
+      "facts": {
+        "age_under16": false,
+        "proxy": false
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID005:locations"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID005:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID005:materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID005:procedure"
+          ]
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID005:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": null,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "本人·成年",
+      "title": "公民补领居民身份证（京籍）",
+      "verified_current": false
+    },
+    {
+      "code_scope": "已有条件路由，待情形核对",
+      "doc_id": "ID005",
+      "facts": {
+        "age_under16": true
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID005:locations"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID005:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID005:materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID005:procedure"
+          ]
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID005:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": null,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "未满16周岁",
+      "title": "公民补领居民身份证（京籍）",
+      "verified_current": false
+    },
+    {
+      "code_scope": "已有条件路由，待情形核对",
+      "doc_id": "ID006",
+      "facts": {
+        "age_under16": false,
+        "proxy": false
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID006:locations"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID006:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID006:materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID006:procedure"
+          ]
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [
+            "全市专题的异地补领、换领提示；20日内从原籍审核签发通过后计，不自行换算工作日。"
+          ],
+          "evidence_ids": [
+            "ID006:processing_time",
+            "IHUBTIME:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": null,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "本人·成年",
+      "title": "公民补领居民身份证（非京籍）",
+      "verified_current": false
+    },
+    {
+      "code_scope": "已有条件路由，待情形核对",
+      "doc_id": "ID006",
+      "facts": {
+        "age_under16": true
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID006:locations"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID006:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID006:materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID006:procedure"
+          ]
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [
+            "全市专题的异地补领、换领提示；20日内从原籍审核签发通过后计，不自行换算工作日。"
+          ],
+          "evidence_ids": [
+            "ID006:processing_time",
+            "IHUBTIME:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": null,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "未满16周岁",
+      "title": "公民补领居民身份证（非京籍）",
+      "verified_current": false
+    },
+    {
+      "code_scope": "已有条件路由，待情形核对",
+      "doc_id": "ID007",
+      "facts": {
+        "age_under16": false,
+        "proxy": false
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID007:locations"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID007:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID007:materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID007:procedure"
+          ]
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID007:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": null,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "本人·成年",
+      "title": "公民申领临时身份证（京籍）",
+      "verified_current": false
+    },
+    {
+      "code_scope": "已有条件路由，待情形核对",
+      "doc_id": "ID007",
+      "facts": {
+        "age_under16": true
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID007:locations"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID007:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID007:materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID007:procedure"
+          ]
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "ID007:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": null,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "未满16周岁",
+      "title": "公民申领临时身份证（京籍）",
+      "verified_current": false
+    },
+    {
+      "code_scope": "既有路由与生成；本轮未做此人群专项评测",
+      "doc_id": "PP001",
+      "facts": {
+        "age_under16": false,
+        "applicant_group": "ordinary"
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "OUTBOUND:channels"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "PP001:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "PP001:materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [
+            "仅解释全国现场基本流程；不作为北京具体窗口预约、缴费及线上换补发操作指引，不确认资料现行效力。"
+          ],
+          "evidence_ids": [
+            "NPFLOW2019:procedure"
+          ]
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "PP001:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": false,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "普通居民·成年",
+      "title": "护照首次申领办理材料",
+      "verified_current": false
+    },
+    {
+      "code_scope": "既有路由与生成；本轮未做此人群专项评测",
+      "doc_id": "PP001",
+      "facts": {
+        "age_under16": true,
+        "applicant_group": "ordinary"
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "OUTBOUND:channels"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "PP001:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "PP001:materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [
+            "仅解释全国现场基本流程；不作为北京具体窗口预约、缴费及线上换补发操作指引，不确认资料现行效力。"
+          ],
+          "evidence_ids": [
+            "NPFLOW2019:procedure"
+          ]
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "PP001:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": false,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "普通居民·未满16周岁",
+      "title": "护照首次申领办理材料",
+      "verified_current": false
+    },
+    {
+      "code_scope": "既有路由与生成；本轮未做此人群专项评测",
+      "doc_id": "PP001",
+      "facts": {
+        "age_under16": false,
+        "applicant_group": "military"
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "OUTBOUND:channels"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "PP001:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "PP001:materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [
+            "仅解释全国现场基本流程；不作为北京具体窗口预约、缴费及线上换补发操作指引，不确认资料现行效力。"
+          ],
+          "evidence_ids": [
+            "NPFLOW2019:procedure"
+          ]
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "PP001:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": false,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "现役军人",
+      "title": "护照首次申领办理材料",
+      "verified_current": false
+    },
+    {
+      "code_scope": "既有路由与生成；本轮未做此人群专项评测",
+      "doc_id": "PP001",
+      "facts": {
+        "age_under16": false,
+        "applicant_group": "registered_staff"
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "OUTBOUND:channels"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "PP001:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "PP001:materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [
+            "仅解释全国现场基本流程；不作为北京具体窗口预约、缴费及线上换补发操作指引，不确认资料现行效力。"
+          ],
+          "evidence_ids": [
+            "NPFLOW2019:procedure"
+          ]
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "PP001:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": false,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "登记备案人员",
+      "title": "护照首次申领办理材料",
+      "verified_current": false
+    },
+    {
+      "code_scope": "既有路由与生成；本轮未做此人群专项评测",
+      "doc_id": "PP001",
+      "facts": {
+        "age_under16": false,
+        "applicant_group": "overseas_settled"
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "OUTBOUND:channels"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "PP001:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "PP001:materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [
+            "仅解释全国现场基本流程；不作为北京具体窗口预约、缴费及线上换补发操作指引，不确认资料现行效力。"
+          ],
+          "evidence_ids": [
+            "NPFLOW2019:procedure"
+          ]
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "PP001:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": false,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "定居国外短期回国",
+      "title": "护照首次申领办理材料",
+      "verified_current": false
+    },
+    {
+      "code_scope": "既有路由与生成；本轮未做此人群专项评测",
+      "doc_id": "PP002",
+      "facts": {
+        "age_under16": false,
+        "applicant_group": "ordinary"
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "OUTBOUND:channels"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "PP002:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "PP002:materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [
+            "仅解释全国现场基本流程；不作为北京具体窗口预约、缴费及线上换补发操作指引，不确认资料现行效力。"
+          ],
+          "evidence_ids": [
+            "NPFLOW2019:procedure"
+          ]
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "PP002:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": false,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "普通居民·成年",
+      "title": "护照换发办理材料",
+      "verified_current": false
+    },
+    {
+      "code_scope": "既有路由与生成；本轮未做此人群专项评测",
+      "doc_id": "PP002",
+      "facts": {
+        "age_under16": true,
+        "applicant_group": "ordinary"
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "OUTBOUND:channels"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "PP002:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "PP002:materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [
+            "仅解释全国现场基本流程；不作为北京具体窗口预约、缴费及线上换补发操作指引，不确认资料现行效力。"
+          ],
+          "evidence_ids": [
+            "NPFLOW2019:procedure"
+          ]
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "PP002:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": false,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "普通居民·未满16周岁",
+      "title": "护照换发办理材料",
+      "verified_current": false
+    },
+    {
+      "code_scope": "既有路由与生成；本轮未做此人群专项评测",
+      "doc_id": "PP002",
+      "facts": {
+        "age_under16": false,
+        "applicant_group": "military"
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "OUTBOUND:channels"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "PP002:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "PP002:materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [
+            "仅解释全国现场基本流程；不作为北京具体窗口预约、缴费及线上换补发操作指引，不确认资料现行效力。"
+          ],
+          "evidence_ids": [
+            "NPFLOW2019:procedure"
+          ]
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "PP002:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": false,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "现役军人",
+      "title": "护照换发办理材料",
+      "verified_current": false
+    },
+    {
+      "code_scope": "既有路由与生成；本轮未做此人群专项评测",
+      "doc_id": "PP002",
+      "facts": {
+        "age_under16": false,
+        "applicant_group": "registered_staff"
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "OUTBOUND:channels"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "PP002:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "PP002:materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [
+            "仅解释全国现场基本流程；不作为北京具体窗口预约、缴费及线上换补发操作指引，不确认资料现行效力。"
+          ],
+          "evidence_ids": [
+            "NPFLOW2019:procedure"
+          ]
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "PP002:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": false,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "登记备案人员",
+      "title": "护照换发办理材料",
+      "verified_current": false
+    },
+    {
+      "code_scope": "既有路由与生成；本轮未做此人群专项评测",
+      "doc_id": "PP002",
+      "facts": {
+        "age_under16": false,
+        "applicant_group": "overseas_settled"
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "OUTBOUND:channels"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "PP002:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "PP002:materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [
+            "仅解释全国现场基本流程；不作为北京具体窗口预约、缴费及线上换补发操作指引，不确认资料现行效力。"
+          ],
+          "evidence_ids": [
+            "NPFLOW2019:procedure"
+          ]
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "PP002:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": false,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "定居国外短期回国",
+      "title": "护照换发办理材料",
+      "verified_current": false
+    },
+    {
+      "code_scope": "既有路由与生成；本轮未做此人群专项评测",
+      "doc_id": "PP003",
+      "facts": {
+        "age_under16": false,
+        "applicant_group": "ordinary"
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "OUTBOUND:channels"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "PP003:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "PP003:materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [
+            "仅解释全国现场基本流程；不作为北京具体窗口预约、缴费及线上换补发操作指引，不确认资料现行效力。"
+          ],
+          "evidence_ids": [
+            "NPFLOW2019:procedure"
+          ]
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "PP003:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": false,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "普通居民·成年",
+      "title": "护照补领办理材料",
+      "verified_current": false
+    },
+    {
+      "code_scope": "既有路由与生成；本轮未做此人群专项评测",
+      "doc_id": "PP003",
+      "facts": {
+        "age_under16": true,
+        "applicant_group": "ordinary"
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "OUTBOUND:channels"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "PP003:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "PP003:materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [
+            "仅解释全国现场基本流程；不作为北京具体窗口预约、缴费及线上换补发操作指引，不确认资料现行效力。"
+          ],
+          "evidence_ids": [
+            "NPFLOW2019:procedure"
+          ]
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "PP003:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": false,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "普通居民·未满16周岁",
+      "title": "护照补领办理材料",
+      "verified_current": false
+    },
+    {
+      "code_scope": "既有路由与生成；本轮未做此人群专项评测",
+      "doc_id": "PP003",
+      "facts": {
+        "age_under16": false,
+        "applicant_group": "military"
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "OUTBOUND:channels"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "PP003:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "PP003:materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [
+            "仅解释全国现场基本流程；不作为北京具体窗口预约、缴费及线上换补发操作指引，不确认资料现行效力。"
+          ],
+          "evidence_ids": [
+            "NPFLOW2019:procedure"
+          ]
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "PP003:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": false,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "现役军人",
+      "title": "护照补领办理材料",
+      "verified_current": false
+    },
+    {
+      "code_scope": "既有路由与生成；本轮未做此人群专项评测",
+      "doc_id": "PP003",
+      "facts": {
+        "age_under16": false,
+        "applicant_group": "registered_staff"
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "OUTBOUND:channels"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "PP003:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "PP003:materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [
+            "仅解释全国现场基本流程；不作为北京具体窗口预约、缴费及线上换补发操作指引，不确认资料现行效力。"
+          ],
+          "evidence_ids": [
+            "NPFLOW2019:procedure"
+          ]
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "PP003:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": false,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "登记备案人员",
+      "title": "护照补领办理材料",
+      "verified_current": false
+    },
+    {
+      "code_scope": "既有路由与生成；本轮未做此人群专项评测",
+      "doc_id": "PP003",
+      "facts": {
+        "age_under16": false,
+        "applicant_group": "overseas_settled"
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "OUTBOUND:channels"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "PP003:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "PP003:materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [
+            "仅解释全国现场基本流程；不作为北京具体窗口预约、缴费及线上换补发操作指引，不确认资料现行效力。"
+          ],
+          "evidence_ids": [
+            "NPFLOW2019:procedure"
+          ]
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "PP003:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": false,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "定居国外短期回国",
+      "title": "护照补领办理材料",
+      "verified_current": false
+    },
+    {
+      "code_scope": "材料按条件筛选原文；其他字段分别处理",
+      "doc_id": "HM001",
+      "facts": {
+        "age_under16": false,
+        "applicant_group": "ordinary"
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "OUTBOUND:channels"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "HM001:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "HM001:materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [
+            "仅取通行证本证现场基本流程与未成年人陪同条款；不引入签注代办例外或签注业务，不作为北京具体窗口和线上办理步骤。"
+          ],
+          "evidence_ids": [
+            "NHFLOW2023:procedure"
+          ]
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "HM001:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": false,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "普通居民·成年",
+      "title": "往来港澳通行证首次申领办理材料",
+      "verified_current": false
+    },
+    {
+      "code_scope": "材料按条件筛选原文；其他字段分别处理",
+      "doc_id": "HM001",
+      "facts": {
+        "age_under16": true,
+        "applicant_group": "ordinary"
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "OUTBOUND:channels"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "HM001:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [
+            "仅在确认申请人未满16周岁时补充全国本证陪同、监护材料及复印件要求；陪同不等于代办。保留北京指南2019年后在京提交过监护凭证的条件性免交说明，不推定个人满足免交条件，不扩展签注、窗口资格或所有材料的免交。"
+          ],
+          "evidence_ids": [
+            "HM001:materials",
+            "NHMINOR2023:materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [
+            "仅取通行证本证现场基本流程与未成年人陪同条款；不引入签注代办例外或签注业务，不作为北京具体窗口和线上办理步骤。"
+          ],
+          "evidence_ids": [
+            "NHFLOW2023:procedure"
+          ]
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "HM001:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": false,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "普通居民·未满16周岁",
+      "title": "往来港澳通行证首次申领办理材料",
+      "verified_current": false
+    },
+    {
+      "code_scope": "材料按条件筛选原文；其他字段分别处理",
+      "doc_id": "HM001",
+      "facts": {
+        "age_under16": false,
+        "applicant_group": "military"
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "OUTBOUND:channels"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "HM001:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [
+            "仅在已确认申请人为现役军人时补充单位按人事管理权限审批出具同意办理出入境证件函的条款；原文另有未实行按需申领地区的条件，不推定个人符合该条件。不扩展签注、网办资格、派出所受理权限或境外回国手续。"
+          ],
+          "evidence_ids": [
+            "HM001:materials",
+            "NHMIL2023:materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [
+            "仅取通行证本证现场基本流程与未成年人陪同条款；不引入签注代办例外或签注业务，不作为北京具体窗口和线上办理步骤。"
+          ],
+          "evidence_ids": [
+            "NHFLOW2023:procedure"
+          ]
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "HM001:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": false,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "现役军人",
+      "title": "往来港澳通行证首次申领办理材料",
+      "verified_current": false
+    },
+    {
+      "code_scope": "材料按条件筛选原文；其他字段分别处理",
+      "doc_id": "HM001",
+      "facts": {
+        "age_under16": false,
+        "applicant_group": "registered_staff"
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "OUTBOUND:channels"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "HM001:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [
+            "仅在已确认申请人为登记备案的国家工作人员时补充单位按人事管理权限审批出具同意办理出入境证件函的条款；原文另有未实行按需申领地区的条件，不推定个人符合该条件。不扩展签注、网办资格、派出所受理权限或境外回国手续。"
+          ],
+          "evidence_ids": [
+            "HM001:materials",
+            "NHSTAFF2023:materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [
+            "仅取通行证本证现场基本流程与未成年人陪同条款；不引入签注代办例外或签注业务，不作为北京具体窗口和线上办理步骤。"
+          ],
+          "evidence_ids": [
+            "NHFLOW2023:procedure"
+          ]
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "HM001:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": false,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "登记备案人员",
+      "title": "往来港澳通行证首次申领办理材料",
+      "verified_current": false
+    },
+    {
+      "code_scope": "已加限定专项参考；完整材料与个人适用性待核对",
+      "doc_id": "HM001",
+      "facts": {
+        "age_under16": false,
+        "applicant_group": "overseas_settled"
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "OUTBOUND:channels"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "HM001:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "HM001:materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [
+            "仅取通行证本证现场基本流程与未成年人陪同条款；不引入签注代办例外或签注业务，不作为北京具体窗口和线上办理步骤。"
+          ],
+          "evidence_ids": [
+            "NHFLOW2023:procedure"
+          ]
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "HM001:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": false,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "定居国外短期回国",
+      "title": "往来港澳通行证首次申领办理材料",
+      "verified_current": false
+    },
+    {
+      "code_scope": "材料按条件筛选原文；其他字段分别处理",
+      "doc_id": "HM002",
+      "facts": {
+        "age_under16": false,
+        "applicant_group": "ordinary"
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "OUTBOUND:channels"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "HM002:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "HM002:materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [
+            "仅取通行证本证现场基本流程与未成年人陪同条款；不引入签注代办例外或签注业务，不作为北京具体窗口和线上办理步骤。"
+          ],
+          "evidence_ids": [
+            "NHFLOW2023:procedure"
+          ]
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "HM002:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": false,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "普通居民·成年",
+      "title": "往来港澳通行证换发办理材料",
+      "verified_current": false
+    },
+    {
+      "code_scope": "材料按条件筛选原文；其他字段分别处理",
+      "doc_id": "HM002",
+      "facts": {
+        "age_under16": true,
+        "applicant_group": "ordinary"
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "OUTBOUND:channels"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "HM002:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [
+            "仅在确认申请人未满16周岁时补充全国本证陪同、监护材料及复印件要求；陪同不等于代办。保留北京指南2019年后在京提交过监护凭证的条件性免交说明，不推定个人满足免交条件，不扩展签注、窗口资格或所有材料的免交。"
+          ],
+          "evidence_ids": [
+            "HM002:materials",
+            "NHMINOR2023:materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [
+            "仅取通行证本证现场基本流程与未成年人陪同条款；不引入签注代办例外或签注业务，不作为北京具体窗口和线上办理步骤。"
+          ],
+          "evidence_ids": [
+            "NHFLOW2023:procedure"
+          ]
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "HM002:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": false,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "普通居民·未满16周岁",
+      "title": "往来港澳通行证换发办理材料",
+      "verified_current": false
+    },
+    {
+      "code_scope": "材料按条件筛选原文；其他字段分别处理",
+      "doc_id": "HM002",
+      "facts": {
+        "age_under16": false,
+        "applicant_group": "military"
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "OUTBOUND:channels"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "HM002:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [
+            "仅在已确认申请人为现役军人时补充单位按人事管理权限审批出具同意办理出入境证件函的条款；原文另有未实行按需申领地区的条件，不推定个人符合该条件。不扩展签注、网办资格、派出所受理权限或境外回国手续。"
+          ],
+          "evidence_ids": [
+            "HM002:materials",
+            "NHMIL2023:materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [
+            "仅取通行证本证现场基本流程与未成年人陪同条款；不引入签注代办例外或签注业务，不作为北京具体窗口和线上办理步骤。"
+          ],
+          "evidence_ids": [
+            "NHFLOW2023:procedure"
+          ]
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "HM002:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": false,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "现役军人",
+      "title": "往来港澳通行证换发办理材料",
+      "verified_current": false
+    },
+    {
+      "code_scope": "材料按条件筛选原文；其他字段分别处理",
+      "doc_id": "HM002",
+      "facts": {
+        "age_under16": false,
+        "applicant_group": "registered_staff"
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "OUTBOUND:channels"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "HM002:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [
+            "仅在已确认申请人为登记备案的国家工作人员时补充单位按人事管理权限审批出具同意办理出入境证件函的条款；原文另有未实行按需申领地区的条件，不推定个人符合该条件。不扩展签注、网办资格、派出所受理权限或境外回国手续。"
+          ],
+          "evidence_ids": [
+            "HM002:materials",
+            "NHSTAFF2023:materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [
+            "仅取通行证本证现场基本流程与未成年人陪同条款；不引入签注代办例外或签注业务，不作为北京具体窗口和线上办理步骤。"
+          ],
+          "evidence_ids": [
+            "NHFLOW2023:procedure"
+          ]
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "HM002:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": false,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "登记备案人员",
+      "title": "往来港澳通行证换发办理材料",
+      "verified_current": false
+    },
+    {
+      "code_scope": "已加限定专项参考；完整材料与个人适用性待核对",
+      "doc_id": "HM002",
+      "facts": {
+        "age_under16": false,
+        "applicant_group": "overseas_settled"
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "OUTBOUND:channels"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "HM002:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "HM002:materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [
+            "仅取通行证本证现场基本流程与未成年人陪同条款；不引入签注代办例外或签注业务，不作为北京具体窗口和线上办理步骤。"
+          ],
+          "evidence_ids": [
+            "NHFLOW2023:procedure"
+          ]
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "HM002:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": false,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "定居国外短期回国",
+      "title": "往来港澳通行证换发办理材料",
+      "verified_current": false
+    },
+    {
+      "code_scope": "材料按条件筛选原文；其他字段分别处理",
+      "doc_id": "HM003",
+      "facts": {
+        "age_under16": false,
+        "applicant_group": "ordinary"
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "OUTBOUND:channels"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "HM003:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "HM003:materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [
+            "仅取通行证本证现场基本流程与未成年人陪同条款；不引入签注代办例外或签注业务，不作为北京具体窗口和线上办理步骤。"
+          ],
+          "evidence_ids": [
+            "NHFLOW2023:procedure"
+          ]
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "HM003:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": false,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "普通居民·成年",
+      "title": "往来港澳通行证补发办理材料",
+      "verified_current": false
+    },
+    {
+      "code_scope": "材料按条件筛选原文；其他字段分别处理",
+      "doc_id": "HM003",
+      "facts": {
+        "age_under16": true,
+        "applicant_group": "ordinary"
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "OUTBOUND:channels"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "HM003:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [
+            "仅在确认申请人未满16周岁时补充全国本证陪同、监护材料及复印件要求；陪同不等于代办。保留北京指南2019年后在京提交过监护凭证的条件性免交说明，不推定个人满足免交条件，不扩展签注、窗口资格或所有材料的免交。"
+          ],
+          "evidence_ids": [
+            "HM003:materials",
+            "NHMINOR2023:materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [
+            "仅取通行证本证现场基本流程与未成年人陪同条款；不引入签注代办例外或签注业务，不作为北京具体窗口和线上办理步骤。"
+          ],
+          "evidence_ids": [
+            "NHFLOW2023:procedure"
+          ]
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "HM003:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": false,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "普通居民·未满16周岁",
+      "title": "往来港澳通行证补发办理材料",
+      "verified_current": false
+    },
+    {
+      "code_scope": "材料按条件筛选原文；其他字段分别处理",
+      "doc_id": "HM003",
+      "facts": {
+        "age_under16": false,
+        "applicant_group": "military"
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "OUTBOUND:channels"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "HM003:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [
+            "仅在已确认申请人为现役军人时补充单位按人事管理权限审批出具同意办理出入境证件函的条款；原文另有未实行按需申领地区的条件，不推定个人符合该条件。不扩展签注、网办资格、派出所受理权限或境外回国手续。"
+          ],
+          "evidence_ids": [
+            "HM003:materials",
+            "NHMIL2023:materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [
+            "仅取通行证本证现场基本流程与未成年人陪同条款；不引入签注代办例外或签注业务，不作为北京具体窗口和线上办理步骤。"
+          ],
+          "evidence_ids": [
+            "NHFLOW2023:procedure"
+          ]
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "HM003:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": false,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "现役军人",
+      "title": "往来港澳通行证补发办理材料",
+      "verified_current": false
+    },
+    {
+      "code_scope": "材料按条件筛选原文；其他字段分别处理",
+      "doc_id": "HM003",
+      "facts": {
+        "age_under16": false,
+        "applicant_group": "registered_staff"
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "OUTBOUND:channels"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "HM003:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [
+            "仅在已确认申请人为登记备案的国家工作人员时补充单位按人事管理权限审批出具同意办理出入境证件函的条款；原文另有未实行按需申领地区的条件，不推定个人符合该条件。不扩展签注、网办资格、派出所受理权限或境外回国手续。"
+          ],
+          "evidence_ids": [
+            "HM003:materials",
+            "NHSTAFF2023:materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [
+            "仅取通行证本证现场基本流程与未成年人陪同条款；不引入签注代办例外或签注业务，不作为北京具体窗口和线上办理步骤。"
+          ],
+          "evidence_ids": [
+            "NHFLOW2023:procedure"
+          ]
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "HM003:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": false,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "登记备案人员",
+      "title": "往来港澳通行证补发办理材料",
+      "verified_current": false
+    },
+    {
+      "code_scope": "已加限定专项参考；完整材料与个人适用性待核对",
+      "doc_id": "HM003",
+      "facts": {
+        "age_under16": false,
+        "applicant_group": "overseas_settled"
+      },
+      "fields": {
+        "channels": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "OUTBOUND:channels"
+          ]
+        },
+        "fees": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "HM003:fees"
+          ]
+        },
+        "materials": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "HM003:materials"
+          ]
+        },
+        "procedure": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [
+            "仅取通行证本证现场基本流程与未成年人陪同条款；不引入签注代办例外或签注业务，不作为北京具体窗口和线上办理步骤。"
+          ],
+          "evidence_ids": [
+            "NHFLOW2023:procedure"
+          ]
+        },
+        "processing_time": {
+          "chapter_or_scoped_excerpt_present": true,
+          "conditional_scopes": [],
+          "evidence_ids": [
+            "HM003:processing_time"
+          ]
+        }
+      },
+      "full_online_procedure_available": false,
+      "note": "章节或限定摘录存在，不代表已覆盖该情形的全部条件、现行性或个人受理资格。",
+      "profile": "定居国外短期回国",
+      "title": "往来港澳通行证补发办理材料",
+      "verified_current": false
+    }
+  ],
+  "scenario_rows": 51
+}

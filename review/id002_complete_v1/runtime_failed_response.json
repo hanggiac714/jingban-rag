@@ -1,0 +1,161 @@
+{
+  "answer": "根据目前收录的待核验指南：\n- 首次申领居民身份证免收工本费。 [1]",
+  "confirmed_conditions": {
+    "city": "北京市",
+    "hukou": "non_beijing",
+    "matter": "initial"
+  },
+  "data_mode": "draft",
+  "evidence_items": [
+    {
+      "evidence": [
+        {
+          "passage_id": "P1",
+          "quote": "不收费。",
+          "source_id": "S1"
+        }
+      ],
+      "text": "首次申领居民身份证免收工本费。"
+    }
+  ],
+  "request_id": "769a0bb8-166a-4426-9537-e7bd1686e2e6",
+  "retrieval_policy": "hybrid",
+  "session_id": "7dbd1f5b-edb3-562d-9edc-b709c1490c03",
+  "sources": [
+    {
+      "citation_number": 1,
+      "doc_id": "BJ001",
+      "evidence_lines": [
+        102
+      ],
+      "heading": "费用是多少？",
+      "page_date": "2025-11-04",
+      "review_state": "draft",
+      "section_id": "BJ001:fees",
+      "section_kind": "fees",
+      "snapshot_path": "evidence/BJ001.txt",
+      "source_id": "S1",
+      "text": "不收费。",
+      "title": "居住证申领",
+      "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/blzn/201806/t20180622_1857738.html",
+      "version_id": "extracted-bb8b920e1c8eb47f"
+    }
+  ],
+  "status": "answer",
+  "telemetry": {
+    "counts_complete": true,
+    "dropped_events": 0,
+    "events": [
+      {
+        "completion_tokens": 60,
+        "model": "qwen-plus",
+        "outcome": "ok",
+        "prompt_tokens": 1761,
+        "repair": false,
+        "seconds": 2.8205373999953736,
+        "stage": "model",
+        "task": "extraction",
+        "total_tokens": 1821,
+        "usage_available": true
+      },
+      {
+        "cached": false,
+        "outcome": "ok",
+        "seconds": 33.131218100003025,
+        "stage": "embedding_model_load"
+      },
+      {
+        "outcome": "ok",
+        "seconds": 2.2930308999930276,
+        "stage": "query_encoding"
+      },
+      {
+        "count": 6,
+        "doc_id": "BJ001",
+        "outcome": "ok",
+        "seconds": 0.4649704000039492,
+        "stage": "hybrid_search"
+      },
+      {
+        "doc_id": "BJ001",
+        "kinds": [
+          "fees"
+        ],
+        "outcome": "ok",
+        "policy": "hybrid",
+        "seconds": 35.890308200003346,
+        "stage": "retrieval"
+      },
+      {
+        "outcome": "ok",
+        "registry": "identity",
+        "seconds": 0.03763829999661539,
+        "stage": "registry_read"
+      },
+      {
+        "completion_tokens": 35,
+        "model": "qwen-plus",
+        "outcome": "ok",
+        "prompt_tokens": 1030,
+        "repair": false,
+        "seconds": 1.3421634000042104,
+        "stage": "model",
+        "task": "generation",
+        "total_tokens": 1065,
+        "usage_available": true
+      },
+      {
+        "clarification_field": null,
+        "outcome": "ok",
+        "seconds": 0.0,
+        "stage": "decision",
+        "status": "answer"
+      },
+      {
+        "outcome": "ok",
+        "seconds": 40.104183899995405,
+        "stage": "dialogue"
+      }
+    ],
+    "known_token_totals": {
+      "completion_tokens": 95,
+      "prompt_tokens": 2791,
+      "total_tokens": 2886
+    },
+    "model_calls": 2,
+    "model_calls_by_task": {
+      "extraction": 1,
+      "generation": 1
+    },
+    "observed_seconds": 40.10426220000227,
+    "paths_attempted": [
+      "hybrid"
+    ],
+    "repair_calls": 0,
+    "request_id": "769a0bb8-166a-4426-9537-e7bd1686e2e6",
+    "schema_version": 1,
+    "scope": "dialogue_before_commit",
+    "stage_seconds": {
+      "decision": 0.0,
+      "dialogue": 40.104183899995405,
+      "embedding_model_load": 33.131218100003025,
+      "hybrid_search": 0.4649704000039492,
+      "model": 4.162700799999584,
+      "query_encoding": 2.2930308999930276,
+      "registry_read": 0.03763829999661539,
+      "retrieval": 35.890308200003346
+    },
+    "stage_seconds_are_additive": false,
+    "started_at_utc": "2026-10-29T14:47:59.506976+00:00",
+    "token_totals_complete": true,
+    "usage_incomplete_calls": 0,
+    "usage_missing_calls": 0
+  },
+  "timings": {
+    "generation_seconds": 1.3436430000001565,
+    "retrieval_seconds": 35.928165700002864,
+    "total_seconds": 40.10413900000276,
+    "understanding_seconds": 2.831497400002263
+  },
+  "turn_id": "769a0bb8-166a-4426-9537-e7bd1686e2e6"
+}

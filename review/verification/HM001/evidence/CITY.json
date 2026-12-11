@@ -1,0 +1,23 @@
+{
+  "acquisition_method": "web_tool_selected_text_excerpts",
+  "checked_on": "2026-10-29",
+  "complete_page": false,
+  "excerpts": [
+    {
+      "partial_line": true,
+      "quote": "因证件过期再次申请",
+      "source_line": 30
+    },
+    {
+      "partial_line": true,
+      "quote": "已归档",
+      "source_line": 67
+    }
+  ],
+  "live_dynamic_expansion_verified": false,
+  "observation": "专题仍有过期重新申领分支及归档图像文字；正文可提取不证明实际归档显示或当前适用性。",
+  "raw_html_available": false,
+  "source_id": "CITY",
+  "title": "北京港澳本证首次申领专题指南",
+  "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/ga/blzn/201905/t20190522_1845653.html"
+}

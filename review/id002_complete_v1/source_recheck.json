@@ -1,0 +1,20 @@
+{
+  "archive_visibility_verified": false,
+  "checked_on": "2026-10-29",
+  "directory_still_lists_guide": true,
+  "fee_page_validity_label_observed": "是",
+  "grants_approval": false,
+  "guide_text_lines_checked": [
+    13,
+    17,
+    19,
+    22,
+    26,
+    30,
+    32
+  ],
+  "guide_text_matches_existing_snapshot": true,
+  "guide_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/sfz/blzn/202609/t20260923_4878113.html",
+  "method": "web_tool_text_read_and_manual_comparison",
+  "raw_html_available": false
+}

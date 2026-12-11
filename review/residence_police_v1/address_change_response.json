@@ -1,0 +1,145 @@
+{
+  "http_status": 200,
+  "response": {
+    "answer": "根据目前收录的待核验指南：\n- 2026年官方转载的北京警方信息明确将电子居住证地址变更列入符合条件时可网办的业务。共同入口与提交步骤参考：微信搜索“北京警务”小程序并登录；依次选择“办事”“户政”；在业务列表选择拟办理的业务类型；录入个人资料并上传资料照片；提交后等待系统审核。这仅是共同入口和提交环节，尚未收录该事项完整现行逐屏流程、分情形材料、补正和领取安排，不据此判断个人资格或承诺办理日期。原文后续“下载打印”针对户籍类证明，不能套用为居住证的领取方法。 [1]",
+    "status": "needs_review",
+    "sources": [
+      {
+        "url": "https://www.bjwmb.gov.cn/wmdt/sjsq/10124339.html",
+        "text": "目前，本市户籍居民丢失补领、损坏换领身份证，申请领取临时身份证，八类高频户籍证明；非本市户籍居民电子居住证申领、签注、地址变更等30项业务，均可在符合条件的情况下全程在网上办理。\n●打开微信，搜索“北京警务”小程序并完成登录；\n●登录后依次选择“办事”、“户政”；\n●在业务列表里面选择要办理的业务类型；\n●录入个人资料并上传资料照片；\n●提交申请后耐心等待系统审核；",
+        "scope": "仅居住证签注、地址变更的北京警务共同入口、填报上传及提交审核参考；不是完整现行逐屏流程，不确认个人资格、材料清单或领取时限。原文下载打印结果仅指户籍类证明，不适用于居住证。",
+        "title": "北京警务居住证签注、地址变更共同入口与提交参考",
+        "doc_id": "RCENTRY2026",
+        "heading": "仅居住证签注、地址变更的北京警务共同入口、填报上传及提交审核参考；不是完整现行逐屏流程，不确认个人资格、材料清单或领取时限。原文下载打印结果仅指户籍类证明，不适用于居住证。",
+        "page_date": "2026-04-15",
+        "source_id": "RCENTRY2026",
+        "checked_on": "2026-10-30",
+        "section_id": "RCENTRY2026:procedure",
+        "version_id": "68f5bd5a505e14db77629bfcb6423270b7ae1b62ea4815e2a6174c6f35c441e5",
+        "review_state": "procedure_reference",
+        "section_kind": "procedure",
+        "snapshot_path": "review/residence_flow/evidence/POLICE2026.txt",
+        "evidence_lines": [
+          106,
+          112,
+          114,
+          115,
+          117,
+          119
+        ],
+        "citation_number": 1,
+        "production_ready": false
+      }
+    ],
+    "timings": {
+      "total_seconds": 2.062097854000058,
+      "retrieval_seconds": 1.4680999811389484e-05,
+      "generation_seconds": 2.130699976987671e-05,
+      "understanding_seconds": 1.8678960130000632
+    },
+    "turn_id": "dbd9e5c9-230b-43f6-91e7-7c9a7df50484",
+    "data_mode": "draft",
+    "telemetry": {
+      "scope": "dialogue_before_commit",
+      "events": [
+        {
+          "task": "extraction",
+          "model": "qwen-plus",
+          "stage": "model",
+          "repair": false,
+          "outcome": "ok",
+          "seconds": 1.867422982999415,
+          "total_tokens": 1829,
+          "prompt_tokens": 1761,
+          "usage_available": true,
+          "completion_tokens": 68
+        },
+        {
+          "stage": "registry_read",
+          "outcome": "ok",
+          "seconds": 0.1939215239999612,
+          "registry": "residence_flow"
+        },
+        {
+          "stage": "decision",
+          "status": "needs_review",
+          "outcome": "ok",
+          "seconds": 0.0,
+          "clarification_field": null
+        },
+        {
+          "count": 1,
+          "stage": "reference_evidence",
+          "outcome": "ok",
+          "seconds": 0.0
+        },
+        {
+          "stage": "dialogue",
+          "outcome": "ok",
+          "seconds": 2.0621269789999133
+        }
+      ],
+      "request_id": "dbd9e5c9-230b-43f6-91e7-7c9a7df50484",
+      "model_calls": 1,
+      "repair_calls": 0,
+      "stage_seconds": {
+        "model": 1.867422982999415,
+        "decision": 0.0,
+        "dialogue": 2.0621269789999133,
+        "registry_read": 0.1939215239999612,
+        "reference_evidence": 0.0
+      },
+      "dropped_events": 0,
+      "schema_version": 1,
+      "started_at_utc": "2026-10-30T09:08:09.945992+00:00",
+      "counts_complete": true,
+      "paths_attempted": [
+        "scoped_reference"
+      ],
+      "observed_seconds": 2.0621921689999,
+      "known_token_totals": {
+        "total_tokens": 1829,
+        "prompt_tokens": 1761,
+        "completion_tokens": 68
+      },
+      "model_calls_by_task": {
+        "extraction": 1
+      },
+      "usage_missing_calls": 0,
+      "token_totals_complete": true,
+      "usage_incomplete_calls": 0,
+      "stage_seconds_are_additive": false
+    },
+    "request_id": "dbd9e5c9-230b-43f6-91e7-7c9a7df50484",
+    "session_id": "c105d7af-a7b8-5b05-84eb-2c8057d523b0",
+    "topic_results": {
+      "procedure": {
+        "status": "needs_review",
+        "source_ids": [
+          "RCENTRY2026"
+        ]
+      }
+    },
+    "evidence_items": [
+      {
+        "text": "2026年官方转载的北京警方信息明确将电子居住证地址变更列入符合条件时可网办的业务。共同入口与提交步骤参考：微信搜索“北京警务”小程序并登录；依次选择“办事”“户政”；在业务列表选择拟办理的业务类型；录入个人资料并上传资料照片；提交后等待系统审核。这仅是共同入口和提交环节，尚未收录该事项完整现行逐屏流程、分情形材料、补正和领取安排，不据此判断个人资格或承诺办理日期。原文后续“下载打印”针对户籍类证明，不能套用为居住证的领取方法。",
+        "evidence": [
+          {
+            "quote": "目前，本市户籍居民丢失补领、损坏换领身份证，申请领取临时身份证，八类高频户籍证明；非本市户籍居民电子居住证申领、签注、地址变更等30项业务，均可在符合条件的情况下全程在网上办理。\n●打开微信，搜索“北京警务”小程序并完成登录；\n●登录后依次选择“办事”、“户政”；\n●在业务列表里面选择要办理的业务类型；\n●录入个人资料并上传资料照片；\n●提交申请后耐心等待系统审核；",
+            "source_id": "RCENTRY2026"
+          }
+        ]
+      }
+    ],
+    "retrieval_policy": "direct_fields",
+    "unresolved_topics": [
+      "procedure"
+    ],
+    "confirmed_conditions": {
+      "city": "北京市",
+      "matter": "address_change",
+      "channel": "online",
+      "permit_valid": true
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "receipt_sha256": "bc66d089a6df8fed3250b652596fc2aaf2c8d3b6a9a4e74a364bfeea08e766fe",
+  "request_id": "5bd81c10-c745-43a2-b38d-d0318d571380",
+  "mysql_full_response_exact": true,
+  "recovery_full_response_exact": true,
+  "saved_turns": 1,
+  "revision": 1,
+  "code_identity_before_after_current_equal": true,
+  "chat_replayed": false,
+  "model_called": false,
+  "independent_review": false,
+  "developer_review": {
+    "passed": true,
+    "notes": "本证每证60元，未累加签注费；门头沟新桥大街45号仅作为办公参考，保留核对预约和受理范围限制，没有保证个人能在此窗口受理。附带展示了来源中的办公时间，属于可继续精简的回答表现。"
+  }
+}

@@ -1,0 +1,133 @@
+- link "欢迎进入 护照首次申领办理材料_办理指南_首都之窗_北京市人民政府门户网站,盲人用户使用操作智能引导，请按快捷键Ctrl+Alt+R；阅读详细操作说明请按快捷键Ctrl+Alt+问号键。":
+  - /url: javascript:void(0)
+- link "首都之窗-北京市人民政府":
+  - /url: https://www.beijing.gov.cn/
+  - img "首都之窗-北京市人民政府"
+- textbox "搜索关键词"
+- link "语音搜索":
+  - /url: javascript:void(0)
+- button "Submit"
+- link "用户登录":
+  - /url: https://www.beijing.gov.cn/hudong/yonghu/uSpace
+- link "无障碍":
+  - /url: javascript:;
+- link "繁体":
+  - /url: https://www.beijing.gov.cn/gate/big5/www.beijing.gov.cn/index.html
+- generic: /
+- link "简体":
+  - /url: https://www.beijing.gov.cn/
+- link "ENGLISH":
+  - /url: http://english.beijing.gov.cn/
+- link "智能问答":
+  - /url: https://www.beijing.gov.cn/aiqa/
+- list:
+  - link "要闻动态":
+    - /url: https://www.beijing.gov.cn/ywdt/
+  - link "政务公开":
+    - /url: https://www.beijing.gov.cn/gongkai/
+  - link "政务服务":
+    - /url: https://banshi.beijing.gov.cn/
+  - link "政策服务":
+    - /url: https://www.beijing.gov.cn/zhengce/
+  - link "政民互动":
+    - /url: https://www.beijing.gov.cn/hudong/
+  - link "走进北京":
+    - /url: https://www.beijing.gov.cn/renwen/
+- link "政务服务":
+  - /url: ../../../../../../
+- text: ">"
+- link "便民服务":
+  - /url: ../../../../../
+- text: ">"
+- link "便民服务专题":
+  - /url: ../../../../
+- text: ">"
+- link "出境游办证全攻略":
+  - /url: ../../../
+- text: ">"
+- link "办理指南":
+  - /url: ../
+- heading "护照首次申领办理材料" [level=1]:
+  - paragraph: 护照首次申领办理材料
+- paragraph: 日期：2025-11-24 10:57 来源：移民局12367
+- generic: 分享：
+- link:
+  - /url: javascript:;
+- text: 字号：
+- link "大":
+  - /url: javascript:changeSize(18)
+- link "中":
+  - /url: javascript:changeSize(16)
+- link "小":
+  - /url: javascript:changeSize(14)
+- paragraph:
+  - strong: 申请条件
+- paragraph: 中国公民因前往外国定居、探亲、学习、就业、旅行、从事商务活动等非公务原因出国的，即可凭身份证提出申请普通护照。登记备案的国家工作人员、现役军人还需征得所在单位同意后方可提出申请。
+- paragraph:
+  - strong: 办理材料
+- paragraph: （一）符合《出入境证件相片照相指引》标准的照片；
+- paragraph: （二）中国公民出入境证件申请表；
+- paragraph: （三）居民身份证；在居民身份证领取、换领、补领期间，可以提交临时居民身份证；
+- paragraph: （四）省级公安机关出入境管理机构报经国家移民管理局批准的其他材料。
+- paragraph: （五）未满十六周岁的，由其监护人陪同，除提交上述申请材料外，还应提交监护证明（如出生证明、户口簿等），以及监护人的居民身份证或者护照等身份证明及复印件；监护人无法陪同的，可以委托他人陪同，但还应当提交监护人委托书，以及陪同人的居民身份证或者护照等身份证明。
+- paragraph: （六）登记备案的国家工作人员的除提交（一）、（二）、（三）、（四）项的申请材料外，还应提交本人所属工作单位或者上级主管单位按照人事管理权限审批后出具的同意办理普通护照的意见；
+- paragraph: （七）现役军人除其提交第（一）、（二）项的申请材料外、还应提交本人的身份证明（如身份证、军官证等）及复印件，以及具有审批权的军队系统主管部门出具的同意办理普通护照的意见。
+- paragraph: 注：1.外文资料需翻译成中文。
+- paragraph: 2.2019年1月1日后在京完成《普通护照》、《往来港澳通行证》、《往来台湾通行证》申办并提交过监护关系凭证的，再次在京申办上述三类证件，可免予提交监护关系凭证。
+- paragraph: 如有疑问，可拨打对外咨询监督电话010-12367。
+- paragraph:
+  - strong: 快递服务
+- paragraph: 取件提供快递服务，证件邮递业务的办理原则为申请人自愿选择，由中国邮政EMS公司承担。
+- paragraph: 网上预约办理的申请人、60周岁以上老人、残疾人、16岁以下申请人等4类人群可享受免费快递证件服务(免费速递区域限北京市内)。
+- paragraph:
+  - strong: 有效期
+- paragraph: 16岁以上护照有效期为10年；16岁以下护照有效期为5年。
+- paragraph:
+  - strong: 办结时限
+- paragraph: 居民在户籍地公安机关出入境管理机构申请普通护照应当自受理申请材料之日起7个工作日内审批签发并制作普通护照。跨省异地申请普通护照的签发时限为20日。
+- paragraph:
+  - strong: 收费标准
+- paragraph: 护照120元/本。
+- generic: 中国政府网及国务院部门网站
+- generic: "|"
+- generic: 省（区市）政府网站
+- generic: "|"
+- generic: 市级政府部门网站
+- generic: "|"
+- generic: 各区政府网站
+- generic: "|"
+- generic: 新闻媒体网站
+- generic: "|"
+- link "党政机关":
+  - /url: http://bszs.conac.cn/sitename?method=show&id=17086746D1C42C2CE053022819ACAD54
+  - img "党政机关"
+- list:
+  - link "首都之窗":
+    - /url: https://www.beijing.gov.cn/
+    - img "首都之窗"
+  - link "关于我们":
+    - /url: https://www.beijing.gov.cn/shouye/zdxx/201604/t20160406_1814143.html
+  - link "站点地图":
+    - /url: https://www.beijing.gov.cn/shouye/zdxx/zddt/index.html
+  - link "网站建议":
+    - /url: https://www.beijing.gov.cn/hudong/yonghu/static/sdzc/wzjy/add.html?anonymous=1
+  - link "网站声明":
+    - /url: https://www.beijing.gov.cn/shouye/zdxx/202512/t20251226_4365275.html
+  - paragraph: 市民服务热线：12345
+  - paragraph:
+    - img "微信公众号"
+    - text: 微信公众号
+  - paragraph:
+    - img "政务新媒体发布厅"
+    - text: 政务新媒体
+    - text: 发布厅
+- paragraph: 主办：北京市人民政府办公厅
+- paragraph: 承办：北京市政务服务和数据管理局
+- paragraph:
+  - text: 政府网站标识码：1100000088
+  - link "京公网安备 11010502039640":
+    - /url: http://www.beian.gov.cn/portal/index.do
+  - link "京ICP备05060933号":
+    - /url: https://beian.miit.gov.cn/
+- link:
+  - /url: javascript:void(0)

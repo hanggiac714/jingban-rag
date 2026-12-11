@@ -1,0 +1,7 @@
+[
+  {"id":"ID-ISSUE-001","kind":"missing_fee","documents":["ID002"],"status":"unresolved","finding":"非京籍首次申领页面没有费用段落；不能仅凭本页推断收费或免费。"},
+  {"id":"ID-ISSUE-002","kind":"same_page_time_wording","documents":["ID004","ID006"],"status":"unresolved","finding":"办理流程写原籍审核签发后二十日后领取，办理时限写二十日内发放；需要核对，不能合并成同一个确定时限。"},
+  {"id":"ID-ISSUE-003","kind":"different_time_anchor","documents":["ID001","ID002"],"status":"preserve_scope","finding":"京籍指南的受理起算与非京籍指南的原籍审核签发起算不同；同时保留单位、起点及户籍范围。"},
+  {"id":"ID-ISSUE-004","kind":"archive_status","documents":["ID001","ID002","ID003","ID004","ID005","ID006","ID007"],"status":"unresolved","finding":"提取文本中的已归档标识可见性仍未核实；页面显示日期不能单独证明当前适用。"},
+  {"id":"ID-ISSUE-005","kind":"online_conditions","documents":["ID003","ID005","ID007"],"status":"preserve_scope","finding":"网上办理提示带有本市户籍、年龄、既往采集记录等条件；不能扩展为所有人均可网上办理。"}
+]

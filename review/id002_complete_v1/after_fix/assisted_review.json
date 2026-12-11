@@ -1,0 +1,17 @@
+{
+  "checks": {
+    "approval_based_time_start_retained": true,
+    "fee_scope_excludes_unverified_delivery_fee": true,
+    "minor_collection_receipt_and_guardian_id_retained": true,
+    "no_any_window_claim": true,
+    "specific_proof_acceptance_not_assumed": true
+  },
+  "general_semantic_accuracy": "not_measured",
+  "guide_static_structure": {
+    "sections": 8,
+    "source_links": 7
+  },
+  "independent_review": false,
+  "reviewer": "Codex实现者辅助复核",
+  "scope": "same four development questions only"
+}

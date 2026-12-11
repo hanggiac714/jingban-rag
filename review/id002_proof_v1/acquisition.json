@@ -1,0 +1,44 @@
+{
+  "production_ready": false,
+  "sources": [
+    {
+      "attempted_at": "2026-10-29T14:58:21.576626+00:00",
+      "bytes": 10842,
+      "content_type": "text/html",
+      "content_validation": "pending_parser_and_human_comparison",
+      "http_status": 200,
+      "method": "requests_with_existing_environment_proxy",
+      "raw_file": "HD_ID_FAQ.html",
+      "raw_sha256": "f4bc819ac725bf4c5b99b76227218f119d056da4550960f17d99ed019243e05c",
+      "source_id": "HD_ID_FAQ",
+      "success": true,
+      "tls_verification": true,
+      "url": "https://www.bjhd.gov.cn/ztzx/2025/webIdCard/cjwt/202508/t20250826_4784249.shtml"
+    },
+    {
+      "attempted_at": "2026-10-29T14:58:21.854395+00:00",
+      "bytes": 33384,
+      "content_type": "text/html",
+      "content_validation": "pending_parser_and_human_comparison",
+      "http_status": 200,
+      "method": "requests_with_existing_environment_proxy",
+      "raw_file": "HD_ID_TOPIC.html",
+      "raw_sha256": "cd46117f9137f339ca241368293ea23442e12d25e9a6503011a32750cb576d1c",
+      "source_id": "HD_ID_TOPIC",
+      "success": true,
+      "tls_verification": true,
+      "url": "https://www.bjhd.gov.cn/ztzx/2025/webIdCard/"
+    },
+    {
+      "attempted_at": "2026-10-29T14:58:22.162722+00:00",
+      "content_type": "",
+      "error_type": "HTTPError",
+      "http_status": 403,
+      "method": "requests_with_existing_environment_proxy",
+      "source_id": "JJJ_PILOT",
+      "success": false,
+      "tls_verification": true,
+      "url": "https://www.beijing.gov.cn/ywdt/zwzt/jjjxtfz/cjfw/grfw/slsfz/"
+    }
+  ]
+}

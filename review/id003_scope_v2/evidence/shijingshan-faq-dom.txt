@@ -1,0 +1,198 @@
+- link "欢迎进入 对公民申请换领居民身份证进行办理,盲人用户使用操作智能引导，请按快捷键Ctrl+Alt+R；阅读详细操作说明请按快捷键Ctrl+Alt+问号键。":
+  - /url: javascript:void(0)
+- iframe [id="userLoginFrm"]:
+  - link "登录":
+    - /url: "#"
+- generic: "|"
+- link "无障碍 |":
+  - /url: javascript:void(0)
+  - generic: 无障碍
+  - generic: "|"
+- link "关怀版":
+  - /url: javascript:;
+- link "北京市人民政府-首都之窗":
+  - /url: http://www.beijing.gov.cn/
+  - img "北京市人民政府-首都之窗"
+- img "北京市政务服务网"
+- text: 当前：
+- generic: 石景山区
+- generic: 切换区域
+- textbox
+- generic: 搜索
+- list:
+  - link "首页":
+    - /url: https://banshi.beijing.gov.cn/
+    - text: 首页
+  - link "个人服务":
+    - /url: /pubtask/grhot.html?locationCode=110000000000
+    - text: 个人服务
+  - link "法人服务":
+    - /url: /pubtask/frhot.html?locationCode=110000000000
+    - text: 法人服务
+  - link "部门服务":
+    - /url: /pubtask/bmfw.html?locationCode=110000000000
+    - text: 部门服务
+  - link "便民服务":
+    - /url: http://www.beijing.gov.cn/fuwu/bmfw/
+    - text: 便民服务
+  - link "利企服务":
+    - /url: http://www.beijing.gov.cn/fuwu/lqfw/
+    - text: 利企服务
+  - link "投资项目":
+    - /url: http://tzxm.beijing.gov.cn/
+    - text: 投资项目
+  - link "中介服务":
+    - /url: http://zjfw.beijing.gov.cn/
+    - text: 中介服务
+  - link "阳光政务":
+    - /url: /pubtask/right.html?locationCode=110000000000
+    - text: 阳光政务
+- paragraph:
+  - link "政务服务":
+    - /url: /
+  - text: "> 办事指南"
+- generic "对公民申请换领居民身份证进行办理"
+- paragraph: 石景山区
+- paragraph: 切换简洁版
+- link "网上办理":
+  - /url: /pubservice/proAccept/urlCheck?baseUrl=aHR0cHM6Ly9yZWNlcHQuYmFuc2hpLmJlaWppbmcuZ292LmNuL29ubGluZS9hY2NlcHQjL2FjY2VwdC9lbnRyeT9tYXR0ZXJUeXBlPXNpbmdsZSZtYXR0ZXJJZD0xMTE4NjMzMjAwMjc4OQ==&serverType=1
+- generic: 加入收藏
+- generic: 办事指南打印
+- generic: 手机查看
+- generic: 指南分享
+- list:
+  - paragraph: 承诺件
+  - paragraph: 办件类型
+  - paragraph: "1"
+  - paragraph: 到现场次数
+  - paragraph: 43工作日
+  - paragraph: 法定办结时限
+  - paragraph: 10工作日
+  - paragraph: 承诺办结时限
+- paragraph
+- paragraph: 好差评
+- text: 办件评价
+- text: "4.8"
+- generic: 指南意见征集
+- generic: 查看所有评价
+- paragraph: 办件承诺办结时限说明：自受理之日起10个工作日发放证件。（承诺时限为办理流程中“审查与决定”环节的计时时限）（承诺时限为办理流程中“审查与决定…【查看详情】
+- link "基本信息":
+  - /url: "#basic-main"
+- link "申请材料":
+  - /url: "#Guide-btn"
+- link "办理流程":
+  - /url: "#Guide-btn"
+- link "结果名称及样本":
+  - /url: "#Guide-btn"
+- link "设定依据":
+  - /url: "#Guide-btn"
+- link "收费依据及标准":
+  - /url: "#Guide-btn"
+- link "常见问题":
+  - /url: "#Guide-btn"
+- paragraph: 基本信息
+- table:
+  - rowgroup:
+    - row "实施机构 北京市公安局石景山区公安分局 服务对象 自然人":
+      - cell "实施机构"
+      - cell "北京市公安局石景山区公安分局"
+      - cell "服务对象"
+      - cell "自然人"
+    - row "事项类型 行政确认 办理形式 窗口办理、网上办理":
+      - cell "事项类型"
+      - cell "行政确认"
+      - cell "办理形式"
+      - cell "窗口办理、网上办理"
+    - row "受理条件 第十一条国家决定换发新一代居民身份证、居民身份证有效期满、公民姓名变更或者证件严重损坏不能辨认的，公民应当换领新证；居民身份证登记项目出现错误的，公安机关应当及时更正，换发新证；领取新证时，必须交回原证。居民身份证丢失的，应当申请补领。（来源：《中华人民共和国居民身份证法》）":
+      - cell "受理条件"
+      - cell "第十一条国家决定换发新一代居民身份证、居民身份证有效期满、公民姓名变更或者证件严重损坏不能辨认的，公民应当换领新证；居民身份证登记项目出现错误的，公安机关应当及时更正，换发新证；领取新证时，必须交回原证。居民身份证丢失的，应当申请补领。（来源：《中华人民共和国居民身份证法》）"
+    - row
+    - 'row "办理时间和地点 北京市公安局石景山分局广宁派出所 法定工作日: 上午: 09:00 - 12:00; 下午: 14:00 - 17:30; 北京市石景山区广宁路3号查看详情"':
+      - cell "办理时间和地点"
+      - 'cell "北京市公安局石景山分局广宁派出所 法定工作日: 上午: 09:00 - 12:00; 下午: 14:00 - 17:30; 北京市石景山区广宁路3号查看详情"':
+        - text: "北京市公安局石景山分局广宁派出所 法定工作日: 上午: 09:00 - 12:00; 下午: 14:00 - 17:30; 北京市石景山区广宁路3号"
+        - link "查看详情":
+          - /url: https://banshi.beijing.gov.cn/pubtask/task/1/110107000000/c3f0e96a-cbb9-4a8a-bf06-d4c7424d4339_addr.html?locationCode=110107000000?rowGuid=c3f0e96a-cbb9-4a8a-bf06-d4c7424d4339&taskType=07
+    - row "咨询方式 咨询电话： （010）88788059（八角派出所）；（010）68835101（苹果园派出所）；（010）88959286（五里坨派出所）；（010）88971385（老山派出所）；（010）88735828（模式口派出所）；（010）88713172（金顶街派出所）；（010）68631409（八宝山派出所）；（010）68861215（新古城派出所）；（010）88682185（鲁谷派出所）；（010）88992118（广宁派出所） 咨询窗口地址： 北京市石景山区各户籍派出所户籍窗口：受理在各户籍派出所，各户籍派出所户籍窗口受理该项的地点见各户籍派出所办事指南":
+      - cell "咨询方式"
+      - cell "咨询电话： （010）88788059（八角派出所）；（010）68835101（苹果园派出所）；（010）88959286（五里坨派出所）；（010）88971385（老山派出所）；（010）88735828（模式口派出所）；（010）88713172（金顶街派出所）；（010）68631409（八宝山派出所）；（010）68861215（新古城派出所）；（010）88682185（鲁谷派出所）；（010）88992118（广宁派出所） 咨询窗口地址： 北京市石景山区各户籍派出所户籍窗口：受理在各户籍派出所，各户籍派出所户籍窗口受理该项的地点见各户籍派出所办事指南":
+        - paragraph: 咨询电话：
+        - paragraph: （010）88788059（八角派出所）；（010）68835101（苹果园派出所）；（010）88959286（五里坨派出所）；（010）88971385（老山派出所）；（010）88735828（模式口派出所）；（010）88713172（金顶街派出所）；（010）68631409（八宝山派出所）；（010）68861215（新古城派出所）；（010）88682185（鲁谷派出所）；（010）88992118（广宁派出所）
+        - paragraph: 咨询窗口地址：
+        - paragraph: 北京市石景山区各户籍派出所户籍窗口：受理在各户籍派出所，各户籍派出所户籍窗口受理该项的地点见各户籍派出所办事指南
+    - row "投诉监督方式 投诉监督电话： （010）12345 投诉窗口地址： 北京市石景山区各户籍派出所户籍窗口：投诉在各户籍派出所":
+      - cell "投诉监督方式"
+      - cell "投诉监督电话： （010）12345 投诉窗口地址： 北京市石景山区各户籍派出所户籍窗口：投诉在各户籍派出所":
+        - paragraph: 投诉监督电话：
+        - paragraph: （010）12345
+        - paragraph: 投诉窗口地址：
+        - paragraph: 北京市石景山区各户籍派出所户籍窗口：投诉在各户籍派出所
+    - row "业务办理项编码 1111000000002896X3300070911000201 进驻大厅类型 未进驻大厅":
+      - cell "业务办理项编码"
+      - cell "1111000000002896X3300070911000201"
+      - cell "进驻大厅类型"
+      - cell "未进驻大厅"
+- generic: 显示更多
+- generic: 申请材料
+- generic: 办理流程
+- generic: 结果名称及样本
+- generic: 设定依据
+- generic: 收费依据及标准
+- generic: 常见问题
+- table:
+  - rowgroup:
+    - row "1、对公民申请换领居民身份证进行办理是否收费？":
+      - columnheader "1、对公民申请换领居民身份证进行办理是否收费？"
+    - row "根据1、《国家发展改革委、财政部关于居民身份证收费标准及有关问题的通知》（特急发改价格【2003】2322号） 2、《财政部国家发展改革委关于第二代居民身份证工本费减免政策的通知》（财综【2004】8号损坏换领每证40元、其他原因换领证件每证20元，对农村五保户、农村家庭年人均收入低于当年国家确定的绝对贫困线以下的贫困户、领取政府定期救济补助的特困户，城市中领取最低生活保障金的居民，以及领取国家定期抚恤补助金的优抚对象，在其首次申领、换领“二代证”时，凭户籍所在地乡镇人民政府或街道办事处民政科出具统一有效证明并核验“低保证”等相关证件免收“二代证”工本费。对因自然灾害、事故、疾病等原因造成生活困难以及其他生活确实有困难的居民，在其首次申领取、换领“二代证”时，凭所在地乡镇人民政府或街道办事处民政科出具的有效证明可减半收取“二代证”工本费。":
+      - cell "根据1、《国家发展改革委、财政部关于居民身份证收费标准及有关问题的通知》（特急发改价格【2003】2322号） 2、《财政部国家发展改革委关于第二代居民身份证工本费减免政策的通知》（财综【2004】8号损坏换领每证40元、其他原因换领证件每证20元，对农村五保户、农村家庭年人均收入低于当年国家确定的绝对贫困线以下的贫困户、领取政府定期救济补助的特困户，城市中领取最低生活保障金的居民，以及领取国家定期抚恤补助金的优抚对象，在其首次申领、换领“二代证”时，凭户籍所在地乡镇人民政府或街道办事处民政科出具统一有效证明并核验“低保证”等相关证件免收“二代证”工本费。对因自然灾害、事故、疾病等原因造成生活困难以及其他生活确实有困难的居民，在其首次申领取、换领“二代证”时，凭所在地乡镇人民政府或街道办事处民政科出具的有效证明可减半收取“二代证”工本费。"
+- list:
+  - paragraph: 在线导办
+  - paragraph: 网上留言
+  - paragraph
+  - paragraph: 进度查询
+  - paragraph
+  - paragraph: 移动端
+  - paragraph: 好差评
+  - listitem "常见问题":
+    - paragraph: 常见问题
+- generic: 中国政府网及国务院部门网站
+- generic: "|"
+- generic: 省（区市）政府网站
+- generic: "|"
+- generic: 市级政府部门网站
+- generic: "|"
+- generic: 各区政府网站
+- generic: "|"
+- generic: 新闻媒体网站
+- generic: "|"
+- link "党政机关":
+  - /url: http://bszs.conac.cn/sitename?method=show&id=17086746D1C42C2CE053022819ACAD54
+  - img "党政机关"
+- list:
+  - link "首都之窗":
+    - /url: https://www.beijing.gov.cn/
+    - img "首都之窗"
+  - link "关于我们":
+    - /url: https://www.beijing.gov.cn/shouye/zdxx/201604/t20160406_1814143.html
+  - link "站点地图":
+    - /url: https://www.beijing.gov.cn/shouye/zdxx/zddt/index.html
+  - link "网站建议":
+    - /url: https://www.beijing.gov.cn/hudong/yonghu/static/sdzc/wzjy/add.html?anonymous=1
+  - link "网站声明":
+    - /url: https://www.beijing.gov.cn/shouye/zdxx/202512/t20251226_4365275.html
+  - paragraph: 市民服务热线：12345
+  - paragraph:
+    - img "微信公众号"
+    - text: 微信公众号
+  - paragraph:
+    - img "政务新媒体发布厅"
+    - text: 政务新媒体
+    - text: 发布厅
+- paragraph: 主办：北京市人民政府办公厅
+- paragraph: 承办：北京市政务服务和数据管理局
+- paragraph:
+  - text: 政府网站标识码：1100000088
+  - link "京公网安备 11010502039640":
+    - /url: http://www.beian.gov.cn/portal/index.do
+  - link "京ICP备05060933号":
+    - /url: https://beian.miit.gov.cn/

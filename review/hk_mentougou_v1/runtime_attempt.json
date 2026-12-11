@@ -1,0 +1,15 @@
+{
+  "host_free_mib": 2942,
+  "linux_available_mib": 10691,
+  "inactive_file_budget_after_reserve_mib": 564,
+  "estimated_budget_mib": 3506,
+  "required_budget_mib": 4096,
+  "main_api_started": false,
+  "reason": "existing resource gate not met",
+  "milvus_failure": "RootCoord starts error: context deadline exceeded",
+  "milvus_oom_killed": false,
+  "milvus_recovery": "restarted existing container after dependencies ready; TCP 19530 reachable",
+  "first_real_attempt": "health failed before any question; original live_direct_receipt.json retained",
+  "retry_report": "live_direct_retry.json",
+  "bge_attempted": false
+}

@@ -1,0 +1,275 @@
+{
+  "method": "real HTTP 18091 + cloud model + BGE dense/sparse + Milvus hybrid + MySQL",
+  "all_passed": true,
+  "health_before": {
+    "status": "ok",
+    "data_mode": "draft",
+    "model": "qwen-plus",
+    "knowledge_documents": 17,
+    "knowledge_sections": 136,
+    "loaded_collection": "beijing_guide_pilot_expanded_f798f177ba3f",
+    "session_storage": "mysql",
+    "vector_model_loaded": false,
+    "retrieval_mode": "hybrid",
+    "runtime_identity": {
+      "schema_version": 1,
+      "startup_code_sha256": "636a313bf0f5f7c1f685a764cef0bb1e572d7ed8c47e3941046e897074a7aad9",
+      "disk_code_sha256": "636a313bf0f5f7c1f685a764cef0bb1e572d7ed8c47e3941046e897074a7aad9",
+      "code_matches_disk": true
+    }
+  },
+  "request_id": "5bd81c10-c745-43a2-b38d-d0318d571380",
+  "http_status": 200,
+  "response": {
+    "answer": "根据目前收录的待核验指南：\n- 往来港澳通行证本证工本费为每证60元。 [1]\n- 以下仅是收录页面的办公信息参考，不代表已确认本次业务可在该窗口受理；请先核对官方预约与当前办公安排。\n办理时间和地点  | 门头沟分局出入境接待大厅 工作日9:00-16:30(法定节假日除外)(延时服务时间：周一至周六9:00-16:30) 北京市门头沟区新桥大街45号查看详情\n咨询方式  | 咨询电话：(010)12367〖展开〗 咨询窗口地址：北京市门头沟区新桥大街45号〖展开〗 [2]",
+    "status": "needs_review",
+    "sources": [
+      {
+        "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/ga/blzn/201905/t20190522_1845653.html",
+        "text": "往来港澳通行证每证60元，一次有效签注每件15元，二次有效签注每件30元，短期（不超过一年）多次有效签注每件80元，一年以上（不含一年）两年以下（含两年）多次有效签注每件120元，两年以上三年以下（不含三年）多次有效签注每件160元，长期（三年以上，含三年）3多次有效签注每件240元。",
+        "title": "往来港澳通行证首次申领办理材料",
+        "doc_id": "HM001",
+        "heading": "收费标准",
+        "page_date": "2025-11-24",
+        "source_id": "S1",
+        "section_id": "HM001:fees",
+        "version_id": "extracted-1714e5f4aa6ffdc8bf57547e",
+        "review_state": "draft",
+        "section_kind": "fees",
+        "snapshot_path": "candidates/outbound/evidence/HM001.txt",
+        "evidence_lines": [
+          59
+        ],
+        "citation_number": 1
+      },
+      {
+        "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110109000000/3db196db-180d-474f-9f01-8542a1eae9a8.html?locationCode=110109000000&serverType=1001",
+        "text": "办理时间和地点  | 门头沟分局出入境接待大厅 工作日9:00-16:30(法定节假日除外)(延时服务时间：周一至周六9:00-16:30) 北京市门头沟区新桥大街45号查看详情\n咨询方式  | 咨询电话：(010)12367〖展开〗 咨询窗口地址：北京市门头沟区新桥大街45号〖展开〗",
+        "scope": "仅展示该港澳通行证官方事项页所列办公信息；不确认个人、签注或具体办理类型可在该窗口受理，出发前须核对官方预约与当前办公安排。",
+        "title": "门头沟区往来港澳通行证：办公信息参考",
+        "doc_id": "BJHMMTG_OFFICE",
+        "heading": "仅展示该港澳通行证官方事项页所列办公信息；不确认个人、签注或具体办理类型可在该窗口受理，出发前须核对官方预约与当前办公安排。",
+        "page_date": null,
+        "source_id": "BJHMMTG_OFFICE",
+        "checked_on": "2026-10-30",
+        "section_id": "BJHMMTG_OFFICE:office_reference",
+        "version_id": "f0582d388d2d50f62bda0873d20c903ff2b113686309be7c07b917cba94094f4",
+        "review_state": "office_reference",
+        "section_kind": "office_reference",
+        "snapshot_path": "review/hk_mentougou_v1/evidence/BJHMMTG_OFFICE.txt",
+        "evidence_lines": [
+          103,
+          104
+        ],
+        "citation_number": 2,
+        "production_ready": false
+      }
+    ],
+    "timings": {
+      "total_seconds": 31.04145621400005,
+      "retrieval_seconds": 26.42488354699992,
+      "generation_seconds": 1.6489712340001006,
+      "understanding_seconds": 2.788706478999984
+    },
+    "turn_id": "5bd81c10-c745-43a2-b38d-d0318d571380",
+    "data_mode": "draft",
+    "telemetry": {
+      "scope": "dialogue_before_commit",
+      "events": [
+        {
+          "task": "extraction",
+          "model": "qwen-plus",
+          "stage": "model",
+          "repair": false,
+          "outcome": "ok",
+          "seconds": 2.7535738419999234,
+          "total_tokens": 1937,
+          "prompt_tokens": 1870,
+          "usage_available": true,
+          "completion_tokens": 67
+        },
+        {
+          "stage": "registry_read",
+          "outcome": "ok",
+          "seconds": 0.1720425990000649,
+          "registry": "hk_locations"
+        },
+        {
+          "stage": "embedding_model_load",
+          "cached": false,
+          "outcome": "ok",
+          "seconds": 17.883756914999935
+        },
+        {
+          "stage": "query_encoding",
+          "outcome": "ok",
+          "seconds": 7.485996746999945
+        },
+        {
+          "count": 6,
+          "stage": "hybrid_search",
+          "doc_id": "HM001",
+          "outcome": "ok",
+          "seconds": 0.3647645559999546
+        },
+        {
+          "kinds": [
+            "fees"
+          ],
+          "stage": "retrieval",
+          "doc_id": "HM001",
+          "policy": "hybrid",
+          "outcome": "ok",
+          "seconds": 25.73538777600004
+        },
+        {
+          "stage": "registry_read",
+          "outcome": "ok",
+          "seconds": 0.496660241000086,
+          "registry": "identity"
+        },
+        {
+          "stage": "registry_read",
+          "outcome": "ok",
+          "seconds": 0.19247231100007411,
+          "registry": "outbound"
+        },
+        {
+          "task": "generation",
+          "model": "qwen-plus",
+          "stage": "model",
+          "repair": false,
+          "outcome": "ok",
+          "seconds": 1.6480942299999697,
+          "total_tokens": 1379,
+          "prompt_tokens": 1340,
+          "usage_available": true,
+          "completion_tokens": 39
+        },
+        {
+          "stage": "decision",
+          "status": "needs_review",
+          "outcome": "ok",
+          "seconds": 0.0,
+          "clarification_field": null
+        },
+        {
+          "count": 1,
+          "stage": "reference_evidence",
+          "outcome": "ok",
+          "seconds": 0.0
+        },
+        {
+          "stage": "dialogue",
+          "outcome": "ok",
+          "seconds": 31.041509819999987
+        }
+      ],
+      "request_id": "5bd81c10-c745-43a2-b38d-d0318d571380",
+      "model_calls": 2,
+      "repair_calls": 0,
+      "stage_seconds": {
+        "model": 4.401668071999893,
+        "decision": 0.0,
+        "dialogue": 31.041509819999987,
+        "retrieval": 25.73538777600004,
+        "hybrid_search": 0.3647645559999546,
+        "registry_read": 0.861175151000225,
+        "query_encoding": 7.485996746999945,
+        "reference_evidence": 0.0,
+        "embedding_model_load": 17.883756914999935
+      },
+      "dropped_events": 0,
+      "schema_version": 1,
+      "started_at_utc": "2026-11-04T12:01:13.289469+00:00",
+      "counts_complete": true,
+      "paths_attempted": [
+        "hybrid",
+        "scoped_reference"
+      ],
+      "observed_seconds": 31.04156157200009,
+      "known_token_totals": {
+        "total_tokens": 3316,
+        "prompt_tokens": 3210,
+        "completion_tokens": 106
+      },
+      "model_calls_by_task": {
+        "extraction": 1,
+        "generation": 1
+      },
+      "usage_missing_calls": 0,
+      "token_totals_complete": true,
+      "usage_incomplete_calls": 0,
+      "stage_seconds_are_additive": false
+    },
+    "request_id": "5bd81c10-c745-43a2-b38d-d0318d571380",
+    "session_id": "5d1b1fe4-9ae3-587f-9211-f8681fc56ed2",
+    "topic_results": {
+      "fees": {
+        "status": "answer",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      "channels": {
+        "status": "reference",
+        "source_ids": [
+          "BJHMMTG_OFFICE"
+        ]
+      }
+    },
+    "evidence_items": [
+      {
+        "text": "往来港澳通行证本证工本费为每证60元。",
+        "evidence": [
+          {
+            "quote": "往来港澳通行证每证60元，一次有效签注每件15元，二次有效签注每件30元，短期（不超过一年）多次有效签注每件80元，一年以上（不含一年）两年以下（含两年）多次有效签注每件120元，两年以上三年以下（不含三年）多次有效签注每件160元，长期（三年以上，含三年）3多次有效签注每件240元。",
+            "source_id": "S1",
+            "passage_id": "P1"
+          }
+        ]
+      },
+      {
+        "text": "以下仅是收录页面的办公信息参考，不代表已确认本次业务可在该窗口受理；请先核对官方预约与当前办公安排。\n办理时间和地点  | 门头沟分局出入境接待大厅 工作日9:00-16:30(法定节假日除外)(延时服务时间：周一至周六9:00-16:30) 北京市门头沟区新桥大街45号查看详情\n咨询方式  | 咨询电话：(010)12367〖展开〗 咨询窗口地址：北京市门头沟区新桥大街45号〖展开〗",
+        "evidence": [
+          {
+            "quote": "办理时间和地点  | 门头沟分局出入境接待大厅 工作日9:00-16:30(法定节假日除外)(延时服务时间：周一至周六9:00-16:30) 北京市门头沟区新桥大街45号查看详情\n咨询方式  | 咨询电话：(010)12367〖展开〗 咨询窗口地址：北京市门头沟区新桥大街45号〖展开〗",
+            "source_id": "BJHMMTG_OFFICE"
+          }
+        ]
+      }
+    ],
+    "retrieval_policy": "hybrid",
+    "unresolved_topics": [],
+    "confirmed_conditions": {
+      "city": "北京市",
+      "matter": "hk_initial",
+      "district": "门头沟区"
+    }
+  },
+  "http_seconds": 31.327187699993374,
+  "encoding_events": 1,
+  "hybrid_events": 1,
+  "mysql_readback_exact": true,
+  "health_after": {
+    "status": "ok",
+    "data_mode": "draft",
+    "model": "qwen-plus",
+    "knowledge_documents": 17,
+    "knowledge_sections": 136,
+    "loaded_collection": "beijing_guide_pilot_expanded_f798f177ba3f",
+    "session_storage": "mysql",
+    "vector_model_loaded": true,
+    "retrieval_mode": "hybrid",
+    "runtime_identity": {
+      "schema_version": 1,
+      "startup_code_sha256": "636a313bf0f5f7c1f685a764cef0bb1e572d7ed8c47e3941046e897074a7aad9",
+      "disk_code_sha256": "636a313bf0f5f7c1f685a764cef0bb1e572d7ed8c47e3941046e897074a7aad9",
+      "code_matches_disk": true
+    }
+  },
+  "chat_html_reachable": true,
+  "active_pointer_unchanged": true,
+  "office_registry_unchanged": true,
+  "active_pointer_sha256": "573e0a33c5c6f06c8506f89a2cae84a0618de236ba9dc62b37a545cf84bf835b"
+}

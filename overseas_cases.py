@@ -1,0 +1,10 @@
+"""Scoped overseas-applicant cases; no independent validity assessment."""
+CASES=[
+ dict(id='overseas_initial_materials',messages=['我是定居国外的中国公民，短期回国，在北京首次办理港澳通行证，需要什么材料？'],status='needs_review',sections=['BJOVERSEAS2026:materials'],terms=[['有效普通护照'],['定居国外凭证'],['不是完整清单']],unresolved=['materials'],forbidden_sections=['HM001:materials'],absent_conditions=['age_under16','hukou']),
+ dict(id='overseas_renewal_fee',messages=['我是定居国外的中国公民，短期回国，在北京换发港澳通行证，需要什么材料？工本费多少？'],status='needs_review',sections=['BJOVERSEAS2026:materials','HM002:fees'],terms=[['有效普通护照'],['60']],unresolved=['materials'],topic_statuses={'materials':'needs_review','fees':'answer'},forbidden_sections=['HM002:materials']),
+ dict(id='overseas_replacement',messages=['我是定居国外的中国公民，短期回国，港澳通行证丢了，在北京补发需要什么材料？'],status='needs_review',sections=['BJOVERSEAS2026:materials'],terms=[['定居国外凭证'],['换补发']],unresolved=['materials'],forbidden_sections=['HM003:materials']),
+ dict(id='overseas_channels',messages=['我是定居国外的中国公民，短期回国，在北京首次办港澳通行证，需要什么材料？去哪里办？'],status='needs_review',sections=['BJOVERSEAS2026:materials'],terms=[['分局出入境接待大厅'],['就近办理地点查询']],unresolved=['materials','channels'],forbidden_sections=['HM001:materials'],absent_conditions=['district','age_under16']),
+ dict(id='overseas_flow_time',messages=['我是定居国外的中国公民，短期回国，在北京首次办理港澳通行证，材料、办理流程和办理时限分别是什么？'],status='needs_review',sections=['BJOVERSEAS2026:materials'],terms=[['完整办理流程'],['个人办理时限']],unresolved=['materials','procedure','processing_time'],forbidden_sections=['HM001:materials','NHFLOW2023:procedure','HM001:processing_time'],absent_conditions=['age_under16','hukou','channel']),
+ dict(id='ordinary_material_control',messages=['我在北京，30岁普通内地居民，首次办港澳通行证需要哪些材料？'],status='answer',sections=['HM001:materials'],terms=[['居民身份证']],forbidden_sections=['BJOVERSEAS2026:materials']),
+ dict(id='working_abroad_not_settled',messages=['我在北京，30岁，在国外工作，这次首次办港澳通行证需要哪些材料？'],status='clarify',sections=[],terms=[['申请人属于']],first_slot='applicant_group',absent_conditions=['applicant_group']),
+]

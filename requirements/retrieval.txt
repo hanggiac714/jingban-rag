@@ -1,0 +1,7 @@
+# BGE-M3 online hybrid retrieval and offline index building; large dependencies.
+# Install the torch build appropriate to your CPU/CUDA platform first.
+torch==2.7.0
+transformers==5.10.2
+FlagEmbedding==1.4.0
+sentence-transformers==5.5.1
+numpy==2.4.6

@@ -1,0 +1,147 @@
+- link "欢迎进入 公民换领居民身份证（京籍）_办理指南_首都之窗_北京市人民政府门户网站,盲人用户使用操作智能引导，请按快捷键Ctrl+Alt+R；阅读详细操作说明请按快捷键Ctrl+Alt+问号键。":
+  - /url: javascript:void(0)
+- link "首都之窗-北京市人民政府":
+  - /url: https://www.beijing.gov.cn/
+  - img "首都之窗-北京市人民政府"
+- textbox "搜索关键词"
+- link "语音搜索":
+  - /url: javascript:void(0)
+- button "Submit"
+- link "用户登录":
+  - /url: https://www.beijing.gov.cn/hudong/yonghu/uSpace
+- link "无障碍":
+  - /url: javascript:;
+- link "繁体":
+  - /url: https://www.beijing.gov.cn/gate/big5/www.beijing.gov.cn/index.html
+- generic: /
+- link "简体":
+  - /url: https://www.beijing.gov.cn/
+- link "ENGLISH":
+  - /url: http://english.beijing.gov.cn/
+- link "智能问答":
+  - /url: https://www.beijing.gov.cn/aiqa/
+- list:
+  - link "要闻动态":
+    - /url: https://www.beijing.gov.cn/ywdt/
+  - link "政务公开":
+    - /url: https://www.beijing.gov.cn/gongkai/
+  - link "政务服务":
+    - /url: https://banshi.beijing.gov.cn/
+  - link "政策服务":
+    - /url: https://www.beijing.gov.cn/zhengce/
+  - link "政民互动":
+    - /url: https://www.beijing.gov.cn/hudong/
+  - link "走进北京":
+    - /url: https://www.beijing.gov.cn/renwen/
+- link "政务服务":
+  - /url: ../../../../../
+- text: ">"
+- link "便民服务":
+  - /url: ../../../../
+- text: ">"
+- link "便民服务专题":
+  - /url: ../../../
+- text: ">"
+- link "身份证办理服务指南":
+  - /url: ../../
+- text: ">"
+- link "办理指南":
+  - /url: ../
+- heading "公民换领居民身份证（京籍）" [level=1]:
+  - paragraph: 公民换领居民身份证（京籍）
+- paragraph: 日期：2025-03-03 14:42 来源：北京市公安局网站
+- generic: 分享：
+- link:
+  - /url: javascript:;
+- text: 字号：
+- link "大":
+  - /url: javascript:changeSize(18)
+- link "中":
+  - /url: javascript:changeSize(16)
+- link "小":
+  - /url: javascript:changeSize(14)
+- paragraph:
+  - strong: 办理条件：
+- paragraph: 国家决定换发新一代居民身份证、居民身份证有效期满、公民姓名变更或者证件严重损坏不能辨认；居民身份证登记项目出现错误的，公民应当申请换领《居民身份证》。
+- paragraph:
+  - strong: 办理材料：
+- paragraph: 申领人持原《居民身份证》现场办理；未满十六周岁的公民，申请换领《居民身份证》的，由监护人带领其现场办理，并提供监护人《居民身份证》原件。
+- paragraph:
+  - strong: 办理地点：
+- paragraph: 可就近选择任意户籍派出所。
+- paragraph:
+  - link:
+    - /url: http://map.beijing.gov.cn/category?categoryId=pcs
+- paragraph:
+  - strong: 办理时间：
+- paragraph: 城镇地区派出所户籍接待室每周七天对外办公，郊区分局户政大厅周一至周五办公，农村地区派出所双休日实行预约办事制度。
+- paragraph:
+  - strong: 办理流程：
+- paragraph: 申领人持原《居民身份证》现场办理，现场进行指纹采集、人像采集等工作，并领取凭证。自受理之日起10个工作日发放证件。申请人持领取凭证领取身份证。领取新证时，须交回旧证。
+- paragraph:
+  - strong: 有效期：
+- paragraph: 未满十六周岁的公民，有效期五年；
+- paragraph: 十六周岁至二十五周岁，有效期十年；
+- paragraph: 二十六周岁至四十五周岁，有效期二十年；
+- paragraph: 四十六周岁以上的，长期有效。
+- paragraph:
+  - strong: 办理时限：
+- paragraph: 自受理之日起10个工作日发放证件。
+- paragraph:
+  - strong: 办理费用：
+- paragraph: 损坏换领每证40元、其他原因换领证件每证20元。
+- paragraph:
+  - strong: 收费依据：
+- paragraph: 《国家发展改革委、财政部关于居民身份证收费标准及有关问题的通知》(特急发改价格[2003]2322号)；
+- paragraph:
+  - strong: 办理依据：
+- paragraph: 《中华人民共和国居民身份证法》
+- paragraph: 提示：本市户籍居民符合以下条件可在网上办理居民身份证损坏换领业务：
+- paragraph: 本市户籍居民，16周岁以上，5年之内办理过居民身份证，5年之内采集过居民身份证照片，至少有一枚指纹注册成功。
+- paragraph:
+  - text: 点击查看：
+  - link "如何在网上办理居民身份证换领？":
+    - /url: https://www.beijing.gov.cn/fuwu/bmfw/bmjy/202501/t20250121_3994955.html
+- generic: 中国政府网及国务院部门网站
+- generic: "|"
+- generic: 省（区市）政府网站
+- generic: "|"
+- generic: 市级政府部门网站
+- generic: "|"
+- generic: 各区政府网站
+- generic: "|"
+- generic: 新闻媒体网站
+- generic: "|"
+- link "党政机关":
+  - /url: http://bszs.conac.cn/sitename?method=show&id=17086746D1C42C2CE053022819ACAD54
+  - img "党政机关"
+- list:
+  - link "首都之窗":
+    - /url: https://www.beijing.gov.cn/
+    - img "首都之窗"
+  - link "关于我们":
+    - /url: https://www.beijing.gov.cn/shouye/zdxx/201604/t20160406_1814143.html
+  - link "站点地图":
+    - /url: https://www.beijing.gov.cn/shouye/zdxx/zddt/index.html
+  - link "网站建议":
+    - /url: https://www.beijing.gov.cn/hudong/yonghu/static/sdzc/wzjy/add.html?anonymous=1
+  - link "网站声明":
+    - /url: https://www.beijing.gov.cn/shouye/zdxx/202512/t20251226_4365275.html
+  - paragraph: 市民服务热线：12345
+  - paragraph:
+    - img "微信公众号"
+    - text: 微信公众号
+  - paragraph:
+    - img "政务新媒体发布厅"
+    - text: 政务新媒体
+    - text: 发布厅
+- paragraph: 主办：北京市人民政府办公厅
+- paragraph: 承办：北京市政务服务和数据管理局
+- paragraph:
+  - text: 政府网站标识码：1100000088
+  - link "京公网安备 11010502039640":
+    - /url: http://www.beian.gov.cn/portal/index.do
+  - link "京ICP备05060933号":
+    - /url: https://beian.miit.gov.cn/
+- link:
+  - /url: javascript:void(0)

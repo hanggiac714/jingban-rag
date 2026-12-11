@@ -1,0 +1,214 @@
+{
+  "chat_replayed": false,
+  "model_called": false,
+  "saved_responses": 13,
+  "records": [
+    {
+      "case_id": "BAL-ID-01",
+      "turn": 1,
+      "mysql_message_exact": true,
+      "mysql_full_response_exact": true,
+      "recovery_full_response_exact": true
+    },
+    {
+      "case_id": "BAL-ID-01",
+      "turn": 2,
+      "mysql_message_exact": true,
+      "mysql_full_response_exact": true,
+      "recovery_full_response_exact": true
+    },
+    {
+      "case_id": "BAL-ID-02",
+      "turn": 1,
+      "mysql_message_exact": true,
+      "mysql_full_response_exact": true,
+      "recovery_full_response_exact": true
+    },
+    {
+      "case_id": "BAL-RC-01",
+      "turn": 1,
+      "mysql_message_exact": true,
+      "mysql_full_response_exact": true,
+      "recovery_full_response_exact": true
+    },
+    {
+      "case_id": "BAL-RC-02",
+      "turn": 1,
+      "mysql_message_exact": true,
+      "mysql_full_response_exact": true,
+      "recovery_full_response_exact": true
+    },
+    {
+      "case_id": "BAL-RC-02",
+      "turn": 2,
+      "mysql_message_exact": true,
+      "mysql_full_response_exact": true,
+      "recovery_full_response_exact": true
+    },
+    {
+      "case_id": "BAL-PP-01",
+      "turn": 1,
+      "mysql_message_exact": true,
+      "mysql_full_response_exact": true,
+      "recovery_full_response_exact": true
+    },
+    {
+      "case_id": "BAL-PP-01",
+      "turn": 2,
+      "mysql_message_exact": true,
+      "mysql_full_response_exact": true,
+      "recovery_full_response_exact": true
+    },
+    {
+      "case_id": "BAL-PP-01",
+      "turn": 3,
+      "mysql_message_exact": true,
+      "mysql_full_response_exact": true,
+      "recovery_full_response_exact": true
+    },
+    {
+      "case_id": "BAL-PP-02",
+      "turn": 1,
+      "mysql_message_exact": true,
+      "mysql_full_response_exact": true,
+      "recovery_full_response_exact": true
+    },
+    {
+      "case_id": "BAL-PP-02",
+      "turn": 2,
+      "mysql_message_exact": true,
+      "mysql_full_response_exact": true,
+      "recovery_full_response_exact": true
+    },
+    {
+      "case_id": "BAL-HM-01",
+      "turn": 1,
+      "mysql_message_exact": true,
+      "mysql_full_response_exact": true,
+      "recovery_full_response_exact": true
+    },
+    {
+      "case_id": "BAL-HM-02",
+      "turn": 1,
+      "mysql_message_exact": true,
+      "mysql_full_response_exact": true,
+      "recovery_full_response_exact": true
+    }
+  ],
+  "sessions": [
+    {
+      "case_id": "BAL-ID-01",
+      "saved_turns": 2,
+      "revision": 2,
+      "final_topics": [
+        "fees"
+      ],
+      "final_conditions": {
+        "city": "北京市",
+        "hukou": "beijing",
+        "matter": "id_renewal",
+        "channel": "offline",
+        "renewal_reason": "expired"
+      }
+    },
+    {
+      "case_id": "BAL-ID-02",
+      "saved_turns": 1,
+      "revision": 1,
+      "final_topics": [
+        "fees"
+      ],
+      "final_conditions": {
+        "city": "北京市",
+        "hukou": "non_beijing",
+        "matter": "id_replacement"
+      }
+    },
+    {
+      "case_id": "BAL-RC-01",
+      "saved_turns": 1,
+      "revision": 1,
+      "final_topics": [
+        "materials",
+        "fees"
+      ],
+      "final_conditions": {
+        "city": "北京市",
+        "matter": "address_change",
+        "housing_type": "borrowed",
+        "permit_valid": true
+      }
+    },
+    {
+      "case_id": "BAL-RC-02",
+      "saved_turns": 2,
+      "revision": 2,
+      "final_topics": [
+        "materials",
+        "procedure"
+      ],
+      "final_conditions": {
+        "city": "北京市",
+        "proxy": false,
+        "matter": "endorsement",
+        "channel": "online",
+        "permit_valid": true,
+        "address_changed": false,
+        "identity_changed": false
+      }
+    },
+    {
+      "case_id": "BAL-PP-01",
+      "saved_turns": 3,
+      "revision": 3,
+      "final_topics": [
+        "materials"
+      ],
+      "final_conditions": {
+        "city": "北京市",
+        "matter": "passport_initial",
+        "age_under16": false,
+        "applicant_group": "ordinary"
+      }
+    },
+    {
+      "case_id": "BAL-PP-02",
+      "saved_turns": 2,
+      "revision": 2,
+      "final_topics": [
+        "fees",
+        "validity"
+      ],
+      "final_conditions": {
+        "city": "北京市",
+        "hukou": "beijing",
+        "matter": "passport_initial",
+        "channel": "online",
+        "age_under16": false,
+        "applicant_group": "ordinary"
+      }
+    },
+    {
+      "case_id": "BAL-HM-01",
+      "saved_turns": 1,
+      "revision": 1,
+      "final_topics": [
+        "materials"
+      ],
+      "final_conditions": {
+        "city": "北京市",
+        "matter": "hk_renewal",
+        "channel": "offline",
+        "age_under16": false,
+        "applicant_group": "ordinary"
+      }
+    },
+    {
+      "case_id": "BAL-HM-02",
+      "saved_turns": 1,
+      "revision": 1,
+      "final_topics": [],
+      "final_conditions": {}
+    }
+  ]
+}

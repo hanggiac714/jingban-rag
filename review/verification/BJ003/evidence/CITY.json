@@ -1,0 +1,52 @@
+{
+  "acquisition_method": "web_tool_selected_text_excerpts",
+  "checked_on": "2026-10-29",
+  "complete_page": false,
+  "excerpts": [
+    {
+      "partial_line": true,
+      "quote": "日期：2025-11-04 14:19",
+      "source_line": 7
+    },
+    {
+      "partial_line": true,
+      "quote": "居住证在有效期内",
+      "source_line": 15
+    },
+    {
+      "partial_line": true,
+      "quote": "本人电子居住证",
+      "source_line": 25
+    },
+    {
+      "partial_line": true,
+      "quote": "在京合法稳定住所证明",
+      "source_line": 31
+    },
+    {
+      "partial_line": true,
+      "quote": "“京通”小程序",
+      "source_line": 48
+    },
+    {
+      "partial_line": true,
+      "quote": "办理变更手续不收取费用",
+      "source_line": 53
+    },
+    {
+      "partial_line": true,
+      "quote": "审核通过的，8个工作日内",
+      "source_line": 57
+    },
+    {
+      "partial_line": true,
+      "quote": "已归档",
+      "source_line": 67
+    }
+  ],
+  "live_dynamic_expansion_verified": false,
+  "raw_html_available": false,
+  "source_id": "CITY",
+  "title": "居住地址变更指南重点字段重查",
+  "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/blzn/201806/t20180622_1857736.html"
+}

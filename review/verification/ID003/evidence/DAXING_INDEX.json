@@ -1,0 +1,20 @@
+{
+  "acquisition_method": "web_search_index_excerpt",
+  "checked_on": "2026-10-27",
+  "complete_page": false,
+  "excerpts": [
+    {
+      "partial_line": true,
+      "position": "search_result_excerpt_without_line_number",
+      "quote": "申领人原中华人民共和国居民身份证"
+    },
+    {
+      "partial_line": true,
+      "position": "search_result_excerpt_without_line_number",
+      "quote": "监护人中华人民共和国居民身份证"
+    }
+  ],
+  "live_dynamic_expansion_verified": false,
+  "raw_html_available": false,
+  "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110115000000/997e82c1-a8dd-4451-935b-a0675b72515f.html?locationCode=110115000000"
+}

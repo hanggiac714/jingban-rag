@@ -1,0 +1,639 @@
+{
+  "checked_on": "2026-10-27",
+  "production_ready": false,
+  "sources": [
+    {
+      "acquisition_method": "web_tool_extracted_text",
+      "archive_status": "unverified",
+      "blockers": [
+        "raw_html_unavailable",
+        "current_hours_unverified",
+        "current_acceptance_unverified",
+        "matter_scope_inconsistent",
+        "dynamic_materials_placeholder",
+        "stage_limited_timing"
+      ],
+      "checked_on": "2026-10-27",
+      "complete_page_snapshot": true,
+      "district": "西城区",
+      "effective_status": "unverified",
+      "evidence_lines": [
+        100,
+        101
+      ],
+      "page_date": null,
+      "production_ready": false,
+      "publisher": "北京市政务服务网",
+      "raw_html_available": false,
+      "role": "office_reference",
+      "scope": "仅展示该官方页面所列办公信息；不确认个人或具体办理类型可在该窗口受理，出发前须核对官方预约与当前办公安排。",
+      "section_kind": "office_reference",
+      "snapshot_path": "review/beijing_locations/evidence/BJPPXC_OFFICE.txt",
+      "snapshot_sha256": "2841a67e383d051891b370bc909205211f6d95fb0403b2338058e49130fce0dd",
+      "source_id": "BJPPXC_OFFICE",
+      "supports_docs": [
+        "PP001",
+        "PP002",
+        "PP003"
+      ],
+      "text": "办理时间和地点  | 西城区政务服务中心公安分中心(出入境) 全天: 周一至周六，9：00-16:30（法定节假日除外） 北京市西城区新壁街3号查看详情\n咨询方式  | 咨询电话：(010)12367〖展开〗 咨询窗口地址：北京市西城区新壁街3号9-10号窗口〖展开〗",
+      "title": "西城区申办普通护照指南：办公信息参考",
+      "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110102000000/3ef48fac-dd2f-4f36-b4af-cfda59c895c0.html?locationCode=110102000000&serverType=1003"
+    },
+    {
+      "acquisition_method": "web_tool_extracted_text",
+      "archive_status": "unverified",
+      "blockers": [
+        "raw_html_unavailable",
+        "current_hours_unverified",
+        "current_acceptance_unverified",
+        "matter_scope_inconsistent",
+        "dynamic_materials_placeholder",
+        "stage_limited_timing"
+      ],
+      "checked_on": "2026-10-27",
+      "complete_page_snapshot": true,
+      "district": "通州区",
+      "effective_status": "unverified",
+      "evidence_lines": [
+        100,
+        101
+      ],
+      "page_date": null,
+      "production_ready": false,
+      "publisher": "北京市政务服务网",
+      "raw_html_available": false,
+      "role": "office_reference",
+      "scope": "仅展示该官方页面所列办公信息；不确认个人或具体办理类型可在该窗口受理，出发前须核对官方预约与当前办公安排。",
+      "section_kind": "office_reference",
+      "snapshot_path": "review/beijing_locations/evidence/BJPPTZ_OFFICE.txt",
+      "snapshot_sha256": "7b6c76b9f4373adacdd112ef2e0465c8ff9d83ba94d92d947c078e2ffb421e0c",
+      "source_id": "BJPPTZ_OFFICE",
+      "supports_docs": [
+        "PP001",
+        "PP002",
+        "PP003"
+      ],
+      "text": "办理时间和地点  | 通州区政务服务中心公安分中心（出入境） 法定工作日: 上午: 09:00 - 12:00; 下午: 12:00 - 16:30; (延时服务时间: 周六上午09:00 - 12:00; 下午12:00 - 16:30; ) 北京市通州区通州卫路2号院3号楼底商查看详情\n咨询方式  | 咨询电话：（010）12367〖展开〗 咨询窗口地址：通州区政务服务中心公安分中心（出入境）:北京市通州区通州卫路2号院3号楼底商1-9〖展开〗",
+      "title": "通州区申办普通护照指南：办公信息参考",
+      "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110112000000/feef0335-2877-469d-989d-ae853bdcce6a.html?locationCode=110112000000&serverType=1001"
+    },
+    {
+      "acquisition_method": "web_tool_extracted_text",
+      "archive_status": "unverified",
+      "blockers": [
+        "raw_html_unavailable",
+        "current_hours_unverified",
+        "current_acceptance_unverified",
+        "matter_scope_inconsistent",
+        "dynamic_materials_placeholder",
+        "stage_limited_timing"
+      ],
+      "checked_on": "2026-10-27",
+      "complete_page_snapshot": true,
+      "district": "海淀区",
+      "effective_status": "unverified",
+      "evidence_lines": [
+        100,
+        101
+      ],
+      "expected_lines": 157,
+      "page_date": null,
+      "production_ready": false,
+      "publisher": "北京市政务服务网",
+      "raw_html_available": false,
+      "role": "office_reference",
+      "scope": "仅展示该官方页面所列办公信息；不确认个人或具体办理类型可在该窗口受理，出发前须核对官方预约与当前办公安排。",
+      "section_kind": "office_reference",
+      "snapshot_path": "review/beijing_locations/evidence/BJPPHD_OFFICE.txt",
+      "snapshot_sha256": "c65ffcba2d4b6777252f4686c9602a5e207a807553d80d448dd033c6dae26083",
+      "source_id": "BJPPHD_OFFICE",
+      "supports_docs": [
+        "PP001",
+        "PP002",
+        "PP003"
+      ],
+      "text": "办理时间和地点  | 海淀区政务服务中心（航天桥办公区海淀分局出入境、户政接待大厅） 08:30-17:30，周一至周六（法定节假日除外） 北京市海淀区阜成路67号银都大厦查看详情\n咨询方式  | 咨询电话：（010）12367〖展开〗",
+      "title": "海淀区申办普通护照指南：办公信息参考",
+      "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110108000000/3baa26df-ac34-40f0-95c6-fa03abcc5d3e.html?locationCode=110108000000"
+    },
+    {
+      "acquisition_method": "web_tool_extracted_text",
+      "archive_status": "unverified",
+      "blockers": [
+        "raw_html_unavailable",
+        "current_hours_unverified",
+        "current_acceptance_unverified",
+        "matter_scope_inconsistent",
+        "dynamic_materials_placeholder",
+        "stage_limited_timing"
+      ],
+      "checked_on": "2026-10-27",
+      "complete_page_snapshot": true,
+      "district": "朝阳区",
+      "effective_status": "unverified",
+      "evidence_lines": [
+        100,
+        101
+      ],
+      "expected_lines": 157,
+      "page_date": null,
+      "production_ready": false,
+      "publisher": "北京市政务服务网",
+      "raw_html_available": false,
+      "role": "office_reference",
+      "scope": "仅展示该官方页面所列办公信息；不确认个人或具体办理类型可在该窗口受理，出发前须核对官方预约与当前办公安排。",
+      "section_kind": "office_reference",
+      "snapshot_path": "review/beijing_locations/evidence/BJPPCY_OFFICE.txt",
+      "snapshot_sha256": "67e843a86d787d0231fd6fc4b2e5ee5ac191010a5d4760e7c8a5b8901ab64c2b",
+      "source_id": "BJPPCY_OFFICE",
+      "supports_docs": [
+        "PP001",
+        "PP002",
+        "PP003"
+      ],
+      "text": "办理时间和地点  | 朝阳区政务服务中心公安出入境分中心中国人出入境服务大厅 周一至周六工作时间09:00-16:30｛延时智能自助服务时间16:30-24:00（法定节假日除外）｝法定节假日延时智能自助9:00-24:00 北京市朝阳区酒仙桥北路甲10号院304号楼A座一层查看详情\n咨询方式  | 咨询电话：(010)12367〖展开〗",
+      "title": "朝阳区申办普通护照指南：办公信息参考",
+      "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110105000000/bd502a91-2a7d-433a-8aa2-c8db47935f65.html?locationCode=110000000000"
+    },
+    {
+      "acquisition_method": "web_tool_extracted_text",
+      "archive_status": "unverified",
+      "blockers": [
+        "raw_html_unavailable",
+        "current_hours_unverified",
+        "current_acceptance_unverified",
+        "matter_scope_inconsistent",
+        "dynamic_materials_placeholder",
+        "stage_limited_timing"
+      ],
+      "checked_on": "2026-10-27",
+      "complete_page_snapshot": true,
+      "district": "东城区",
+      "effective_status": "unverified",
+      "evidence_lines": [
+        100,
+        101
+      ],
+      "expected_lines": 157,
+      "layout": "table",
+      "page_date": null,
+      "production_ready": false,
+      "publisher": "北京市政务服务网",
+      "raw_html_available": false,
+      "role": "office_reference",
+      "scope": "仅展示该官方页面所列办公信息；不确认个人或具体办理类型可在该窗口受理，出发前须核对官方预约与当前办公安排。",
+      "section_kind": "office_reference",
+      "snapshot_path": "review/beijing_locations/evidence/BJPPDC_OFFICE.txt",
+      "snapshot_sha256": "8d89345dfde127597b415105b7367108fc90ae7278aa7ab66a46c8ca91d1d91d",
+      "source_id": "BJPPDC_OFFICE",
+      "supports_docs": [
+        "PP001",
+        "PP002",
+        "PP003"
+      ],
+      "text": "办理时间和地点  | 东城区政务服务中心出入境分中心 周一至周六上午09:00-下午16:30（法定节假日除外）(延时服务时间：周一至周六上午08:30-9:00，下午16:30-17:00（法定节假日除外，延时服务仅提供咨询及自助取证业务）) 北京市东城区珠市口东大街16-5号查看详情\n咨询方式  | 咨询电话：(010)12367〖展开〗 咨询窗口地址：北京市东城区珠市口东大街16-5号 东城分局出入境接待大厅一层13号窗口〖展开〗 网上咨询：https://www.nia.gov.cn/Enquiry/〖展开〗 咨询信件地址：北京市东城区珠市口东大街16-5号东城分局出入境接待大厅13窗口〖展开〗",
+      "title": "东城区申办普通护照指南：办公信息参考",
+      "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110101000000/5e22963d-a693-458c-80a8-b7846e8c24e9.html?locationCode=110101000000&serverType=1001"
+    },
+    {
+      "acquisition_method": "web_tool_extracted_text",
+      "archive_status": "unverified",
+      "blockers": [
+        "raw_html_unavailable",
+        "current_hours_unverified",
+        "current_acceptance_unverified",
+        "matter_scope_inconsistent",
+        "dynamic_materials_placeholder",
+        "stage_limited_timing"
+      ],
+      "checked_on": "2026-10-27",
+      "complete_page_snapshot": true,
+      "district": "丰台区",
+      "effective_status": "unverified",
+      "evidence_lines": [
+        100,
+        101
+      ],
+      "expected_lines": 157,
+      "layout": "table",
+      "page_date": null,
+      "production_ready": false,
+      "publisher": "北京市政务服务网",
+      "raw_html_available": false,
+      "role": "office_reference",
+      "scope": "仅展示该官方页面所列办公信息；不确认个人或具体办理类型可在该窗口受理，出发前须核对官方预约与当前办公安排。",
+      "section_kind": "office_reference",
+      "snapshot_path": "review/beijing_locations/evidence/BJPPFT_OFFICE.txt",
+      "snapshot_sha256": "4d09914f2852ca44f4c83109185a3c4926c9ad3861427488390b226b8ea30eae",
+      "source_id": "BJPPFT_OFFICE",
+      "supports_docs": [
+        "PP001",
+        "PP002",
+        "PP003"
+      ],
+      "text": "办理时间和地点  | 丰台区政务服务中心出入境专区 法定工作日: 上午: 08:30 - 12:00; 下午: 12:00 - 16:30; (延时服务时间: 周六上午08:30 - 12:00; 下午12:00 - 16:30; ) 北京市丰台区南苑路7号丰台政务服务中心查看详情\n咨询方式  | 咨询电话：(010)12367〖展开〗 咨询窗口地址：北京市丰台区政务服务中心：北京市丰台区南苑路7号（南三环木樨园桥西南角）三层综合受理窗口〖展开〗",
+      "title": "丰台区申办普通护照指南：办公信息参考",
+      "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110106000000/5400d656-e41f-434d-ae4a-df87ef612889.html?locationCode=110106000000&serverType=1003"
+    },
+    {
+      "acquisition_method": "web_tool_extracted_text",
+      "archive_status": "unverified",
+      "blockers": [
+        "raw_html_unavailable",
+        "current_hours_unverified",
+        "current_acceptance_unverified",
+        "matter_scope_inconsistent",
+        "stage_limited_timing"
+      ],
+      "checked_on": "2026-10-27",
+      "complete_page_snapshot": true,
+      "district": "石景山区",
+      "effective_status": "unverified",
+      "evidence_lines": [
+        63,
+        67
+      ],
+      "expected_lines": 144,
+      "layout": "mobile",
+      "page_date": null,
+      "production_ready": false,
+      "publisher": "北京市政务服务网",
+      "raw_html_available": false,
+      "role": "office_reference",
+      "scope": "仅展示该官方页面所列办公信息；不确认个人或具体办理类型可在该窗口受理，出发前须核对官方预约与当前办公安排。",
+      "section_kind": "office_reference",
+      "snapshot_path": "review/beijing_locations/evidence/BJPPSJS_OFFICE.txt",
+      "snapshot_sha256": "231e7dc8157d1b85ba418ff7c7ed39d951ef6f355baaf3605e5522c2474bd568",
+      "source_id": "BJPPSJS_OFFICE",
+      "supports_docs": [
+        "PP001",
+        "PP002",
+        "PP003"
+      ],
+      "text": "石景山区政务服务中心（出入境专区） 法定工作日: 上午: 09:00 - 12:00; 下午: 12:00 - 16:30; (延时服务时间: 周六上午09:00 - 12:00; 下午12:00 - 16:30; ) 北京市石景山区京原西街6号院\n【4†Image】咨询电话：（010）12367",
+      "title": "石景山区申办普通护照指南：办公信息参考",
+      "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110107000000/cdffe68f-c9bb-415f-babd-5aefa0b359e2_app.html"
+    },
+    {
+      "acquisition_method": "web_tool_extracted_text",
+      "archive_status": "unverified",
+      "blockers": [
+        "raw_html_unavailable",
+        "current_hours_unverified",
+        "current_acceptance_unverified",
+        "matter_scope_inconsistent",
+        "dynamic_materials_placeholder",
+        "stage_limited_timing"
+      ],
+      "checked_on": "2026-10-27",
+      "complete_page_snapshot": true,
+      "district": "门头沟区",
+      "effective_status": "unverified",
+      "evidence_lines": [
+        100,
+        101
+      ],
+      "expected_lines": 157,
+      "layout": "table",
+      "page_date": null,
+      "production_ready": false,
+      "publisher": "北京市政务服务网",
+      "raw_html_available": false,
+      "role": "office_reference",
+      "scope": "仅展示该官方页面所列办公信息；不确认个人或具体办理类型可在该窗口受理，出发前须核对官方预约与当前办公安排。",
+      "section_kind": "office_reference",
+      "snapshot_path": "review/beijing_locations/evidence/BJPPMTG_OFFICE.txt",
+      "snapshot_sha256": "a5f7cc6f4944de44aa627bec2e9f41e452dc0bf2915bcf594f9861da4c94ec27",
+      "source_id": "BJPPMTG_OFFICE",
+      "supports_docs": [
+        "PP001",
+        "PP002",
+        "PP003"
+      ],
+      "text": "办理时间和地点  | 门头沟分局出入境接待大厅 工作日9:00-16:30(法定节假日除外)(延时服务时间：周一至周六9:00-16:30) 北京市门头沟区新桥大街45号查看详情\n咨询方式  | 咨询电话：(010)12367〖展开〗 咨询窗口地址：北京市门头沟区新桥大街45号〖展开〗",
+      "title": "门头沟区申办普通护照指南：办公信息参考",
+      "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110109000000/4bf71e4f-8e66-463d-8bbe-ec35662caef0.html?locationCode=110109000000&serverType=1001"
+    },
+    {
+      "acquisition_method": "web_tool_extracted_text",
+      "archive_status": "unverified",
+      "blockers": [
+        "raw_html_unavailable",
+        "current_hours_unverified",
+        "current_acceptance_unverified",
+        "matter_scope_inconsistent",
+        "dynamic_materials_placeholder",
+        "stage_limited_timing"
+      ],
+      "checked_on": "2026-10-27",
+      "complete_page_snapshot": true,
+      "district": "房山区",
+      "effective_status": "unverified",
+      "evidence_lines": [
+        102,
+        103
+      ],
+      "expected_lines": 159,
+      "layout": "table",
+      "page_date": null,
+      "production_ready": false,
+      "publisher": "北京市政务服务网",
+      "raw_html_available": false,
+      "role": "office_reference",
+      "scope": "仅展示该官方页面所列办公信息；不确认个人或具体办理类型可在该窗口受理，出发前须核对官方预约与当前办公安排。",
+      "section_kind": "office_reference",
+      "snapshot_path": "review/beijing_locations/evidence/BJPPFS_OFFICE.txt",
+      "snapshot_sha256": "f13acb73d0679120bdca7a06b74621772bb900ab2f4ae70a426bdea054cbb72e",
+      "source_id": "BJPPFS_OFFICE",
+      "supports_docs": [
+        "PP001",
+        "PP002",
+        "PP003"
+      ],
+      "text": "办理时间和地点  | 房山区政务服务中心公安分中心 法定工作日上午9:00-12:00,下午14:00-17:30(8:50-9:00,12:00-14:00需预约); 周六上午9:00-16:30;法定节假日不对外服务。 北京市房山区良乡政通路16号查看详情\n咨询方式  | 咨询电话：(010)12367〖展开〗 咨询窗口地址：房山区政务服务中心公安分中心:北京市房山区良乡政通路16号综合窗口〖展开〗",
+      "title": "房山区申办普通护照指南：办公信息参考",
+      "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110111000000/f0afa1fa-e77a-436b-af9f-c0282dfe18c2.html?locationCode=110111000000&serverType=1001"
+    },
+    {
+      "acquisition_method": "web_tool_extracted_text",
+      "archive_status": "unverified",
+      "blockers": [
+        "raw_html_unavailable",
+        "current_hours_unverified",
+        "current_acceptance_unverified",
+        "matter_scope_inconsistent",
+        "dynamic_materials_placeholder",
+        "stage_limited_timing"
+      ],
+      "checked_on": "2026-10-27",
+      "complete_page_snapshot": true,
+      "district": "顺义区",
+      "effective_status": "unverified",
+      "evidence_lines": [
+        99,
+        100
+      ],
+      "expected_lines": 156,
+      "layout": "table",
+      "page_date": null,
+      "production_ready": false,
+      "publisher": "北京市政务服务网",
+      "raw_html_available": false,
+      "role": "office_reference",
+      "scope": "仅展示该官方页面所列办公信息；不确认个人或具体办理类型可在该窗口受理，出发前须核对官方预约与当前办公安排。",
+      "section_kind": "office_reference",
+      "snapshot_path": "review/beijing_locations/evidence/BJPPSY_OFFICE.txt",
+      "snapshot_sha256": "54cacb7823946373a9908c3dcec4b75caa50b5d688ce9ce963934dc639b49595",
+      "source_id": "BJPPSY_OFFICE",
+      "supports_docs": [
+        "PP001",
+        "PP002",
+        "PP003"
+      ],
+      "text": "办理时间和地点  | 顺义区政务服务中心公安出入境分中心 法定工作日: 上午: 09:00 - 12:00; 下午: 12:00 - 16:30; (延时服务时间: 工作日上午08:30 - 09:00; 下午16:30 - 17:30; 周六上午08:30 - 16:30; ) 北京市顺义区复兴东街3号一层出入境专区出入境综合业务查看详情\n咨询方式  | 咨询电话：(010)12367〖展开〗 咨询窗口地址：北京市顺义区政务服务中心：北京市顺义区复兴东街3号院出入境专区综合窗口〖展开〗",
+      "title": "顺义区申办普通护照指南：办公信息参考",
+      "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110113000000/b57c5adf-c70e-4471-995d-ac6bae040f2e.html?locationCode=110113000000&serverType=1001"
+    },
+    {
+      "acquisition_method": "web_tool_extracted_text",
+      "archive_status": "unverified",
+      "blockers": [
+        "raw_html_unavailable",
+        "current_hours_unverified",
+        "current_acceptance_unverified",
+        "matter_scope_inconsistent",
+        "dynamic_materials_placeholder",
+        "stage_limited_timing"
+      ],
+      "checked_on": "2026-10-27",
+      "complete_page_snapshot": true,
+      "district": "昌平区",
+      "effective_status": "unverified",
+      "evidence_lines": [
+        100,
+        101
+      ],
+      "expected_lines": 157,
+      "layout": "table",
+      "page_date": null,
+      "production_ready": false,
+      "publisher": "北京市政务服务网",
+      "raw_html_available": false,
+      "role": "office_reference",
+      "scope": "仅展示该官方页面所列办公信息；不确认个人或具体办理类型可在该窗口受理，出发前须核对官方预约与当前办公安排。",
+      "section_kind": "office_reference",
+      "snapshot_path": "review/beijing_locations/evidence/BJPPCP_OFFICE.txt",
+      "snapshot_sha256": "dafc02fb3789dce40e350862c9ac451ffeb7e9b901c22c9b38827a6987655cab",
+      "source_id": "BJPPCP_OFFICE",
+      "supports_docs": [
+        "PP001",
+        "PP002",
+        "PP003"
+      ],
+      "text": "办理时间和地点  | 昌平区政务服务中心出入境分中心 法定工作日: 上午: 09:00 - 12:00; 下午: 12:00 - 17:00; (延时服务时间: 周六: 上午: 09:00 - 12:00; 下午: 12:00 - 17:00; ) 北京市昌平区昌崔路161号院2号楼查看详情\n咨询方式  | 咨询电话：（010）12367〖展开〗 咨询窗口地址：北京市昌平区昌崔路161号院2号楼咨询台〖展开〗",
+      "title": "昌平区申办普通护照指南：办公信息参考",
+      "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110114000000/2dea0131-077a-4df2-ab4e-5e5f5f648fa7.html?locationCode=110114000000&serverType=1001"
+    },
+    {
+      "acquisition_method": "web_tool_extracted_text",
+      "archive_status": "unverified",
+      "blockers": [
+        "raw_html_unavailable",
+        "current_hours_unverified",
+        "current_acceptance_unverified",
+        "matter_scope_inconsistent",
+        "dynamic_materials_placeholder",
+        "stage_limited_timing"
+      ],
+      "checked_on": "2026-10-27",
+      "complete_page_snapshot": true,
+      "district": "大兴区",
+      "effective_status": "unverified",
+      "evidence_lines": [
+        104,
+        105
+      ],
+      "expected_lines": 159,
+      "layout": "table",
+      "page_date": null,
+      "production_ready": false,
+      "publisher": "北京市政务服务网",
+      "raw_html_available": false,
+      "role": "office_reference",
+      "scope": "仅展示该官方页面所列办公信息；不确认个人或具体办理类型可在该窗口受理，出发前须核对官方预约与当前办公安排。",
+      "section_kind": "office_reference",
+      "snapshot_path": "review/beijing_locations/evidence/BJPPDX_OFFICE.txt",
+      "snapshot_sha256": "23237f7e185f76a7e296d50d24b75a1df90ed09e6c350a3f299388e16154989f",
+      "source_id": "BJPPDX_OFFICE",
+      "supports_docs": [
+        "PP001",
+        "PP002",
+        "PP003"
+      ],
+      "text": "办理时间和地点  | 大兴区政务服务中心出入境分中心 法定工作日: 上午: 08:30 - 12:00; 下午: 12:00 - 17:30; (延时服务时间: 周六: 上午: 08:30 - 12:00; 下午: 12:00 - 17:00; ) 北京市大兴区金星路18号院8号楼查看详情\n咨询方式  | 咨询电话：(010)12367〖展开〗 咨询窗口地址：大兴区政务服务中心出入境分中心:北京市大兴区金星路18号院8号楼综合窗口〖展开〗",
+      "title": "大兴区申办普通护照指南：办公信息参考",
+      "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110115000000/8c32e391-7798-4b63-86d9-5eb67aea9d98.html?locationCode=110115000000&serverType=1003"
+    },
+    {
+      "acquisition_method": "web_tool_extracted_text",
+      "archive_status": "unverified",
+      "blockers": [
+        "raw_html_unavailable",
+        "current_hours_unverified",
+        "current_acceptance_unverified",
+        "matter_scope_inconsistent",
+        "dynamic_materials_placeholder",
+        "stage_limited_timing"
+      ],
+      "checked_on": "2026-10-27",
+      "complete_page_snapshot": true,
+      "district": "密云区",
+      "effective_status": "unverified",
+      "evidence_lines": [
+        100,
+        101
+      ],
+      "expected_lines": 157,
+      "layout": "table",
+      "page_date": null,
+      "production_ready": false,
+      "publisher": "北京市政务服务网",
+      "raw_html_available": false,
+      "role": "office_reference",
+      "scope": "仅展示该官方页面所列办公信息；不确认个人或具体办理类型可在该窗口受理，出发前须核对官方预约与当前办公安排。",
+      "section_kind": "office_reference",
+      "snapshot_path": "review/beijing_locations/evidence/BJPPMY_OFFICE.txt",
+      "snapshot_sha256": "898c5c47575b8c94a75d0827b6a25e178f217db94771c566ddc7eb00e6383874",
+      "source_id": "BJPPMY_OFFICE",
+      "supports_docs": [
+        "PP001",
+        "PP002",
+        "PP003"
+      ],
+      "text": "办理时间和地点  | 密云区政务服务中心公安出入境分中心 周一至周六上午8:30至11:30,下午13:30至17:30(法定节假日除外) 北京市密云区西大桥路12号一层综合窗口查看详情\n咨询方式  | 咨询电话：(010)12367〖展开〗 咨询窗口地址：密云区政务服务中心公安出入境分中心:北京市密云区西大桥路12号一层综合窗口〖展开〗",
+      "title": "密云区申办普通护照指南：办公信息参考",
+      "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110118000000/bbf3cb7c-2d38-4317-91e9-ff4fe6b53e36.html?locationCode=110118000000&serverType=1001"
+    },
+    {
+      "acquisition_method": "web_tool_extracted_text",
+      "archive_status": "unverified",
+      "blockers": [
+        "raw_html_unavailable",
+        "current_hours_unverified",
+        "current_acceptance_unverified",
+        "matter_scope_inconsistent",
+        "dynamic_materials_placeholder",
+        "stage_limited_timing"
+      ],
+      "checked_on": "2026-10-27",
+      "complete_page_snapshot": true,
+      "district": "延庆区",
+      "effective_status": "unverified",
+      "evidence_lines": [
+        100,
+        101
+      ],
+      "expected_lines": 157,
+      "layout": "table",
+      "page_date": null,
+      "production_ready": false,
+      "publisher": "北京市政务服务网",
+      "raw_html_available": false,
+      "role": "office_reference",
+      "scope": "仅展示该官方页面所列办公信息；不确认个人或具体办理类型可在该窗口受理，出发前须核对官方预约与当前办公安排。",
+      "section_kind": "office_reference",
+      "snapshot_path": "review/beijing_locations/evidence/BJPPYQ_OFFICE.txt",
+      "snapshot_sha256": "397c4f515590d8c3f82554e2acd86ea43bae15a58f4be9a9aeb0bcada3a24e04",
+      "source_id": "BJPPYQ_OFFICE",
+      "supports_docs": [
+        "PP001",
+        "PP002",
+        "PP003"
+      ],
+      "text": "办理时间和地点  | 延庆区政务服务中心（出入境） 政务中心办理时间：星期一至星期五8:30-17:30；星期六9:00-17:00（周日及法定节假日除外） 北京市延庆区庆园街60号查看详情\n咨询方式  | 咨询电话：(010)12367〖展开〗 咨询窗口地址：北京市延庆区政务服务中心（出入境）:北京市延庆区庆园街60号5层综合窗口27/28〖展开〗",
+      "title": "延庆区申办普通护照指南：办公信息参考",
+      "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110119000000/2abdd8a2-f2cf-4600-99a1-8b2a2a2afd4d.html"
+    },
+    {
+      "acquisition_method": "web_tool_extracted_text",
+      "archive_status": "unverified",
+      "blockers": [
+        "raw_html_unavailable",
+        "current_hours_unverified",
+        "current_acceptance_unverified",
+        "matter_scope_inconsistent",
+        "dynamic_materials_placeholder",
+        "stage_limited_timing"
+      ],
+      "checked_on": "2026-10-27",
+      "complete_page_snapshot": true,
+      "district": "平谷区",
+      "effective_status": "unverified",
+      "evidence_lines": [
+        99,
+        100
+      ],
+      "expected_lines": 156,
+      "layout": "table",
+      "page_date": null,
+      "production_ready": false,
+      "publisher": "北京市政务服务网",
+      "raw_html_available": false,
+      "role": "office_reference",
+      "scope": "仅展示该官方页面所列办公信息；不确认个人或具体办理类型可在该窗口受理，出发前须核对官方预约与当前办公安排。",
+      "section_kind": "office_reference",
+      "snapshot_path": "review/beijing_locations/evidence/BJPPPG_OFFICE.txt",
+      "snapshot_sha256": "5a1eab9e5d069d7ef3d9085cf5a88a0aea2d6f2a25d9f499cbad2c95b2845b93",
+      "source_id": "BJPPPG_OFFICE",
+      "supports_docs": [
+        "PP001",
+        "PP002",
+        "PP003"
+      ],
+      "text": "办理时间和地点  | 平谷区政务服务中心出入境分中心 法定工作日: 上午: 08:30 - 11:30; 下午: 13:30 - 17:30; (延时服务时间: 工作日中午12:00 - 13:00; 周六上午08:30 - 11:30; 下午13:30 - 17:30（法定节假日除外;延时服务需提前预约）; ) 北京市平谷区林荫北街13号（信息大厦）查看详情\n咨询方式  | 咨询电话：（010）12367〖展开〗 咨询窗口地址：平谷区政务服务中心出入境分中心:北京市平谷区林荫北街13号（信息大厦）7层1号窗口〖展开〗",
+      "title": "平谷区申办普通护照指南：办公信息参考",
+      "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110117000000/75a8fd87-57f8-4601-9725-bf7aca3ee02c.html?locationCode=110117000000&serverType=1001"
+    },
+    {
+      "acquisition_method": "web_tool_extracted_text",
+      "archive_status": "unverified",
+      "blockers": [
+        "raw_html_unavailable",
+        "current_hours_unverified",
+        "current_acceptance_unverified",
+        "multi_center_scope_limited"
+      ],
+      "checked_on": "2026-10-27",
+      "complete_page_snapshot": true,
+      "district": "怀柔区",
+      "effective_status": "unverified",
+      "evidence_lines": [
+        4,
+        6,
+        8,
+        16
+      ],
+      "expected_lines": 110,
+      "layout": "government_directory",
+      "page_date": null,
+      "production_ready": false,
+      "publisher": "北京市怀柔区人民政府",
+      "raw_html_available": false,
+      "role": "office_reference",
+      "scope": "仅展示该官方页面所列办公信息；不确认个人或具体办理类型可在该窗口受理，出发前须核对官方预约与当前办公安排。",
+      "section_kind": "office_reference",
+      "snapshot_path": "review/beijing_locations/evidence/BJPPHR_OFFICE.txt",
+      "snapshot_sha256": "38f14b05b928b9e7a4776c540180c9bb44ab5fc408a402966cc829181aaee07a",
+      "source_id": "BJPPHR_OFFICE",
+      "supports_docs": [
+        "PP001",
+        "PP002",
+        "PP003"
+      ],
+      "text": "### 怀柔区政务服务中心\n工作时间： 星期一至星期五每日上午8:30至12:00，下午1:00至5:00。法定节假日按照国家规定执行。\n地址：北京市怀柔区雁栖大街53号 电话：010-60687447\n· 申办普通护照",
+      "title": "怀柔区政务服务统一预约：护照办公信息参考",
+      "url": "https://www.bjhr.gov.cn/zt/hrqzwfwtyyy/index.html"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "production_ready": false,
+  "sources": [
+    {
+      "acquisition_method": "web_tool_page_lines",
+      "archive_status": "unverified",
+      "blockers": [
+        "current_applicability_unverified",
+        "raw_html_unavailable",
+        "process_scope_requires_review"
+      ],
+      "channel": "offline",
+      "checked_on": "2026-10-28",
+      "complete_page_snapshot": true,
+      "effective_status": "unverified",
+      "evidence_lines": [
+        87,
+        115,
+        119,
+        121,
+        123
+      ],
+      "full_procedure_available": false,
+      "page_date": "2016-09-27",
+      "production_ready": false,
+      "publisher": "北京市公安局等部门",
+      "raw_html_available": false,
+      "role": "procedure_reference",
+      "scope": "2016实施细则中的首次申领受理、补正、审核和制发环节参考；当前电子证领取与计时口径待核对。",
+      "section_kind": "procedure",
+      "snapshot_path": "review/residence_flow/evidence/RULE2016.txt",
+      "snapshot_sha256": "b82ea3c816e133c561ed8bd1f1b577e9c988d5bbd9945fbd5b69990c6dcd4ebb",
+      "source_id": "RCFLOW2016",
+      "supports_docs": [
+        "BJ001"
+      ],
+      "text": "第八条　申领《居住证》应当填写《居住证申领表》，并提供以下证件、证明：\n第九条　公安派出所收到申领人提供的证件、证明材料后，对材料齐全、符合要求的，应当当场受理并开具《居住证受理回执单》。对存疑的证件、证明材料信息要当日报送区公安机关，由区公安机关转递至相关行政部门进行审核。\n第十条　公安派出所对申领人提供的证件、证明材料不齐全或者不符合要求的，应当当场一次性告知申领人需要补正的全部内容；经审核未通过的，自受理之日起5日内书面告知申请人，并说明理由。\n第十一条　经审核符合《居住证》申领条件的，公安派出所自受理之日起15日内制发《居住证》。因特殊情况不能按期制发的，可延长至30日。\n申领人领取《居住证》时，需持《居住证受理回执单》、本人居民身份证或居民户口簿或原籍公安机关出具的身份证明。",
+      "title": "2016实施细则中的首次申领受理、补正、审核和制发环节参考；当前电子证领取与计时口径待核对。",
+      "url": "https://www.beijing.gov.cn/zhengce/gfxwj/201905/t20190522_59507.html"
+    },
+    {
+      "acquisition_method": "web_tool_page_lines",
+      "archive_status": "unverified",
+      "blockers": [
+        "current_applicability_unverified",
+        "raw_html_unavailable",
+        "process_scope_requires_review"
+      ],
+      "channel": "online",
+      "checked_on": "2026-10-28",
+      "complete_page_snapshot": true,
+      "effective_status": "unverified",
+      "evidence_lines": [
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        33,
+        35,
+        37,
+        39,
+        41,
+        43
+      ],
+      "full_procedure_available": false,
+      "page_date": "2026-08-20",
+      "production_ready": false,
+      "publisher": "北京市政务服务和数据管理局",
+      "raw_html_available": false,
+      "role": "procedure_reference",
+      "scope": "京通APP居住证（卡）申领操作参考；标题为居住证，结果段为电子居住登记卡，适用范围待核对。",
+      "section_kind": "procedure",
+      "snapshot_path": "review/residence_flow/evidence/JINGTONG2026.txt",
+      "snapshot_sha256": "04e9b1045cf5c40f91dcede2807e4c88a635f0f0abc0f5765595d38e5254a097",
+      "source_id": "RCONLINE2026",
+      "supports_docs": [
+        "BJ001"
+      ],
+      "text": "打开京通APP，点击首页顶部搜索栏或京京AI，输入“居住证”，在搜索结果推荐栏选择“居住证（卡）申领”；或者选中“找服务”，点击“发送”，在服务列表选择“居住证（卡）申领”进入服务，六步完成申领操作：\n①完成个人承诺\n申请人对个人承诺书的内容进行确认。\n②拍摄身份证\n申请人对身份证进行拍摄，并确认身份信息。\n③选择居住时间证明类型\n申请人选择和确认在京居住时间证明。\n④完善个人信息\n申请人对凭证资料进行拍摄，填写《暂住人口登记表》。\n⑤提交申请等待审核\n派出所对申请信息进行审核，申请人可在服务内“个人中心”实时查看审核状态，审核未通过可重新提交申请。\n⑥审核通过查看消息提醒\n申请提交后，如审核通过，您可在8个工作日内通过京通APP“码·证”绑定查看电子居住登记卡。",
+      "title": "京通APP居住证（卡）申领操作参考；标题为居住证，结果段为电子居住登记卡，适用范围待核对。",
+      "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202608/t20260820_4829882.html"
+    },
+    {
+      "acquisition_method": "web_tool_page_lines",
+      "archive_status": "unverified",
+      "blockers": [
+        "historical_platform_names",
+        "current_applicability_unverified",
+        "not_step_by_step_interface_guide",
+        "raw_html_unavailable"
+      ],
+      "channel": "online",
+      "checked_on": "2026-10-28",
+      "complete_page_snapshot": true,
+      "effective_status": "unverified",
+      "evidence_lines": [
+        10,
+        12,
+        13
+      ],
+      "full_procedure_available": false,
+      "page_date": "2020-12-31",
+      "page_date_basis": "URL date; body states effective 2021-01-01",
+      "production_ready": false,
+      "publisher": "北京市公安局",
+      "raw_html_available": false,
+      "raw_html_capture_attempt": "review/residence_flow/evidence/ELECTRONIC2020_capture_failure.json",
+      "role": "procedure_reference",
+      "scope": "2020年电子居住证（卡）公告中明确涵盖签注、变更的基本填报与核实环节；不是现行界面逐步操作，不确认个人资格、材料清单、总时限或当前展示平台。",
+      "section_kind": "procedure",
+      "snapshot_path": "review/residence_flow/evidence/ELECTRONIC2020.txt",
+      "snapshot_sha256": "2330b3b6ccff5aad2e11a36e181b0128ea28c15ba2248e9f9dba0efe631499af",
+      "source_id": "RCGENERAL2020",
+      "supports_docs": [
+        "BJ002",
+        "BJ003"
+      ],
+      "text": "为深入贯彻国务院和市委市政府关于简政放权、放管结合、优化服务改革精神，严格落实常态化疫情防控减少人员聚集要求，自2021年1月1日起，本市将全面推行线上受理、核发电子居住证（卡）工作，来京人员无需再到居住地户籍派出所或流管站居住证（卡）窗口办理申领、变更、签注手续。\n办理渠道。来京人员可以通过“北京市居住证微信公众号”和“北京通”APP互联网平台，线上申请办理电子居住证（卡）申领、变更、签注等各项业务。\n办理方法。来京人员可以任意选择其中一个平台进行登记注册、填报个人信息，根据本人实际情况选择拟办理的业务类型、上传相关材料并点击确认提交。经居住地公安机关线下核实，确认情况属实后，于8个工作日内在线上为其核发电子居住证（卡）。同时，为方便不会上网、不会使用智能手机人员办理业务，公安机关还将保留部分线下居住证（卡）办理窗口，提供有效服务。",
+      "title": "北京市公安局电子居住证（卡）签注、变更基本办理方法参考",
+      "url": "https://gaj.beijing.gov.cn/xxfb/jwbd/202012/t20201231_2194617.html"
+    }
+  ]
+}

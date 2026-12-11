@@ -1,0 +1,58 @@
+[
+  {
+    "source_id": "CHANNEL2026",
+    "title": "居住证不用跑线下！来京通APP指尖申领",
+    "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202608/t20260820_4829882.html",
+    "publisher": "首都之窗（来源：北京市政务服务和数据管理局）",
+    "page_display_date": "2026-08-20",
+    "checked_on": "2026-10-26",
+    "snapshot_path": "evidence/CHANNEL2026.txt",
+    "scope": "线上渠道与操作流程参考，不是完整材料清单",
+    "validity_label_observed": null,
+    "archive_visibility_verified": false,
+    "review_state": "supporting_reference",
+    "evidence": [
+      {"line_start": 18, "line_end": 20, "supports": "京通 APP 对接公安互联网服务及入口说明"},
+      {"line_start": 49, "line_end": 51, "supports": "申领、签注、变更可通过手机渠道操作的官方说明"}
+    ],
+    "limitations": ["不推定所有人、所有情形均可网办", "正文提及居住证和电子居住登记卡，两个证件不能直接合并建模", "未核实页面归档标识可见性"]
+  },
+  {
+    "source_id": "POLICY2016",
+    "title": "北京市办理暂住登记和居住证实施细则（试行）",
+    "url": "https://gaj.beijing.gov.cn/wsgs/2024zcwj/xzgfxwj/202407/t20240701_3734654.html",
+    "publisher": "北京市公安局",
+    "document_number": "京公人管字〔2016〕1337号",
+    "page_display_date": "2016-09-27",
+    "effective_from_as_stated": "2016-10-01",
+    "checked_on": "2026-10-26",
+    "snapshot_path": "evidence/POLICY2016.txt",
+    "scope": "北京市居住登记卡与居住证制度依据，需与后续文件和业务指南结合",
+    "validity_label_observed": "现行有效",
+    "validity_label_evidence": {"line_start": 0, "line_end": 5},
+    "review_state": "validity_label_observed",
+    "evidence": [
+      {"line_start": 77, "line_end": 108, "supports": "第三章申领条件与材料规定"},
+      {"line_start": 119, "line_end": 128, "supports": "第四章签注及逾期处理规定"},
+      {"line_start": 138, "line_end": 140, "supports": "地址变更规定及交叉引用"},
+      {"line_start": 150, "line_end": 157, "supports": "代办情形、关系证明与委托书例外"},
+      {"line_start": 165, "line_end": 171, "supports": "费用与施行日期规定"}
+    ],
+    "limitations": ["网页有效性标注是采集时观察，不是未来持续有效保证", "不能用规范性文件原文替代后续办理渠道或承诺时限", "第三章登记卡时间条件与专题指南仍存在待核对差异"]
+  },
+  {
+    "source_id": "REPEAL2026",
+    "title": "北京市公安局关于印发行政规范性文件废止目录的通知",
+    "url": "https://gaj.beijing.gov.cn/wsgs/2024zcwj/xzgfxwj/202602/t20260205_4492951.html",
+    "publisher": "北京市公安局",
+    "document_number": "京公法发〔2026〕33号",
+    "page_display_date": "2026-02-03",
+    "checked_on": "2026-10-26",
+    "snapshot_path": "evidence/REPEAL2026.txt",
+    "validity_label_observed": "现行有效",
+    "review_state": "reference_checked",
+    "scope": "仅此份目录的废止文件清单",
+    "evidence": [{"line_start": 28, "line_end": 52, "supports": "本次列出的13件废止文件"}],
+    "limitations": ["本目录未列某文件，不等于证明该文件没有被其他目录或后续文件废止"]
+  }
+]

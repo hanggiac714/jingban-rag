@@ -1,0 +1,67 @@
+{
+  "all_checks_passed": true,
+  "status": "quarantined_not_registered",
+  "acquisition_date": "2026-10-30",
+  "findings": {
+    "delivery_options_agree": true,
+    "policy_conflict_established": false,
+    "omitted_delivery_line": 140,
+    "old_document_warning_already_registered": true,
+    "beijing_2026_page_already_registered": true,
+    "full_current_procedure_or_policy_verified": false
+  },
+  "candidate": {
+    "source_id": "BJNETDELIVERY_PENDING",
+    "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202606/t20260603_4684029.html",
+    "page_date": "2026-06-03",
+    "snapshot_path": "review/outbound_delivery_review_v1/evidence/BEIJING2026.txt",
+    "snapshot_sha256": "7fab7e4cdb0d0ee28896cf09cc248051b0eea053cfc806b02c2476c4e39d1fa1",
+    "evidence_lines": [
+      140
+    ],
+    "text": "6.缴费完成后，3个工作日内完成制证并邮寄至申请人指定地点（邮费到付）。对申办时选择线下领取的，可以到户籍地所在区公安出入境接待大厅领取证件。",
+    "section_kind": "delivery",
+    "supports_docs": [
+      "PP002",
+      "PP003",
+      "HM002",
+      "HM003"
+    ],
+    "production_ready": false,
+    "required_limits": [
+      "same_existing_online_applicant_gate",
+      "selected_offline_pickup_at_application",
+      "hukou_district_only",
+      "production_time_is_not_end_to_end_or_delivery_guarantee",
+      "archived_marker_requires_current_applicability_review"
+    ]
+  },
+  "pdf_acquisition": {
+    "url": "https://banshi.beijing.gov.cn/pubtask/download/25a665b3-526e-42b8-87c2-b67deb392152.pdf",
+    "web_tool_status": 404,
+    "requests_status": 403,
+    "requests_response_bytes": 2473,
+    "valid_pdf_received": false,
+    "error_body_used_as_source": false,
+    "status_basis": "observed during acquisition; not retried by this verifier"
+  },
+  "active_pointer_sha256": "573e0a33c5c6f06c8506f89a2cae84a0618de236ba9dc62b37a545cf84bf835b",
+  "active_pointer_unchanged": true,
+  "current_counts": {
+    "documents": 17,
+    "sections": 136,
+    "unverified_documents": 17,
+    "references": 50,
+    "unverified_references": 50
+  },
+  "file_hashes": {
+    "evidence/BEIJING2024.txt": "4c87a061c799c383f9807d1c072b1d298425998e134fe072a26ac18af7215a2e",
+    "evidence/BEIJING2026.txt": "7fab7e4cdb0d0ee28896cf09cc248051b0eea053cfc806b02c2476c4e39d1fa1",
+    "verify_evidence.py": "ec153cb7d1705b20195fefa8029044f3424bf9ad55e9bbb8da92cdbf189f5d31",
+    "核对说明.md": "7b38683613aefdaf247a3200e2c819834d05c83fd2ad78b113c1c26bd8767d4a"
+  },
+  "model_called": false,
+  "database_access": false,
+  "network_called_by_verifier": false,
+  "answer_accuracy_or_end_to_end_test": false
+}

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>京办 · 北京证件办事助手</title>
+  <link rel="stylesheet" href="/assets/chat.css?v=clarify-20261030">
+  <script src="/assets/answer-groups.js" defer></script>
+  <script src="/assets/clarification-options.js?v=clarify-20261030" defer></script>
+  <script src="/assets/chat.js?v=clarify-20261030" defer></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="/chat" aria-label="京办首页"><span class="brand-mark">京</span><span>京办<small>北京证件办事助手</small></span></a>
+    <button id="new-chat" class="new-chat" type="button"><span aria-hidden="true">＋</span> 开始新会话</button>
+    <a href="/knowledge" style="display:block;color:#c7dfe4;margin:14px 4px;font-size:13px">资料范围与状态 ↗</a>
+    <a href="/imports" style="display:block;color:#c7dfe4;margin:14px 4px;font-size:13px">资料导入与预览 ↗</a>
+    <a href="/reviews" style="display:block;color:#c7dfe4;margin:14px 4px;font-size:13px">资料审核与发布 ↗</a>
+    <a href="/quality" style="display:block;color:#c7dfe4;margin:14px 4px;font-size:13px">问答反馈复核 ↗</a>
+    <div class="sidebar-label">当前收录范围</div>
+    <section class="scope"><h2>居住证</h2><p>首次申领 · 签注 · 地址变更</p></section>
+    <section class="scope"><h2>居民身份证</h2><p>首次申领 · 换领 · 丢失补领<br>临时居民身份证</p></section>
+    <section class="scope"><h2>出入境证件</h2><p>普通护照 · 往来港澳通行证本证<br>首次申请 · 换发 · 补发<br>签注及签证尚未收录</p></section>
+    <div class="sidebar-note"><span class="note-symbol" aria-hidden="true">i</span><div>把依据放在答案旁边<p>回答附官方来源；资料不足时，会说明仍待核对的内容。</p></div></div>
+    <div class="connection"><div><span id="health-dot" class="dot"></span><span id="health-label" role="status">正在检查连接</span></div><button id="refresh-health" type="button" aria-label="重新检查连接">↻</button></div>
+  </aside>
+  <main>
+    <header class="topbar"><div><span class="city-dot" aria-hidden="true"></span>北京市<span class="divider">/</span><strong>证件办事咨询</strong></div><span class="dev-badge">开发体验版</span></header>
+    <div class="data-note">资料仍在核验中，回答供查阅参考，具体办理要求请以主管部门当前指引为准。</div>
+    <div id="scroll-area" class="scroll-area">
+      <section id="welcome" class="welcome">
+        <div class="eyebrow"><span></span> 从一个具体问题开始</div>
+        <h1>把办事问题，<br><span>一步步问清楚。</span></h1>
+        <p class="intro">告诉我你想办什么、想了解哪一项。<br>需要补充条件时，我会先问你，再查对应资料。</p>
+        <div class="examples-label">试着这样问 <span>点击填入问题</span></div>
+        <div class="examples">
+          <button type="button" data-question="我在北京要线下签注居住证，需要什么材料？"><span class="example-icon">01</span><strong>居住证签注</strong><span>需要准备哪些材料？</span><i aria-hidden="true">↗</i></button>
+          <button type="button" data-question="我在北京，身份证到期换领，收费多少？"><span class="example-icon">02</span><strong>身份证到期换领</strong><span>先了解费用，再确认情形</span><i aria-hidden="true">↗</i></button>
+          <button type="button" data-question="我在北京首次申请普通护照，收费多少？"><span class="example-icon">03</span><strong>首次申请普通护照</strong><span>查看费用与官方依据</span><i aria-hidden="true">↗</i></button>
+        </div>
+      </section>
+      <section id="messages" class="messages" aria-label="对话记录" aria-live="polite" aria-relevant="additions"></section>
+    </div>
+    <div class="composer-area">
+      <section id="clarification-choices" class="clarification-choices" hidden aria-label="当前追问的快捷回答"><p id="clarification-hint">点击填入，可修改后发送；也可直接输入其他情况。</p><div id="clarification-buttons" class="clarification-buttons" role="group" aria-describedby="clarification-hint"></div></section>
+      <section id="pending-recovery" class="pending-recovery" hidden aria-label="待确认问题的恢复"><p id="recovery-note" role="status">上次问题的结果尚未确认。</p><button id="recover-pending" type="button">查询上次结果</button><small>查询已保存结果，不会重新提问；也可开始新会话。</small></section>
+      <form id="chat-form" class="composer">
+        <label for="question" class="sr-only">输入办事问题或补充条件</label>
+        <textarea id="question" placeholder="描述你的办事问题，或回答刚才的追问…" rows="2" maxlength="1500"></textarea>
+        <div class="composer-bottom"><span id="input-hint">Enter 发送 · Shift + Enter 换行</span><div><span id="counter">0 / 1500</span><button id="send" type="submit" disabled>发送 <span aria-hidden="true">↑</span></button></div></div>
+      </form>
+      <p id="session-note" class="session-note" role="status">本页会话可在有效期内恢复；开始新会话不沿用旧条件。</p>
+    </div>
+  </main>
+</body>
+</html>

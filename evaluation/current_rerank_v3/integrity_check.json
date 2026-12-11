@@ -1,0 +1,9 @@
+{
+  "frozen_inputs_exact": true,
+  "candidates_unchanged": true,
+  "same_candidate_sets": true,
+  "descending_rerank_scores": true,
+  "model_file_sha256_exact": true,
+  "scored_query_scopes": 86,
+  "unique_pairs": 655
+}

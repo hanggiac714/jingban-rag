@@ -1,0 +1,161 @@
+- link "欢迎进入 如何在网上办理居民身份证换领？_便民经验_首都之窗_北京市人民政府门户网站,盲人用户使用操作智能引导，请按快捷键Ctrl+Alt+R；阅读详细操作说明请按快捷键Ctrl+Alt+问号键。":
+  - /url: javascript:void(0)
+- link "首都之窗-北京市人民政府":
+  - /url: https://www.beijing.gov.cn/
+  - img "首都之窗-北京市人民政府"
+- textbox "搜索关键词"
+- link "语音搜索":
+  - /url: javascript:void(0)
+- button "Submit"
+- link "用户登录":
+  - /url: https://www.beijing.gov.cn/hudong/yonghu/uSpace
+- link "无障碍":
+  - /url: javascript:;
+- link "繁体":
+  - /url: https://www.beijing.gov.cn/gate/big5/www.beijing.gov.cn/index.html
+- generic: /
+- link "简体":
+  - /url: https://www.beijing.gov.cn/
+- link "ENGLISH":
+  - /url: http://english.beijing.gov.cn/
+- link "智能问答":
+  - /url: https://www.beijing.gov.cn/aiqa/
+- list:
+  - link "要闻动态":
+    - /url: https://www.beijing.gov.cn/ywdt/
+  - link "政务公开":
+    - /url: https://www.beijing.gov.cn/gongkai/
+  - link "政务服务":
+    - /url: https://banshi.beijing.gov.cn/
+  - link "政策服务":
+    - /url: https://www.beijing.gov.cn/zhengce/
+  - link "政民互动":
+    - /url: https://www.beijing.gov.cn/hudong/
+  - link "走进北京":
+    - /url: https://www.beijing.gov.cn/renwen/
+- link "政务服务":
+  - /url: ../../../
+- text: ">"
+- link "便民服务":
+  - /url: ../../
+- text: ">"
+- link "便民经验":
+  - /url: ../
+- heading "如何在网上办理居民身份证换领？" [level=1]:
+  - paragraph: 如何在网上办理居民身份证换领？
+- paragraph: 日期：2025-01-21 14:17 来源：北京市政务服务和数据管理局
+- generic: 分享：
+- link:
+  - /url: javascript:;
+- text: 字号：
+- link "大":
+  - /url: javascript:changeSize(18)
+- link "中":
+  - /url: javascript:changeSize(16)
+- link "小":
+  - /url: javascript:changeSize(14)
+- region "视频播放器":
+  - button "播放视频":
+    - text: 
+    - generic: 播放视频
+  - text:           
+- paragraph: 为进一步方便群众办理居民身份证换领业务，北京市公安局推出了居民身份证换领“全程网办”服务。我们将带您了解在北京市政务服务网办理居民身份证换领业务的详细步骤，帮助您轻松搞定办理流程，顺利完成办理手续。
+- paragraph:
+  - text: 第一步：登录北京市政务服务网（
+  - link "https://banshi.beijing.gov.cn/":
+    - /url: https://banshi.beijing.gov.cn/
+  - text: ），首页搜索栏中输入“身份证 换领”等关键词，点击搜索。
+- paragraph:
+  - img "如何在网上办理居民身份证换领？"
+- paragraph: 第二步：进入搜索页面，找到“对公民申请换领居民身份证进行办理”事项，点击右侧的“网上办理”。
+- paragraph:
+  - img "如何在网上办理居民身份证换领？"
+- paragraph: 第三步：选择办理区域，点击右侧的“网上办理”按钮。
+- paragraph:
+  - img "如何在网上办理居民身份证换领？"
+- paragraph: 第四步：登录成功后，仔细阅读《用户须知》，点击查看《申报须知》，勾选“本人已阅读并同意《申报须知》”，点击“进入办事”。
+- paragraph:
+  - img "如何在网上办理居民身份证换领？"
+- paragraph: 第五步：进入人脸识别环节，使用“京通”小程序扫描页面中二维码，按提示完成人脸识别。
+- paragraph:
+  - img "如何在网上办理居民身份证换领？"
+- paragraph: 第六步：进入在线填表页面，系统会自动匹配申请人姓名、公民身份号码、联系电话等信息，输入邮寄地址和详细地址，点击“下一步”。
+- paragraph:
+  - img "如何在网上办理居民身份证换领？"
+- paragraph: 第七步：核对申报信息，确认无误后，点击“提交”。
+- paragraph:
+  - img "如何在网上办理居民身份证换领？"
+- paragraph: 第八步：收到审核通过的短信提示后，您可以在北京市政务服务网用户空间“我的办件”查看办件进度，点击“查看回执”，使用微信或支付宝扫描二维码进行支付。支付成功后，等待公安机关制作证件。
+- paragraph:
+  - img "如何在网上办理居民身份证换领？"
+- paragraph:
+  - img "如何在网上办理居民身份证换领？"
+- paragraph:
+  - img "如何在网上办理居民身份证换领？"
+- paragraph: 第九步：公安机关制作证件完成后，交邮政速递送证上门，邮费到付。
+- paragraph:
+  - img "如何在网上办理居民身份证换领？"
+- generic: 如有变化，请以业务单位最新情况为准。您也可以通过页面右侧的“评价建议”功能向我们反馈。
+- generic: 阅读全文
+- iframe [id="m-iframe"]:
+  - textbox "搜索关键词"
+  - button "搜索经验"
+  - link "公积金提取":
+    - /url: bmjySearch?qt=公积金提取
+  - link "驾驶证到期更换":
+    - /url: bmjySearch?qt=驾驶证到期更换
+  - link "学法减分":
+    - /url: bmjySearch?qt=学法减分
+  - link "预约挂号":
+    - /url: bmjySearch?qt=预约挂号
+  - list:
+    - link "身份证丢失如何办理登机？":
+      - /url: https://www.beijing.gov.cn/fuwu/bmfw/bmjy/202109/t20210906_2484654.html
+    - link "如何在网上办理居民身份证补领？（电脑端）":
+      - /url: https://www.beijing.gov.cn/fuwu/bmfw/bmjy/202501/t20250121_3994966.html
+    - link "如何在网上申领临时居民身份证？":
+      - /url: https://www.beijing.gov.cn/fuwu/bmfw/bmjy/202501/t20250121_3994719.html
+  - list:
+    - link "如何线上申请第三代社保卡 民生一卡通小程序":
+      - /url: https://www.beijing.gov.cn/fuwu/bmfw/bmjy/202605/t20260506_4638357.html
+      - paragraph: 如何线上申请第三代社保卡 民生一卡通小程序
+    - link "中度以上失能老年人养老服务消费补贴如何线上代领":
+      - /url: https://www.beijing.gov.cn/fuwu/bmfw/bmjy/202604/t20260422_4602219.html
+      - paragraph: 中度以上失能老年人养老服务消费补贴如何线上代领
+    - link "城乡居民基本养老保险如何线上缴费 京通小程序":
+      - /url: https://www.beijing.gov.cn/fuwu/bmfw/bmjy/202604/t20260422_4602150.html
+      - paragraph: 城乡居民基本养老保险如何线上缴费 京通小程序
+    - link "如何开具 个人所得税纳税记录":
+      - /url: https://www.beijing.gov.cn/fuwu/bmfw/bmjy/202603/t20260319_4561700.html
+      - paragraph: 如何开具 个人所得税纳税记录
+- link "评价 建议":
+  - /url: https://www.beijing.gov.cn/hudong/yonghu/static/sdzc/wzjy/add.html?anonymous=1
+  - paragraph:
+    - generic: 评价
+    - generic: 建议
+- generic: 中国政府网及国务院部门网站
+- generic: 省（区市）政府网站
+- generic: 市级政府部门网站
+- generic: 各区政府网站
+- link "微信":
+  - /url: https://www.beijing.gov.cn/shouye/zdxx/ydb/
+- text: "|"
+- link "政务新媒体发布厅":
+  - /url: https://www.u-mei.com/staticweb/#/area/beijing
+- text: "|"
+- link "邮箱":
+  - /url: https://mail.beijing.gov.cn/coremail/login.jsp
+- link "党政机关":
+  - /url: http://bszs.conac.cn/sitename?method=show&id=17086746D1C42C2CE053022819ACAD54
+  - img "党政机关"
+- list
+- paragraph: 主办：北京市人民政府办公厅
+- paragraph: 承办：北京市政务服务和数据管理局
+- paragraph:
+  - text: 政府网站标识码：1100000088
+  - link "京公网安备 11010502039640":
+    - /url: http://www.beian.gov.cn/portal/index.do
+  - link "京ICP备05060933号":
+    - /url: https://beian.miit.gov.cn/
+- link:
+  - /url: javascript:void(0)

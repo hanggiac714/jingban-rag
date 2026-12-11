@@ -1,0 +1,806 @@
+{
+  "conditional_material_sources": [
+    {
+      "requires_facts": {
+        "age_under16": true
+      },
+      "scope": "仅在确认申请人未满16周岁时补充全国本证陪同、监护材料及复印件要求；陪同不等于代办。保留北京指南2019年后在京提交过监护凭证的条件性免交说明，不推定个人满足免交条件，不扩展签注、窗口资格或所有材料的免交。",
+      "source_id": "NHMINOR2023",
+      "supports_docs": [
+        "HM001",
+        "HM002",
+        "HM003"
+      ]
+    },
+    {
+      "requires_facts": {
+        "applicant_group": "military"
+      },
+      "scope": "仅在已确认申请人为现役军人时补充单位按人事管理权限审批出具同意办理出入境证件函的条款；原文另有未实行按需申领地区的条件，不推定个人符合该条件。不扩展签注、网办资格、派出所受理权限或境外回国手续。",
+      "source_id": "NHMIL2023",
+      "supports_docs": [
+        "HM001",
+        "HM002",
+        "HM003"
+      ]
+    },
+    {
+      "requires_facts": {
+        "applicant_group": "registered_staff"
+      },
+      "scope": "仅在已确认申请人为登记备案的国家工作人员时补充单位按人事管理权限审批出具同意办理出入境证件函的条款；原文另有未实行按需申领地区的条件，不推定个人符合该条件。不扩展签注、网办资格、派出所受理权限或境外回国手续。",
+      "source_id": "NHSTAFF2023",
+      "supports_docs": [
+        "HM001",
+        "HM002",
+        "HM003"
+      ]
+    }
+  ],
+  "districts": [
+    {
+      "confirmed_personal_acceptance": false,
+      "district": "东城区",
+      "hk_office_reference": false,
+      "hk_sources": [],
+      "passport_office_reference": true,
+      "sources": [
+        {
+          "evidence_lines": [
+            100,
+            101
+          ],
+          "snapshot_sha256": "8d89345dfde127597b415105b7367108fc90ae7278aa7ab66a46c8ca91d1d91d",
+          "source_id": "BJPPDC_OFFICE",
+          "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110101000000/5e22963d-a693-458c-80a8-b7846e8c24e9.html?locationCode=110101000000&serverType=1001"
+        }
+      ]
+    },
+    {
+      "confirmed_personal_acceptance": false,
+      "district": "丰台区",
+      "hk_office_reference": true,
+      "hk_sources": [
+        {
+          "evidence_lines": [
+            99,
+            100
+          ],
+          "snapshot_sha256": "8aa583ee213035840be359d8b926c06a429d2dc91f14765eb9de4fb43a0a9c81",
+          "source_id": "BJHMFT_OFFICE",
+          "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110106000000/8ea93e50-8b71-4f82-ace3-de59e34e5c2d.html?locationCode=110106000000&serverType=1003"
+        }
+      ],
+      "passport_office_reference": true,
+      "sources": [
+        {
+          "evidence_lines": [
+            100,
+            101
+          ],
+          "snapshot_sha256": "4d09914f2852ca44f4c83109185a3c4926c9ad3861427488390b226b8ea30eae",
+          "source_id": "BJPPFT_OFFICE",
+          "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110106000000/5400d656-e41f-434d-ae4a-df87ef612889.html?locationCode=110106000000&serverType=1003"
+        }
+      ]
+    },
+    {
+      "confirmed_personal_acceptance": false,
+      "district": "大兴区",
+      "hk_office_reference": false,
+      "hk_sources": [],
+      "passport_office_reference": true,
+      "sources": [
+        {
+          "evidence_lines": [
+            104,
+            105
+          ],
+          "snapshot_sha256": "23237f7e185f76a7e296d50d24b75a1df90ed09e6c350a3f299388e16154989f",
+          "source_id": "BJPPDX_OFFICE",
+          "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110115000000/8c32e391-7798-4b63-86d9-5eb67aea9d98.html?locationCode=110115000000&serverType=1003"
+        }
+      ]
+    },
+    {
+      "confirmed_personal_acceptance": false,
+      "district": "密云区",
+      "hk_office_reference": false,
+      "hk_sources": [],
+      "passport_office_reference": true,
+      "sources": [
+        {
+          "evidence_lines": [
+            100,
+            101
+          ],
+          "snapshot_sha256": "898c5c47575b8c94a75d0827b6a25e178f217db94771c566ddc7eb00e6383874",
+          "source_id": "BJPPMY_OFFICE",
+          "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110118000000/bbf3cb7c-2d38-4317-91e9-ff4fe6b53e36.html?locationCode=110118000000&serverType=1001"
+        }
+      ]
+    },
+    {
+      "confirmed_personal_acceptance": false,
+      "district": "平谷区",
+      "hk_office_reference": false,
+      "hk_sources": [],
+      "passport_office_reference": true,
+      "sources": [
+        {
+          "evidence_lines": [
+            99,
+            100
+          ],
+          "snapshot_sha256": "5a1eab9e5d069d7ef3d9085cf5a88a0aea2d6f2a25d9f499cbad2c95b2845b93",
+          "source_id": "BJPPPG_OFFICE",
+          "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110117000000/75a8fd87-57f8-4601-9725-bf7aca3ee02c.html?locationCode=110117000000&serverType=1001"
+        }
+      ]
+    },
+    {
+      "confirmed_personal_acceptance": false,
+      "district": "延庆区",
+      "hk_office_reference": false,
+      "hk_sources": [],
+      "passport_office_reference": true,
+      "sources": [
+        {
+          "evidence_lines": [
+            100,
+            101
+          ],
+          "snapshot_sha256": "397c4f515590d8c3f82554e2acd86ea43bae15a58f4be9a9aeb0bcada3a24e04",
+          "source_id": "BJPPYQ_OFFICE",
+          "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110119000000/2abdd8a2-f2cf-4600-99a1-8b2a2a2afd4d.html"
+        }
+      ]
+    },
+    {
+      "confirmed_personal_acceptance": false,
+      "district": "怀柔区",
+      "hk_office_reference": false,
+      "hk_sources": [],
+      "passport_office_reference": true,
+      "sources": [
+        {
+          "evidence_lines": [
+            4,
+            6,
+            8,
+            16
+          ],
+          "snapshot_sha256": "38f14b05b928b9e7a4776c540180c9bb44ab5fc408a402966cc829181aaee07a",
+          "source_id": "BJPPHR_OFFICE",
+          "url": "https://www.bjhr.gov.cn/zt/hrqzwfwtyyy/index.html"
+        }
+      ]
+    },
+    {
+      "confirmed_personal_acceptance": false,
+      "district": "房山区",
+      "hk_office_reference": false,
+      "hk_sources": [],
+      "passport_office_reference": true,
+      "sources": [
+        {
+          "evidence_lines": [
+            102,
+            103
+          ],
+          "snapshot_sha256": "f13acb73d0679120bdca7a06b74621772bb900ab2f4ae70a426bdea054cbb72e",
+          "source_id": "BJPPFS_OFFICE",
+          "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110111000000/f0afa1fa-e77a-436b-af9f-c0282dfe18c2.html?locationCode=110111000000&serverType=1001"
+        }
+      ]
+    },
+    {
+      "confirmed_personal_acceptance": false,
+      "district": "昌平区",
+      "hk_office_reference": false,
+      "hk_sources": [],
+      "passport_office_reference": true,
+      "sources": [
+        {
+          "evidence_lines": [
+            100,
+            101
+          ],
+          "snapshot_sha256": "dafc02fb3789dce40e350862c9ac451ffeb7e9b901c22c9b38827a6987655cab",
+          "source_id": "BJPPCP_OFFICE",
+          "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110114000000/2dea0131-077a-4df2-ab4e-5e5f5f648fa7.html?locationCode=110114000000&serverType=1001"
+        }
+      ]
+    },
+    {
+      "confirmed_personal_acceptance": false,
+      "district": "朝阳区",
+      "hk_office_reference": true,
+      "hk_sources": [
+        {
+          "evidence_lines": [
+            99,
+            100
+          ],
+          "snapshot_sha256": "54ad3aa02e2c1342c5367901f2c16533e3410a61a85e4ec068a1250026afd572",
+          "source_id": "BJHMCY_OFFICE",
+          "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110105000000/9afb92f3-dd8f-4e92-a68d-fe79d0351fae.html?locationCode=110105000000&serverType=1001"
+        }
+      ],
+      "passport_office_reference": true,
+      "sources": [
+        {
+          "evidence_lines": [
+            100,
+            101
+          ],
+          "snapshot_sha256": "67e843a86d787d0231fd6fc4b2e5ee5ac191010a5d4760e7c8a5b8901ab64c2b",
+          "source_id": "BJPPCY_OFFICE",
+          "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110105000000/bd502a91-2a7d-433a-8aa2-c8db47935f65.html?locationCode=110000000000"
+        }
+      ]
+    },
+    {
+      "confirmed_personal_acceptance": false,
+      "district": "海淀区",
+      "hk_office_reference": true,
+      "hk_sources": [
+        {
+          "evidence_lines": [
+            99,
+            100
+          ],
+          "snapshot_sha256": "87e4407b98da451da713c59280091f56aed21c8e9ad3462148ad081db11b9f8e",
+          "source_id": "BJHMHD_OFFICE",
+          "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110108000000/7e73038b-d6c4-413b-9a2a-8ef86dacd97a.html?locationCode=110108000000&serverType=1001"
+        }
+      ],
+      "passport_office_reference": true,
+      "sources": [
+        {
+          "evidence_lines": [
+            100,
+            101
+          ],
+          "snapshot_sha256": "c65ffcba2d4b6777252f4686c9602a5e207a807553d80d448dd033c6dae26083",
+          "source_id": "BJPPHD_OFFICE",
+          "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110108000000/3baa26df-ac34-40f0-95c6-fa03abcc5d3e.html?locationCode=110108000000"
+        }
+      ]
+    },
+    {
+      "confirmed_personal_acceptance": false,
+      "district": "石景山区",
+      "hk_office_reference": false,
+      "hk_sources": [],
+      "passport_office_reference": true,
+      "sources": [
+        {
+          "evidence_lines": [
+            63,
+            67
+          ],
+          "snapshot_sha256": "231e7dc8157d1b85ba418ff7c7ed39d951ef6f355baaf3605e5522c2474bd568",
+          "source_id": "BJPPSJS_OFFICE",
+          "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110107000000/cdffe68f-c9bb-415f-babd-5aefa0b359e2_app.html"
+        }
+      ]
+    },
+    {
+      "confirmed_personal_acceptance": false,
+      "district": "西城区",
+      "hk_office_reference": true,
+      "hk_sources": [
+        {
+          "evidence_lines": [
+            99,
+            100
+          ],
+          "snapshot_sha256": "6d769bd90eb68beb51f3b3e91b5a3dd90bece9db3188837f49b273c8ecf7db28",
+          "source_id": "BJHMXC_OFFICE",
+          "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110102000000/d43b6c14-4ad9-4ca7-b2c3-236109624710.html?locationCode=110102000000"
+        }
+      ],
+      "passport_office_reference": true,
+      "sources": [
+        {
+          "evidence_lines": [
+            100,
+            101
+          ],
+          "snapshot_sha256": "2841a67e383d051891b370bc909205211f6d95fb0403b2338058e49130fce0dd",
+          "source_id": "BJPPXC_OFFICE",
+          "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110102000000/3ef48fac-dd2f-4f36-b4af-cfda59c895c0.html?locationCode=110102000000&serverType=1003"
+        }
+      ]
+    },
+    {
+      "confirmed_personal_acceptance": false,
+      "district": "通州区",
+      "hk_office_reference": true,
+      "hk_sources": [
+        {
+          "evidence_lines": [
+            99,
+            100
+          ],
+          "snapshot_sha256": "7f934bc13e4b1285ae1d4b4f9637f7d49ba88bc108ca12b4b65ad3fcbdd6ee28",
+          "source_id": "BJHMTZ_OFFICE",
+          "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110112000000/3e1ee740-2226-4aad-b523-07ff42b992bf.html?locationCode=110112000000&serverType=1001"
+        }
+      ],
+      "passport_office_reference": true,
+      "sources": [
+        {
+          "evidence_lines": [
+            100,
+            101
+          ],
+          "snapshot_sha256": "7b6c76b9f4373adacdd112ef2e0465c8ff9d83ba94d92d947c078e2ffb421e0c",
+          "source_id": "BJPPTZ_OFFICE",
+          "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110112000000/feef0335-2877-469d-989d-ae853bdcce6a.html?locationCode=110112000000&serverType=1001"
+        }
+      ]
+    },
+    {
+      "confirmed_personal_acceptance": false,
+      "district": "门头沟区",
+      "hk_office_reference": true,
+      "hk_sources": [
+        {
+          "evidence_lines": [
+            103,
+            104
+          ],
+          "snapshot_sha256": "f0582d388d2d50f62bda0873d20c903ff2b113686309be7c07b917cba94094f4",
+          "source_id": "BJHMMTG_OFFICE",
+          "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110109000000/3db196db-180d-474f-9f01-8542a1eae9a8.html?locationCode=110109000000&serverType=1001"
+        }
+      ],
+      "passport_office_reference": true,
+      "sources": [
+        {
+          "evidence_lines": [
+            100,
+            101
+          ],
+          "snapshot_sha256": "a5f7cc6f4944de44aa627bec2e9f41e452dc0bf2915bcf594f9861da4c94ec27",
+          "source_id": "BJPPMTG_OFFICE",
+          "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110109000000/4bf71e4f-8e66-463d-8bbe-ec35662caef0.html?locationCode=110109000000&serverType=1001"
+        }
+      ]
+    },
+    {
+      "confirmed_personal_acceptance": false,
+      "district": "顺义区",
+      "hk_office_reference": false,
+      "hk_sources": [],
+      "passport_office_reference": true,
+      "sources": [
+        {
+          "evidence_lines": [
+            99,
+            100
+          ],
+          "snapshot_sha256": "54cacb7823946373a9908c3dcec4b75caa50b5d688ce9ce963934dc639b49595",
+          "source_id": "BJPPSY_OFFICE",
+          "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110113000000/b57c5adf-c70e-4471-995d-ac6bae040f2e.html?locationCode=110113000000&serverType=1001"
+        }
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "declared_missing_sections": [],
+      "doc_id": "BJ001",
+      "original_fields": {
+        "channels": true,
+        "fees": true,
+        "materials": true,
+        "procedure": false,
+        "processing_time": true
+      },
+      "scoped_supplemental_fields": [],
+      "title": "居住证申领",
+      "verified_current": false
+    },
+    {
+      "declared_missing_sections": [],
+      "doc_id": "BJ002",
+      "original_fields": {
+        "channels": true,
+        "fees": true,
+        "materials": true,
+        "procedure": false,
+        "processing_time": true
+      },
+      "scoped_supplemental_fields": [],
+      "title": "居住证签注",
+      "verified_current": false
+    },
+    {
+      "declared_missing_sections": [],
+      "doc_id": "BJ003",
+      "original_fields": {
+        "channels": true,
+        "fees": true,
+        "materials": true,
+        "procedure": false,
+        "processing_time": true
+      },
+      "scoped_supplemental_fields": [],
+      "title": "居住地址变更",
+      "verified_current": false
+    },
+    {
+      "declared_missing_sections": [],
+      "doc_id": "ID001",
+      "original_fields": {
+        "channels": true,
+        "fees": true,
+        "materials": true,
+        "procedure": true,
+        "processing_time": true
+      },
+      "scoped_supplemental_fields": [],
+      "title": "公民申领居民身份证（京籍）",
+      "verified_current": false
+    },
+    {
+      "declared_missing_sections": [
+        "fees"
+      ],
+      "doc_id": "ID002",
+      "original_fields": {
+        "channels": true,
+        "fees": false,
+        "materials": true,
+        "procedure": true,
+        "processing_time": true
+      },
+      "scoped_supplemental_fields": [
+        "fees"
+      ],
+      "title": "公民申领居民身份证（非京籍）",
+      "verified_current": false
+    },
+    {
+      "declared_missing_sections": [],
+      "doc_id": "ID003",
+      "original_fields": {
+        "channels": true,
+        "fees": true,
+        "materials": true,
+        "procedure": true,
+        "processing_time": true
+      },
+      "scoped_supplemental_fields": [
+        "procedure"
+      ],
+      "title": "公民换领居民身份证（京籍）",
+      "verified_current": false
+    },
+    {
+      "declared_missing_sections": [],
+      "doc_id": "ID004",
+      "original_fields": {
+        "channels": true,
+        "fees": true,
+        "materials": true,
+        "procedure": true,
+        "processing_time": true
+      },
+      "scoped_supplemental_fields": [
+        "processing_time"
+      ],
+      "title": "公民换领居民身份证（非京籍）",
+      "verified_current": false
+    },
+    {
+      "declared_missing_sections": [],
+      "doc_id": "ID005",
+      "original_fields": {
+        "channels": true,
+        "fees": true,
+        "materials": true,
+        "procedure": true,
+        "processing_time": true
+      },
+      "scoped_supplemental_fields": [
+        "procedure"
+      ],
+      "title": "公民补领居民身份证（京籍）",
+      "verified_current": false
+    },
+    {
+      "declared_missing_sections": [],
+      "doc_id": "ID006",
+      "original_fields": {
+        "channels": true,
+        "fees": true,
+        "materials": true,
+        "procedure": true,
+        "processing_time": true
+      },
+      "scoped_supplemental_fields": [
+        "processing_time"
+      ],
+      "title": "公民补领居民身份证（非京籍）",
+      "verified_current": false
+    },
+    {
+      "declared_missing_sections": [],
+      "doc_id": "ID007",
+      "original_fields": {
+        "channels": true,
+        "fees": true,
+        "materials": true,
+        "procedure": true,
+        "processing_time": true
+      },
+      "scoped_supplemental_fields": [],
+      "title": "公民申领临时身份证（京籍）",
+      "verified_current": false
+    },
+    {
+      "declared_missing_sections": [],
+      "doc_id": "PP001",
+      "original_fields": {
+        "channels": false,
+        "fees": true,
+        "materials": true,
+        "procedure": false,
+        "processing_time": true
+      },
+      "scoped_supplemental_fields": [
+        "procedure"
+      ],
+      "title": "护照首次申领办理材料",
+      "verified_current": false
+    },
+    {
+      "declared_missing_sections": [],
+      "doc_id": "PP002",
+      "original_fields": {
+        "channels": false,
+        "fees": true,
+        "materials": true,
+        "procedure": false,
+        "processing_time": true
+      },
+      "scoped_supplemental_fields": [
+        "eligibility",
+        "materials",
+        "notes",
+        "procedure"
+      ],
+      "title": "护照换发办理材料",
+      "verified_current": false
+    },
+    {
+      "declared_missing_sections": [],
+      "doc_id": "PP003",
+      "original_fields": {
+        "channels": false,
+        "fees": true,
+        "materials": true,
+        "procedure": false,
+        "processing_time": true
+      },
+      "scoped_supplemental_fields": [
+        "eligibility",
+        "materials",
+        "notes",
+        "procedure"
+      ],
+      "title": "护照补领办理材料",
+      "verified_current": false
+    },
+    {
+      "declared_missing_sections": [],
+      "doc_id": "HM001",
+      "original_fields": {
+        "channels": false,
+        "fees": true,
+        "materials": true,
+        "procedure": false,
+        "processing_time": true
+      },
+      "scoped_supplemental_fields": [
+        "materials",
+        "procedure"
+      ],
+      "title": "往来港澳通行证首次申领办理材料",
+      "verified_current": false
+    },
+    {
+      "declared_missing_sections": [],
+      "doc_id": "HM002",
+      "original_fields": {
+        "channels": false,
+        "fees": true,
+        "materials": true,
+        "procedure": false,
+        "processing_time": true
+      },
+      "scoped_supplemental_fields": [
+        "eligibility",
+        "materials",
+        "notes",
+        "procedure"
+      ],
+      "title": "往来港澳通行证换发办理材料",
+      "verified_current": false
+    },
+    {
+      "declared_missing_sections": [],
+      "doc_id": "HM003",
+      "original_fields": {
+        "channels": false,
+        "fees": true,
+        "materials": true,
+        "procedure": false,
+        "processing_time": true
+      },
+      "scoped_supplemental_fields": [
+        "eligibility",
+        "materials",
+        "notes",
+        "procedure"
+      ],
+      "title": "往来港澳通行证补发办理材料",
+      "verified_current": false
+    }
+  ],
+  "generated_at": "2026-10-30T17:05:57.119926+08:00",
+  "hk_office_districts": 6,
+  "manifest_sha256": "573e0a33c5c6f06c8506f89a2cae84a0618de236ba9dc62b37a545cf84bf835b",
+  "missing_hk_office_districts": [
+    "东城区",
+    "大兴区",
+    "密云区",
+    "平谷区",
+    "延庆区",
+    "怀柔区",
+    "房山区",
+    "昌平区",
+    "石景山区",
+    "顺义区"
+  ],
+  "missing_passport_office_districts": [],
+  "notes": "Office references are not complete business coverage or eligibility validation; no source was approved by generating this inventory.",
+  "outbound_full_online_procedure_available": false,
+  "outbound_partial_online_references": [
+    {
+      "full_procedure_available": false,
+      "scope": "仅开发模式护照/港澳本证换补发网办参考；不确认个人资格、不作完整材料/全程时限。流程与上传仅京籍、明确年满16周岁普通居民；有效期、指纹、具体事由和境内位置仍须核验。",
+      "source_id": "BJNETCOND",
+      "supports_docs": [
+        "PP002",
+        "PP003",
+        "HM002",
+        "HM003"
+      ]
+    },
+    {
+      "full_procedure_available": false,
+      "scope": "仅开发模式护照/港澳本证换补发网办参考；不确认个人资格、不作完整材料/全程时限。流程与上传仅京籍、明确年满16周岁普通居民；有效期、指纹、具体事由和境内位置仍须核验。",
+      "source_id": "BJNETUPLOAD",
+      "supports_docs": [
+        "PP002",
+        "PP003",
+        "HM002",
+        "HM003"
+      ]
+    },
+    {
+      "full_procedure_available": false,
+      "scope": "仅开发模式京籍、明确年满16周岁普通居民护照/港澳本证换补发的步骤与领取参考，不确认个人资格。线下领取限申办时选择该方式、到户籍地所在区大厅；不承诺任意区领取或提交后可更改方式。缴费后制证环节天数不代表提交至领证或快递送达总时限。页面含已归档图片标记，现行适用性、有效期、指纹、具体事由和境内位置仍须核验。",
+      "source_id": "BJNETFLOW",
+      "supports_docs": [
+        "PP002",
+        "PP003",
+        "HM002",
+        "HM003"
+      ]
+    },
+    {
+      "full_procedure_available": false,
+      "scope": "仅开发模式护照/港澳本证换补发网办参考；不确认个人资格、不作完整材料/全程时限。流程与上传仅京籍、明确年满16周岁普通居民；有效期、指纹、具体事由和境内位置仍须核验。",
+      "source_id": "BJNETNOTE",
+      "supports_docs": [
+        "PP002",
+        "PP003",
+        "HM002",
+        "HM003"
+      ]
+    },
+    {
+      "full_procedure_available": false,
+      "scope": "仅开发模式护照/港澳本证换补发网办参考；不确认个人资格、不作完整材料/全程时限。流程与上传仅京籍、明确年满16周岁普通居民；有效期、指纹、具体事由和境内位置仍须核验。",
+      "source_id": "NIANET2025",
+      "supports_docs": [
+        "PP002",
+        "PP003",
+        "HM002",
+        "HM003"
+      ]
+    }
+  ],
+  "overseas_scoped_references": [
+    {
+      "full_material_list_available": false,
+      "scope": "仅供已确认定居国外短期回国的中国公民查询港澳本证时参考；原通知针对在京居住华侨，未确认每位短期回国申请人满足该条件。不构成完整材料清单、年龄专项规则、个人受理资格或签注接入。",
+      "source_id": "BJOVERSEAS2026",
+      "supports_docs": [
+        "HM001",
+        "HM002",
+        "HM003"
+      ]
+    }
+  ],
+  "partial_residence_process_references": [
+    {
+      "channel": "offline",
+      "full_procedure_available": false,
+      "scope": "2016实施细则中的首次申领受理、补正、审核和制发环节参考；当前电子证领取与计时口径待核对。",
+      "source_id": "RCFLOW2016",
+      "supports_docs": [
+        "BJ001"
+      ]
+    },
+    {
+      "channel": "online",
+      "full_procedure_available": false,
+      "scope": "京通APP居住证（卡）申领操作参考；标题为居住证，结果段为电子居住登记卡，适用范围待核对。",
+      "source_id": "RCONLINE2026",
+      "supports_docs": [
+        "BJ001"
+      ]
+    },
+    {
+      "channel": "online",
+      "full_procedure_available": false,
+      "scope": "2020年电子居住证（卡）公告中明确涵盖签注、变更的基本填报与核实环节；不是现行界面逐步操作，不确认个人资格、材料清单、总时限或当前展示平台。",
+      "source_id": "RCGENERAL2020",
+      "supports_docs": [
+        "BJ002",
+        "BJ003"
+      ]
+    },
+    {
+      "channel": "online",
+      "full_procedure_available": false,
+      "scope": "仅居住证签注、地址变更的北京警务共同入口、填报上传及提交审核参考；不是完整现行逐屏流程，不确认个人资格、材料清单或领取时限。原文下载打印结果仅指户籍类证明，不适用于居住证。",
+      "source_id": "RCENTRY2026",
+      "supports_docs": [
+        "BJ002",
+        "BJ003"
+      ]
+    }
+  ],
+  "passport_office_districts": 16,
+  "production_ready": false,
+  "supplemental_records": 51,
+  "unverified_documents": [
+    "BJ001",
+    "BJ002",
+    "BJ003",
+    "ID001",
+    "ID002",
+    "ID003",
+    "ID004",
+    "ID005",
+    "ID006",
+    "ID007",
+    "PP001",
+    "PP002",
+    "PP003",
+    "HM001",
+    "HM002",
+    "HM003",
+    "OUTBOUND"
+  ],
+  "vector_documents": 17,
+  "vector_sections": 136
+}

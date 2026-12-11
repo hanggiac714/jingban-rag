@@ -1,0 +1,23 @@
+{
+  "production_ready": false,
+  "sources": [
+    {
+      "attempted_at": "2026-10-30T00:40:19.299173+00:00",
+      "error_type": "SSLError",
+      "method": "requests_with_existing_environment_proxy",
+      "source_id": "BJ001",
+      "success": false,
+      "tls_verification": true,
+      "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/blzn/201806/t20180622_1857738.html"
+    },
+    {
+      "attempted_at": "2026-10-30T00:40:19.456322+00:00",
+      "error_type": "SSLError",
+      "method": "requests_with_existing_environment_proxy",
+      "source_id": "RESRULE2016",
+      "success": false,
+      "tls_verification": true,
+      "url": "https://gaj.beijing.gov.cn/wsgs/2024zcwj/xzgfxwj/202407/t20240701_3734654.html"
+    }
+  ]
+}

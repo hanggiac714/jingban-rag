@@ -1,0 +1,58 @@
+[
+  {
+    "source_id": "PP001",
+    "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/hz/blzn/201905/t20190522_1845633.html",
+    "title": "护照首次申领办理材料",
+    "snapshot_path": "evidence/PP001.txt",
+    "checked_on": "2026-10-27",
+    "expected_lines": 60
+  },
+  {
+    "source_id": "PP002",
+    "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/hz/blzn/201905/t20190522_1845634.html",
+    "title": "护照换发办理材料",
+    "snapshot_path": "evidence/PP002.txt",
+    "checked_on": "2026-10-27",
+    "expected_lines": 74
+  },
+  {
+    "source_id": "PP003",
+    "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/hz/blzn/201905/t20190522_1845635.html",
+    "title": "护照补领办理材料",
+    "snapshot_path": "evidence/PP003.txt",
+    "checked_on": "2026-10-27",
+    "expected_lines": 62
+  },
+  {
+    "source_id": "HM001",
+    "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/ga/blzn/201905/t20190522_1845653.html",
+    "title": "往来港澳通行证首次申领办理材料",
+    "snapshot_path": "evidence/HM001.txt",
+    "checked_on": "2026-10-27",
+    "expected_lines": 68
+  },
+  {
+    "source_id": "HM002",
+    "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/ga/blzn/201905/t20190522_1845655.html",
+    "title": "往来港澳通行证换发办理材料",
+    "snapshot_path": "evidence/HM002.txt",
+    "checked_on": "2026-10-27",
+    "expected_lines": 64
+  },
+  {
+    "source_id": "HM003",
+    "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/ga/blzn/201905/t20190522_1845654.html",
+    "title": "往来港澳通行证补发办理材料",
+    "snapshot_path": "evidence/HM003.txt",
+    "checked_on": "2026-10-27",
+    "expected_lines": 62
+  },
+  {
+    "source_id": "OUTBOUND",
+    "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/",
+    "title": "出境游办证全攻略：通用渠道与网办范围",
+    "snapshot_path": "evidence/OUTBOUND.txt",
+    "checked_on": "2026-10-27",
+    "expected_lines": 328
+  }
+]

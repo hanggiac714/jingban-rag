@@ -1,0 +1,53 @@
+[
+  {
+    "id": "ISSUE-001",
+    "kind": "archive_status",
+    "documents": ["BJ001", "BJ002", "BJ003"],
+    "finding": "Extracted text contains an archive image label; actual rendered visibility and archive date have not been verified.",
+    "status": "unresolved",
+    "blocks_current_guidance": true,
+    "next_action": "Inspect rendered page and original HTML/CSS in a network environment able to reach the official host."
+  },
+  {
+    "id": "ISSUE-002",
+    "kind": "cross_source_condition_mismatch",
+    "documents": ["BJ001", "CROSSCHECK1"],
+    "finding": "The topic guide and Chaoyang formal matter page describe the registration-card time condition differently. The two routes may differ; do not resolve automatically.",
+    "evidence": [
+      {"snapshot_path": "evidence/BJ001.txt", "line_start": 15, "line_end": 19},
+      {"snapshot_path": "evidence/CROSSCHECK1.txt", "line_start": 38, "line_end": 39}
+    ],
+    "status": "unresolved",
+    "blocks_current_guidance": true,
+    "next_action": "Verify current scenario-specific official guidance. Do not use page date or field VERSION alone to decide precedence."
+  },
+  {
+    "id": "ISSUE-003",
+    "kind": "dynamic_materials_incomplete",
+    "documents": ["CROSSCHECK1"],
+    "finding": "Extracted formal matter page has empty materials tables and a no-materials label alongside scenario-selection controls.",
+    "evidence": [{"snapshot_path": "evidence/CROSSCHECK1.txt", "line_start": 110, "line_end": 137}],
+    "status": "unresolved",
+    "blocks_current_guidance": true,
+    "next_action": "Expand scenario selections in browser or verify an official print/export version. Do not infer that no materials are required."
+  },
+  {
+    "id": "ISSUE-004",
+    "kind": "historical_partial_corroboration",
+    "documents": ["BJ003", "CROSSCHECK2"],
+    "finding": "A 2019 police response broadly supports address-change processing, but does not verify all detailed requirements or establish current validity.",
+    "evidence": [{"snapshot_path": "evidence/CROSSCHECK2.txt", "line_start": 12, "line_end": 13}],
+    "status": "partial_corroboration",
+    "blocks_current_guidance": false,
+    "next_action": "Keep as historical support only; locate a current applicable source."
+  },
+  {
+    "id": "ISSUE-005",
+    "kind": "local_network",
+    "documents": ["BJ001", "BJ002", "BJ003"],
+    "finding": "Python urllib and Windows curl failed TLS connection attempts; an in-app browser visit reported ERR_CONNECTION_CLOSED. Web reading tool extraction works.",
+    "status": "unresolved",
+    "blocks_current_guidance": false,
+    "next_action": "Use labeled extracted-text snapshots for offline development; retry original HTML acquisition in a working network environment."
+  }
+]

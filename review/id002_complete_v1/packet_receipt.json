@@ -1,0 +1,246 @@
+{
+  "active_pointer_sha256": "573e0a33c5c6f06c8506f89a2cae84a0618de236ba9dc62b37a545cf84bf835b",
+  "active_pointer_unchanged": true,
+  "candidate_id": "21ad6ce3cb9bed340b3f0f9371dc7d1555e3356914bde2067c4afb0f81f0e020",
+  "documents": 17,
+  "field_text_equal_to_active": {
+    "delivery": true,
+    "eligibility": true,
+    "locations": true,
+    "materials": true,
+    "procedure": true,
+    "processing_time": true
+  },
+  "independent_evaluation": false,
+  "introduction_manually_classified": true,
+  "new_official_documents": 0,
+  "parser_candidate_id": "43ea1e456288cb840803bdc6a056bd11b9e0c6f32b15d9b469f539cf779e889c",
+  "production_ready": false,
+  "release_block_reason": "发布被阻止：所有文档必须解除阻断项并逐一审核通过",
+  "review": {
+    "candidate_id": "21ad6ce3cb9bed340b3f0f9371dc7d1555e3356914bde2067c4afb0f81f0e020",
+    "checks": {},
+    "decision": "reject",
+    "doc_id": "ID002",
+    "manifest_sha256": "35d80d344221d7751f46149d236aeedef8c42a602d7797fc5001a2dad816dc19",
+    "note": "退回补证：原始HTML两次来源下载均403，归档标识实际显示未确认；合法稳定就业/就学/居住证明细目未核实。正文六类字段与原指南一致，不作新增现行政策或新增指南发布。",
+    "reviewed_at": "2026-10-29T14:36:42.581397+00:00",
+    "reviewer": "Codex辅助整理（非独立政策审核）"
+  },
+  "sections": 136,
+  "source_reused": true,
+  "status": {
+    "candidate_id": "21ad6ce3cb9bed340b3f0f9371dc7d1555e3356914bde2067c4afb0f81f0e020",
+    "documents": [
+      {
+        "approved": false,
+        "blockers": [
+          "archive_visibility_unverified",
+          "current_applicability_unverified",
+          "current_validity_unverified",
+          "raw_html_unavailable"
+        ],
+        "decision": "pending",
+        "doc_id": "BJ001",
+        "title": "居住证申领"
+      },
+      {
+        "approved": false,
+        "blockers": [
+          "archive_visibility_unverified",
+          "current_applicability_unverified",
+          "current_validity_unverified",
+          "raw_html_unavailable"
+        ],
+        "decision": "pending",
+        "doc_id": "BJ002",
+        "title": "居住证签注"
+      },
+      {
+        "approved": false,
+        "blockers": [
+          "archive_visibility_unverified",
+          "current_applicability_unverified",
+          "current_validity_unverified",
+          "raw_html_unavailable"
+        ],
+        "decision": "pending",
+        "doc_id": "BJ003",
+        "title": "居住地址变更"
+      },
+      {
+        "approved": false,
+        "blockers": [
+          "archive_visibility_unverified",
+          "current_validity_unverified"
+        ],
+        "decision": "pending",
+        "doc_id": "ID001",
+        "title": "公民申领居民身份证（京籍）"
+      },
+      {
+        "approved": false,
+        "blockers": [
+          "archive_visibility_unverified",
+          "current_validity_unverified"
+        ],
+        "decision": "pending",
+        "doc_id": "ID003",
+        "title": "公民换领居民身份证（京籍）"
+      },
+      {
+        "approved": false,
+        "blockers": [
+          "archive_visibility_unverified",
+          "current_validity_unverified"
+        ],
+        "decision": "pending",
+        "doc_id": "ID004",
+        "title": "公民换领居民身份证（非京籍）"
+      },
+      {
+        "approved": false,
+        "blockers": [
+          "archive_visibility_unverified",
+          "current_validity_unverified"
+        ],
+        "decision": "pending",
+        "doc_id": "ID005",
+        "title": "公民补领居民身份证（京籍）"
+      },
+      {
+        "approved": false,
+        "blockers": [
+          "archive_visibility_unverified",
+          "current_validity_unverified"
+        ],
+        "decision": "pending",
+        "doc_id": "ID006",
+        "title": "公民补领居民身份证（非京籍）"
+      },
+      {
+        "approved": false,
+        "blockers": [
+          "archive_visibility_unverified",
+          "current_validity_unverified"
+        ],
+        "decision": "pending",
+        "doc_id": "ID007",
+        "title": "公民申领临时身份证（京籍）"
+      },
+      {
+        "approved": false,
+        "blockers": [
+          "archive_visibility_unverified",
+          "current_applicability_unverified",
+          "current_validity_unverified",
+          "materials_completeness_unverified",
+          "raw_html_unavailable"
+        ],
+        "decision": "pending",
+        "doc_id": "PP001",
+        "title": "护照首次申领办理材料"
+      },
+      {
+        "approved": false,
+        "blockers": [
+          "archive_visibility_unverified",
+          "current_applicability_unverified",
+          "current_validity_unverified",
+          "materials_completeness_unverified",
+          "raw_html_unavailable"
+        ],
+        "decision": "pending",
+        "doc_id": "PP002",
+        "title": "护照换发办理材料"
+      },
+      {
+        "approved": false,
+        "blockers": [
+          "archive_visibility_unverified",
+          "current_applicability_unverified",
+          "current_validity_unverified",
+          "materials_completeness_unverified",
+          "raw_html_unavailable"
+        ],
+        "decision": "pending",
+        "doc_id": "PP003",
+        "title": "护照补领办理材料"
+      },
+      {
+        "approved": false,
+        "blockers": [
+          "archive_visibility_unverified",
+          "current_applicability_unverified",
+          "current_validity_unverified",
+          "fee_text_typo_requires_review",
+          "historical_note_requires_review",
+          "materials_completeness_unverified",
+          "raw_html_unavailable"
+        ],
+        "decision": "pending",
+        "doc_id": "HM001",
+        "title": "往来港澳通行证首次申领办理材料"
+      },
+      {
+        "approved": false,
+        "blockers": [
+          "archive_visibility_unverified",
+          "current_applicability_unverified",
+          "current_validity_unverified",
+          "fee_text_typo_requires_review",
+          "materials_completeness_unverified",
+          "raw_html_unavailable"
+        ],
+        "decision": "pending",
+        "doc_id": "HM002",
+        "title": "往来港澳通行证换发办理材料"
+      },
+      {
+        "approved": false,
+        "blockers": [
+          "archive_visibility_unverified",
+          "current_applicability_unverified",
+          "current_validity_unverified",
+          "fee_text_typo_requires_review",
+          "materials_completeness_unverified",
+          "raw_html_unavailable"
+        ],
+        "decision": "pending",
+        "doc_id": "HM003",
+        "title": "往来港澳通行证补发办理材料"
+      },
+      {
+        "approved": false,
+        "blockers": [
+          "archive_visibility_unverified",
+          "current_applicability_unverified",
+          "current_validity_unverified",
+          "materials_completeness_unverified",
+          "raw_html_unavailable"
+        ],
+        "decision": "pending",
+        "doc_id": "OUTBOUND",
+        "title": "出境游办证全攻略：通用渠道与网办范围"
+      },
+      {
+        "approved": false,
+        "blockers": [
+          "applicable_scope_unverified",
+          "archive_marker_requires_visual_check",
+          "archive_visibility_unverified",
+          "current_applicability_unverified",
+          "current_validity_unverified",
+          "materials_completeness_unverified",
+          "parser_preview_requires_review",
+          "raw_html_unavailable",
+          "supporting_material_examples_unverified"
+        ],
+        "decision": "reject",
+        "doc_id": "ID002",
+        "title": "公民申领居民身份证（非京籍）"
+      }
+    ],
+    "release_allowed": false
+  }
+}

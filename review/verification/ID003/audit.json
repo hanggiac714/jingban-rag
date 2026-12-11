@@ -1,0 +1,116 @@
+{
+  "access_limitations": [
+    "浏览器访问官方指南返回ERR_CONNECTION_CLOSED，未绕过警告或关闭TLS校验",
+    "实际运行环境DNS返回198.18网段地址；使用既有代理只读访问两个官方地址均返回403，未修改网络设置",
+    "简洁版和打印版图标链接仅返回图片，未取得可读打印正文",
+    "搜索索引与直接打开的提取内容不同，搜索索引线索不是实时展开材料的证据",
+    "网页文字提取不等于原始HTML或动态状态证据"
+  ],
+  "applicable_scope": {
+    "document_type": "identity_card",
+    "hukou": "beijing",
+    "operation": "renewal",
+    "region": {
+      "city": "北京市",
+      "district": null
+    }
+  },
+  "checked_on": "2026-10-27",
+  "doc_id": "ID003",
+  "document_text_sha256": "a62f3c1c99eaa911c870f8e8514ad82e40143649727d62bce7a6f7541aca685c",
+  "findings": [
+    {
+      "conclusion": "专题指南与区级搜索索引均出现原身份证和未成年人监护人身份证要求；直接打开的区级页面却含情形选择与无材料占位，尚未实时展开完整清单，不能推断无需材料。",
+      "source_ids": [
+        "CITY",
+        "DAXING",
+        "DAXING_INDEX"
+      ],
+      "status": "partially_crosschecked",
+      "topic": "材料"
+    },
+    {
+      "conclusion": "原指南仍区分损坏与其他原因的工本费；区级搜索索引另有减免线索，适用人群、凭证和当前有效性待核实，不能扩展为所有人无例外收费。其他服务费用也未完成核验。",
+      "source_ids": [
+        "CITY",
+        "SHIJINGSHAN_INDEX"
+      ],
+      "status": "exemptions_require_review",
+      "topic": "费用"
+    },
+    {
+      "conclusion": "专题指南与区级事项均含十个工作日，但区级承诺限定办理环节，不能把它当作跨来源证明整个拿证周期。",
+      "source_ids": [
+        "CITY",
+        "DAXING",
+        "SHIJINGSHAN"
+      ],
+      "status": "scope_requires_review",
+      "topic": "时限"
+    },
+    {
+      "conclusion": "专题与目录提取结果均带归档图像文字；浏览器直接访问连接关闭，未核实实际显示。既不能判定整页失效，也不能标为未归档。",
+      "source_ids": [
+        "CITY",
+        "INDEX"
+      ],
+      "status": "unresolved",
+      "topic": "归档状态"
+    },
+    {
+      "conclusion": "当前目录仍链接该指南，但被收录与页面日期均不足以单独证明所有字段现行有效。",
+      "source_ids": [
+        "CITY",
+        "INDEX"
+      ],
+      "status": "unresolved",
+      "topic": "当前适用性"
+    }
+  ],
+  "grants_approval": false,
+  "review_state": "needs_review",
+  "sources": [
+    {
+      "snapshot_path": "review/verification/ID003/evidence/CITY.json",
+      "snapshot_sha256": "b334dc1ff9033ecdbcab4784958169d6955f943f1752726c41c1f31ce99cf5f8",
+      "source_id": "CITY",
+      "title": "京籍换领专题指南",
+      "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/sfz/blzn/201806/t20180622_1857526.html"
+    },
+    {
+      "snapshot_path": "review/verification/ID003/evidence/INDEX.json",
+      "snapshot_sha256": "d3a53db41a62282d4c2a94c9838f14d9483fea042263212400f11e1e24eae121",
+      "source_id": "INDEX",
+      "title": "身份证办理指南目录",
+      "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/sfz/blzn/"
+    },
+    {
+      "snapshot_path": "review/verification/ID003/evidence/DAXING.json",
+      "snapshot_sha256": "7ec0cf10a51a63294825565fb1d2006952df95ab56b8d3cc8d440bf5ceafdbaf",
+      "source_id": "DAXING",
+      "title": "大兴区换领事项页",
+      "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110115000000/997e82c1-a8dd-4451-935b-a0675b72515f.html?locationCode=110115000000"
+    },
+    {
+      "snapshot_path": "review/verification/ID003/evidence/SHIJINGSHAN.json",
+      "snapshot_sha256": "dc0292a375685feecd8e09513ab0e67d36b7ba18f5373ba88688ccfb74752f66",
+      "source_id": "SHIJINGSHAN",
+      "title": "石景山区换领事项页",
+      "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110107000000/c3f0e96a-cbb9-4a8a-bf06-d4c7424d4339.html?locationCode=110107000000"
+    },
+    {
+      "snapshot_path": "review/verification/ID003/evidence/DAXING_INDEX.json",
+      "snapshot_sha256": "34aef081935fbec76a6c7ff68606195116065b08df55da9319092190dc07a426",
+      "source_id": "DAXING_INDEX",
+      "title": "大兴区事项搜索索引材料线索",
+      "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110115000000/997e82c1-a8dd-4451-935b-a0675b72515f.html?locationCode=110115000000"
+    },
+    {
+      "snapshot_path": "review/verification/ID003/evidence/SHIJINGSHAN_INDEX.json",
+      "snapshot_sha256": "ec636fce29b4ae15ee21f7662591c805303b73570c02f105776437527768454a",
+      "source_id": "SHIJINGSHAN_INDEX",
+      "title": "石景山区事项搜索索引减免线索",
+      "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110107000000/c3f0e96a-cbb9-4a8a-bf06-d4c7424d4339.html?locationCode=110107000000"
+    }
+  ]
+}

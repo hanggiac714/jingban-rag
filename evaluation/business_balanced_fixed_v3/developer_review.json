@@ -1,0 +1,117 @@
+{
+  "report_sha256": "8eb025c7c6d4db0b9c4d5325c2ba7fe6bf1b28cce5ff275a748e747aa45ed399",
+  "independent_review": false,
+  "reviewer": "current_development_assistant",
+  "reviewer_relationship": "same_assistant_authored_cases_and_reviewed_responses",
+  "scope": "developer_business_review_not_accuracy",
+  "decision_counts": {
+    "passed": 12,
+    "passed_with_wording_limit": 1
+  },
+  "items": [
+    {
+      "case_id": "BAL-ID-01",
+      "turn": 1,
+      "request_id": "88146e71-76af-4281-aa6d-19dfdbea240e",
+      "decision": "passed",
+      "notes": "损坏费用40元/证。",
+      "response_sha256": "d80fedac489235a010d842cfe1d386114e1ef9b06ffe75a37db3957afca8b55c"
+    },
+    {
+      "case_id": "BAL-ID-01",
+      "turn": 2,
+      "request_id": "7e2a9643-50d8-4003-a21a-4ff5089c34c2",
+      "decision": "passed",
+      "notes": "更正为到期20元/证，原因expired与channel=offline均已保存。",
+      "response_sha256": "965a78dfd9dd92cc0c4b2aaddd60c18b487f2134e48dfb77ef4f4854aac28b5f"
+    },
+    {
+      "case_id": "BAL-ID-02",
+      "turn": 1,
+      "request_id": "92459dba-2fef-4aa7-aa84-ba2facc078ac",
+      "decision": "passed",
+      "notes": "非京籍补领40元/证，ID006取证。",
+      "response_sha256": "3d2948bf29bb646888f205c276382fe8f7667d0b44de6ca927aa6b5919c53e65"
+    },
+    {
+      "case_id": "BAL-RC-01",
+      "turn": 1,
+      "request_id": "faafa075-4b12-4421-8cc8-ccbdc8173a7b",
+      "decision": "passed",
+      "notes": "借住地址变更材料保留缺口，费用独立回答。",
+      "response_sha256": "c43cfb565f3a576dadbffdc337d25c1c7038bf5b03117fcbf966551cf36d2280"
+    },
+    {
+      "case_id": "BAL-RC-02",
+      "turn": 1,
+      "request_id": "a17f0d15-bb01-4ae2-b921-e7138c97f0f6",
+      "decision": "passed_with_wording_limit",
+      "notes": "识别本人办理且无重复追问；住址未变免住所证明、不收费、审核通过起8工作日。签注后居住证是比来源查看居住证更具体的修饰，保留措辞限制。",
+      "response_sha256": "b89e9d6505d1788b960df07c5ac6588db16714f6df3992c541186666b5ee82a0"
+    },
+    {
+      "case_id": "BAL-RC-02",
+      "turn": 2,
+      "request_id": "c6ab7310-3c25-4ef9-af73-bc7dad1bf73c",
+      "decision": "passed",
+      "notes": "完整更换为网上材料/步骤，仅保留两主题和缺口；无旧费用时限。",
+      "response_sha256": "4d11497a2f2206c0baa4a26bfe2328439222c517d4b876167bd4ec5e46fc23c6"
+    },
+    {
+      "case_id": "BAL-PP-01",
+      "turn": 1,
+      "request_id": "59c95c8e-a5f6-42c2-97b5-396c879a7c80",
+      "decision": "passed",
+      "notes": "年龄必要追问。",
+      "response_sha256": "fab8fee087d00a4dfc1729efd272cce977923fd68eb67e8a64c9c0b121fcfad2"
+    },
+    {
+      "case_id": "BAL-PP-01",
+      "turn": 2,
+      "request_id": "c1ae3f58-1126-468f-9dc6-e7badd6edde1",
+      "decision": "passed",
+      "notes": "人员类别必要追问。",
+      "response_sha256": "74a38c697de8b190f2889f23f25277636de0ae37c1633bc9458ac1f5c21b06c1"
+    },
+    {
+      "case_id": "BAL-PP-01",
+      "turn": 3,
+      "request_id": "86a75440-beef-46a8-8e95-14cc62560b7d",
+      "decision": "passed",
+      "notes": "原文展示批准的其他材料和临时身份证条件；普通成人未混监护、特殊人员条款；来源仍待核验。",
+      "response_sha256": "71eb0f5452514dd78041c41a6fc10fcc2c866ecd80c3f54028e3191502c825cd"
+    },
+    {
+      "case_id": "BAL-PP-02",
+      "turn": 1,
+      "request_id": "f699c1af-cc70-4394-96c1-602db8237c87",
+      "decision": "passed",
+      "notes": "首次全程网办不套换补发或现场材料流程。",
+      "response_sha256": "476c6fb5a113572f18d586317ba9f807581a8fc1fa5cf6da89a328ff8718c12a"
+    },
+    {
+      "case_id": "BAL-PP-02",
+      "turn": 2,
+      "request_id": "114372e6-88cb-40dc-af93-5884b63a912b",
+      "decision": "passed",
+      "notes": "费用120元/本与成人10年分别绑定原文，未再出现未成年5年分支或有效期错误引用费用来源。",
+      "response_sha256": "4078033ce5d1f612f555e3375027ba2678b640184ff2ff23fd71c307238653de"
+    },
+    {
+      "case_id": "BAL-HM-01",
+      "turn": 1,
+      "request_id": "6270e344-375f-465a-9fd6-33fd8253b992",
+      "decision": "passed",
+      "notes": "换发原证、身份件复制及条件材料保留正确。",
+      "response_sha256": "7c88defcffb9d8305a432e576413023320ad18eb355e2cddd5c6d8bb74225aca"
+    },
+    {
+      "case_id": "BAL-HM-02",
+      "turn": 1,
+      "request_id": "cfd2a427-c9cb-487a-b2ec-2b5ea70680de",
+      "decision": "passed",
+      "notes": "签注范围外不套本证步骤。",
+      "response_sha256": "10d45fada9b46ce77d28f249c0e11bdc8ba53fe5dc03bbc62790cc4707bda827"
+    }
+  ]
+}

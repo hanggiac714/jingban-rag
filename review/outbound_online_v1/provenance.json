@@ -1,0 +1,95 @@
+{
+  "checked_on": "2026-10-29",
+  "artifact_type": "editor_authored_summary_not_official_original",
+  "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202606/t20260603_4684029.html",
+  "source_title": "下班也能办证！北京朝阳区出入境夜间延时专场上线→",
+  "page_date": "2026-06-03",
+  "page_source": "北京朝阳；首都之窗转载",
+  "acquisition": "web_tool_readable_text; local HTTPS fetch blocked by public-IP validation",
+  "raw_html_available": false,
+  "line_basis": "网页工具189行文本视图，不是HTML行号；摘要是编辑整理，非逐字转录",
+  "mapping": {
+    "eligibility": [
+      127,
+      144,
+      146,
+      148,
+      150,
+      154
+    ],
+    "materials": [
+      135
+    ],
+    "procedure": [
+      131,
+      133,
+      135,
+      137,
+      138
+    ],
+    "notes": [
+      127,
+      158,
+      160
+    ]
+  },
+  "archive_visibility": "L186有Image:已归档文本，实际可见状态未视觉核实",
+  "corroboration": [
+    {
+      "url": "https://s.nia.gov.cn/mps/views/hbf/hbf-sqxz.html",
+      "acquisition": "search_index_only; direct open returned 404",
+      "page_date": null,
+      "difference": "人员限定为登记备案国家工作人员，明确境内不含港澳台；搜索索引不视为成功取得原网页"
+    },
+    {
+      "url": "https://www.nia.gov.cn/n741435/n1194535/n1762482/n1762703/index.html",
+      "acquisition": "web_tool_readable_text",
+      "page_date": null,
+      "support": "L5-L6讨论试点扩大到50城，北京页面20城总数不采用"
+    }
+  ],
+  "excluded": [
+    {
+      "lines": [
+        38,
+        55
+      ],
+      "reason": "6月3日至7月8日六场夜间活动已结束，不作长期免预约/窗口时间"
+    },
+    {
+      "lines": [
+        94,
+        104
+      ],
+      "reason": "自助签注设备不是人工窗口；签注未接入业务"
+    },
+    {
+      "lines": [
+        109
+      ],
+      "reason": "20城总数与国家移民管理局后续说明不一致"
+    },
+    {
+      "lines": [
+        140
+      ],
+      "reason": "3个工作日限定缴费后制证邮寄环节，不是收到证件/全程时限；未导入"
+    },
+    {
+      "lines": [
+        113
+      ],
+      "reason": "台湾通行证不扩入当前项目范围"
+    }
+  ],
+  "unresolved": [
+    "官方原始HTML",
+    "归档可见性",
+    "现行性",
+    "国家工作人员口径",
+    "完整材料/特殊人群",
+    "事项路由映射与调用范围验收"
+  ],
+  "routing": "new generic pilot doc ID, not wired into dialogue routing",
+  "publication": "draft_only_not_approved_not_indexed_not_active"
+}

@@ -1,0 +1,87 @@
+{
+  "access_limitations": [
+    "两个专题源的项目下载器均因非公网DNS拒绝；未关闭公网、重定向或TLS校验。",
+    "浏览器访问HM001返回ERR_CONNECTION_CLOSED，未取得截图或动态展开。",
+    "选定摘录不是原始HTML，搜索索引不是实时材料清单；网页内部版本字段不当作政策生效日期。"
+  ],
+  "applicable_scope": {
+    "document_type": "hk_macao_permit",
+    "hukou": null,
+    "operation": "initial",
+    "region": {
+      "city": "北京市",
+      "district": null
+    }
+  },
+  "checked_on": "2026-10-29",
+  "doc_id": "HM001",
+  "document_text_sha256": "dacdbd7335522098292cb76e064b5c4c74b19671e74c16f76838e61e9d4f4f23",
+  "findings": [
+    {
+      "conclusion": "身份证件复制、未成年人陪同、军人及工作人员等条件有跨来源对照；过期重新申领与首次从未申领需要区分，不代表北京全部情形完整。",
+      "source_ids": [
+        "CITY",
+        "NATIONAL"
+      ],
+      "status": "partially_crosschecked",
+      "topic": "材料条件"
+    },
+    {
+      "conclusion": "直接文字提取与搜索索引的材料表不同，非本市户籍等分支需实际展开核对；不得将占位解释为无需材料或索引解释为已实时核实。",
+      "source_ids": [
+        "PORTAL",
+        "PORTAL_INDEX"
+      ],
+      "status": "unresolved",
+      "topic": "动态材料完整性"
+    },
+    {
+      "conclusion": "政务事项时限有环节限定，不能与专题天数相同就确认为完整拿证承诺；市级机构业务范围不可泛化为所有区窗口。",
+      "source_ids": [
+        "PORTAL"
+      ],
+      "status": "scope_requires_review",
+      "topic": "时限与窗口范围"
+    },
+    {
+      "conclusion": "文字提取含归档图像标识，本机未取得原始HTML且浏览器连接关闭；既不能宣布页面失效，也不能标记未归档或已验证现行。",
+      "source_ids": [
+        "CITY"
+      ],
+      "status": "unresolved",
+      "topic": "归档与现行性"
+    }
+  ],
+  "grants_approval": false,
+  "review_state": "needs_review",
+  "sources": [
+    {
+      "snapshot_path": "review/verification/HM001/evidence/CITY.json",
+      "snapshot_sha256": "a605476fb62431ef94de93820dabf7701e6da2cf02dfe934e21cc9f1abbeefc3",
+      "source_id": "CITY",
+      "title": "北京港澳本证首次申领专题指南",
+      "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/cjybz/ga/blzn/201905/t20190522_1845653.html"
+    },
+    {
+      "snapshot_path": "review/verification/HM001/evidence/NATIONAL.json",
+      "snapshot_sha256": "d02aa8861f3d70298dbab7770cf691036bec3be11d5756da980d31a0197e4d75",
+      "source_id": "NATIONAL",
+      "title": "国家移民管理局港澳通行证和签注指南（仅核对本证字段）",
+      "url": "https://www.nia.gov.cn/n741445/n741604/n1787214/c1817874/content.html"
+    },
+    {
+      "snapshot_path": "review/verification/HM001/evidence/PORTAL.json",
+      "snapshot_sha256": "b7adc9d6b273fa9f820f8d9a1548aa7423997dc6507e7adc21be882665d91fad",
+      "source_id": "PORTAL",
+      "title": "北京市级申办港澳通行证政务事项文字提取",
+      "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110000000000/a3b7e06c-e60a-4251-bcff-d816333aa8f0.html"
+    },
+    {
+      "snapshot_path": "review/verification/HM001/evidence/PORTAL_INDEX.json",
+      "snapshot_sha256": "20baf1f8475ac8318f62f16d1b402ab4af2f628ee832d4583d7d105eb9409efa",
+      "source_id": "PORTAL_INDEX",
+      "title": "同一港澳事项的搜索索引材料线索",
+      "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110000000000/a3b7e06c-e60a-4251-bcff-d816333aa8f0.html?locationCode=110000000000"
+    }
+  ]
+}

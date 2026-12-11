@@ -1,0 +1,31 @@
+{
+  "active_documents": 17,
+  "active_pointer_sha256": "573e0a33c5c6f06c8506f89a2cae84a0618de236ba9dc62b37a545cf84bf835b",
+  "active_pointer_unchanged": true,
+  "active_sections": 136,
+  "bge_loaded_by_script": false,
+  "candidate_documents": 18,
+  "candidate_id": "f22d2ed1d74783ab2687f9b00dca39fe111d04563ea0c75c35f0aa023a78bb84",
+  "candidate_sections": 137,
+  "card_paths": 3,
+  "checked_on": "2026-10-30",
+  "database_access": false,
+  "excerpt_not_full_page": true,
+  "existing_guide_snapshot_sha256": "bb8b920e1c8eb47f886365a6d896132147364006c2a612bae82ad911120f59d6",
+  "model_called": false,
+  "new_raw_html_pages": 0,
+  "new_staged_sources": 1,
+  "production_ready": false,
+  "release_allowed": false,
+  "review_event": {
+    "candidate_id": "f22d2ed1d74783ab2687f9b00dca39fe111d04563ea0c75c35f0aa023a78bb84",
+    "checks": {},
+    "decision": "reject",
+    "doc_id": "RESAPP2026",
+    "manifest_sha256": "34ab1c7388aa0cc14f23cd81c4b2c35be5b0202c4e1f72efce44cc4a1605cb31",
+    "note": "仅网页工具原文选段，不是原始HTML或完整指南；标题居住证而末步称居住登记卡，证件范围及8工作日起算含义需核验。可作入口和申请步骤线索，不批准接入默认问答。",
+    "reviewed_at": "2026-10-30T00:42:42.186424+00:00",
+    "reviewer": "Codex辅助整理（非独立政策审核）"
+  },
+  "runtime_chat_tested": false
+}

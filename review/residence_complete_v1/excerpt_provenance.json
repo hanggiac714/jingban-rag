@@ -1,0 +1,22 @@
+{
+  "checked_on": "2026-10-30",
+  "full_page": false,
+  "last_step_document_type_conflict": true,
+  "method": "web_tool_selected_text_transcription",
+  "original_html_available": false,
+  "page_date": "2026-08-20",
+  "reason": "TLS connection failures recorded separately; excerpt is not raw HTML or complete official guide",
+  "sha256": "bc0eb11712a9a68065ce2b56ce29bcefcba74f023015c6a309b69d6150df8ced",
+  "source_id": "RESAPP2026",
+  "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202608/t20260820_4829882.html",
+  "web_tool_line_ranges": [
+    [
+      5,
+      7
+    ],
+    [
+      20,
+      43
+    ]
+  ]
+}

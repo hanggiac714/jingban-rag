@@ -1,0 +1,96 @@
+{
+  "cards": [
+    {
+      "evidence": [
+        {
+          "original_line": 13,
+          "text": "长期在京工作、学习、居住的外省市户籍居民可在居住地户籍派出所办理首次申领居民身份证。"
+        }
+      ],
+      "source_sha256": "e1599c386d004033941f819498a2901832d36dbb9d8e7a74d3580e3206a8e72e",
+      "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/sfz/blzn/202609/t20260923_4878113.html",
+      "title": "适用范围"
+    },
+    {
+      "evidence": [
+        {
+          "original_line": 17,
+          "text": "年满16周岁公民申请办证，需提供申请人《居民户口簿》以及合法稳定就业、就学、居住的其中一种证明材料。"
+        }
+      ],
+      "source_sha256": "e1599c386d004033941f819498a2901832d36dbb9d8e7a74d3580e3206a8e72e",
+      "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/sfz/blzn/202609/t20260923_4878113.html",
+      "title": "年满16周岁：准备材料"
+    },
+    {
+      "evidence": [
+        {
+          "original_line": 19,
+          "text": "未满16周岁公民申请办证，需监护人陪同申请人前往居住地派出所户籍窗口办理，提供申请人《居民户口簿》（如未登记与监护人亲属关系还需提交出生医学证明等其他证明监护关系的材料）；监护人居民身份证、《居民户口簿》以及合法稳定就业、就学、居住的其中一种证明材料。"
+        }
+      ],
+      "source_sha256": "e1599c386d004033941f819498a2901832d36dbb9d8e7a74d3580e3206a8e72e",
+      "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/sfz/blzn/202609/t20260923_4878113.html",
+      "title": "未满16周岁：准备材料与陪同"
+    },
+    {
+      "evidence": [
+        {
+          "original_line": 22,
+          "text": "申请人前往受理点交验申请材料，并确保提交材料的准确性、真实性，现场签订《首次申领居民身份证“跨省通办”告知承诺书》。经审核符合规定的，现场采集申领人人像、指纹信息。其中，未满16周岁公民自愿申领的，须拍照留存与监护人同框的图像信息。申领人（监护人）核对《居民身份证受理登记表》，确认信息无误后签字。"
+        }
+      ],
+      "source_sha256": "e1599c386d004033941f819498a2901832d36dbb9d8e7a74d3580e3206a8e72e",
+      "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/sfz/blzn/202609/t20260923_4878113.html",
+      "title": "现场流程"
+    },
+    {
+      "evidence": [
+        {
+          "original_line": 26,
+          "text": "经申领人常住户口所在地公安机关审核签发通过后20天领取居民身份证。"
+        }
+      ],
+      "source_sha256": "e1599c386d004033941f819498a2901832d36dbb9d8e7a74d3580e3206a8e72e",
+      "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/sfz/blzn/202609/t20260923_4878113.html",
+      "title": "领取时限：从审核签发通过后起算"
+    },
+    {
+      "evidence": [
+        {
+          "original_line": 30,
+          "text": "本人到派出所领取或寄递到家。"
+        },
+        {
+          "original_line": 32,
+          "text": "未满十六周岁领取居民身份证，由监护人代为领取，需提供《居民身份证领取凭证》及监护人的居民身份证原件。"
+        }
+      ],
+      "source_sha256": "e1599c386d004033941f819498a2901832d36dbb9d8e7a74d3580e3206a8e72e",
+      "source_url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/sfz/blzn/202609/t20260923_4878113.html",
+      "title": "领取与未成年人代领"
+    },
+    {
+      "evidence": [
+        {
+          "original_line": null,
+          "text": "一、自2018年4月1日起，在全市范围内停征“第二代居民身份证费”(收费编码：171006006)中首次申领居民身份证工本费。"
+        }
+      ],
+      "limitation": "只说明首次申领工本费；不把寄递等服务费一并说成免费。",
+      "source_sha256": "90e9ff5e3b723512a8feaaa42a8144d3bd2e34dd476397af076bad66451c00d9",
+      "source_url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/201905/t20190522_61140.html",
+      "title": "首次申领工本费：独立收费依据"
+    }
+  ],
+  "doc_id": "ID002",
+  "not_a_new_document": true,
+  "production_ready": false,
+  "source_type": "existing_extracted_text",
+  "unresolved": [
+    "原始HTML与归档显示",
+    "证明材料可接受的具体样式",
+    "具体派出所地址与当前办公时间",
+    "邮寄费用与端到端拿证日期"
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "access_limitations": [
+    "本轮为官方网页文字提取重点字段核对，非原始HTML、完整页面快照或实际办件验证。",
+    "未进行当前页面动态情形选择、账号登录或个人材料提交。",
+    "既有采集环境的原始HTML与浏览器连接限制尚未解决，本轮没有再次尝试或绕过。"
+  ],
+  "applicable_scope": {
+    "document_type": null,
+    "hukou": null,
+    "operation": null,
+    "region": {
+      "city": "北京市",
+      "district": null
+    }
+  },
+  "checked_on": "2026-10-29",
+  "doc_id": "BJ003",
+  "document_text_sha256": "b8e3041a491c37534fb5c83efc2621abe1144f81b61188089e652a9ed4e61c90",
+  "findings": [
+    {
+      "conclusion": "该指南适用于有效期内地址变更，不能作为已过期证件可直接办理地址变更的依据。",
+      "source_ids": [
+        "CITY"
+      ],
+      "status": "partially_crosschecked",
+      "topic": "有效期范围"
+    },
+    {
+      "conclusion": "本次逐条查看材料部分，列出自有、租住及单位等住所，未取得寄住借住情形的完整变更材料依据；不能借用签注清单。",
+      "source_ids": [
+        "CITY"
+      ],
+      "status": "scope_requires_review",
+      "topic": "住房与材料"
+    },
+    {
+      "conclusion": "列出电子居住证、住所证明和线上渠道不等于实时完整线上操作和上传要求；没有进行登录或实际提交。",
+      "source_ids": [
+        "CITY"
+      ],
+      "status": "unresolved",
+      "topic": "线上材料与流程"
+    },
+    {
+      "conclusion": "变更手续不收取费用与审核通过后八工作日查看分别有原文，不能将其外推为所有服务免费或从申请起总时限。",
+      "source_ids": [
+        "CITY"
+      ],
+      "status": "partially_crosschecked",
+      "topic": "费用与时限"
+    },
+    {
+      "conclusion": "当前专题仍有该事项入口，但专题和指南文字提取均含归档图像标识；目录链接和展示日期都不能单独证明现行有效，未核实实际归档显示。",
+      "source_ids": [
+        "CITY",
+        "HUB"
+      ],
+      "status": "unresolved",
+      "topic": "目录、归档与现行性"
+    }
+  ],
+  "grants_approval": false,
+  "review_state": "needs_review",
+  "sources": [
+    {
+      "snapshot_path": "review/verification/BJ003/evidence/CITY.json",
+      "snapshot_sha256": "a6c197822acc35f8ed731afdef6a307fbc77f0853dcc126e306d273c7edf5bd0",
+      "source_id": "CITY",
+      "title": "居住地址变更指南重点字段重查",
+      "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/blzn/201806/t20180622_1857736.html"
+    },
+    {
+      "snapshot_path": "review/verification/BJ003/evidence/HUB.json",
+      "snapshot_sha256": "4a9890796d08a506c0d0ba7fcb8d83a868ad3c76d0e4a471a75c83b69e35c63f",
+      "source_id": "HUB",
+      "title": "居住证办理专题的事项入口对照",
+      "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/"
+    }
+  ]
+}

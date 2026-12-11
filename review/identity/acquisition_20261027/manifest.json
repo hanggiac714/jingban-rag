@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/201905/t20190522_61140.html",
+    "checked_at": "2026-10-27T01:12:36.041067+08:00",
+    "raw_html_available": false,
+    "production_ready": false,
+    "error_type": "URLError",
+    "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>"
+  },
+  {
+    "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/sfz/blzn/202609/t20260923_4878113.html",
+    "checked_at": "2026-10-27T01:12:36.333144+08:00",
+    "raw_html_available": false,
+    "production_ready": false,
+    "error_type": "URLError",
+    "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>"
+  }
+]

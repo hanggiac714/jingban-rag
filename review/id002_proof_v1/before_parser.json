@@ -1,0 +1,21 @@
+{
+  "blocks": [
+    {
+      "block_id": 0,
+      "kind": "paragraph",
+      "location": {
+        "html_block": 0,
+        "tag": "p"
+      },
+      "text": "扫一扫在手机打开当前页"
+    }
+  ],
+  "character_count": 11,
+  "ocr_performed": false,
+  "parser_version": "preview-v2",
+  "risk_findings": [],
+  "title": "办理居民身份证是否必须到户籍所在地派出所，还是全市任意一家均可？",
+  "warnings": [
+    "网页解析不执行JavaScript，无法据此确认动态材料或归档标识的实际显示状态"
+  ]
+}

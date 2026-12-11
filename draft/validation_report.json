@@ -1,0 +1,16 @@
+{
+  "integrity_checks_passed": true,
+  "errors": [],
+  "document_count": 3,
+  "section_count": 27,
+  "material_rule_count": 14,
+  "evaluation_case_count": 30,
+  "llm_evaluation_run": false,
+  "retrieval_evaluation_run": true,
+  "current_guidance_release_allowed": false,
+  "documents_blocked_from_current_guidance": [
+    "BJ001",
+    "BJ002",
+    "BJ003"
+  ]
+}

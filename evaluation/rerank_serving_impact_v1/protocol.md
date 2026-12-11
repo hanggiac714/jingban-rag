@@ -1,0 +1,7 @@
+# reranker 在字段补取之后的影响核对
+
+固定current_rerank_v3成功保存的43题known_matter候选和分数，不再推理。仅取线上当前limit=6的原始候选，再在同一6条内部按已有rerank分数排序，保持候选数量和集合相同。调用真实LiveRetriever.retrieve，替换编码器与hybrid搜索返回为冻结候选；缺字段时仍对当前Milvus执行真实只读query。补取后执行现有过滤、按字段排序、去重及_source引用构建。
+
+第一组known_fields用题目既有目标章节推导字段，是明确提供正确事项与字段的机制核对，不测模型路由或主题提取。比较最终完整sources及补取次数/行数。第二组empty_fields_control不给字段，保留线上无字段时语义排序，用作排序变化的控制。
+
+不向模型、MySQL或聊天接口发送请求，不加载BGE/reranker，不修改索引/线上代码/配置。不能由本实验断言所有真实用户请求都不需要reranker；仅验证当前已知字段路径的实际后处理机制和当前已见样本的表现。

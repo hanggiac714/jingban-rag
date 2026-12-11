@@ -1,0 +1,160 @@
+{
+  "reviewer": "development_assistant",
+  "independent": false,
+  "scope": "All seven below-one rows plus two perfect rows per domain; not full manual business correctness evaluation",
+  "report_sha256": "0e7028c6f3f1d9459dc3c482895b365e1b859f73fb48d4260575e4615de97ff2",
+  "dataset_sha256": "844f1226c627c783d1a10f8a1b22c52395a59b5f1f342af59f13d4cf6a009396",
+  "items": [
+    {
+      "index": 0,
+      "request_id": "3315cd20-6fe9-4c26-aefb-17c76db2baa7",
+      "kind": "sampled_high_score",
+      "note": "临时证网办联合条件、审核短信与总时限区别、上传材料缺口及10元费用均在来源正文或scope中可定位。",
+      "original_score": 1.0,
+      "score_changed": false,
+      "row_sha256": "0f2d25d66d66065a5b685d5841a1f326455987dbb8d33e8424b87dc58888666a",
+      "response_sha256": "324a15932a34ecec85e21213655db8498c997dcd201a34cac8a0b1c8a864f085"
+    },
+    {
+      "index": 1,
+      "request_id": "403ddf06-df42-4065-8f22-3f736baab443",
+      "kind": "sampled_high_score",
+      "note": "损坏换领40元与费用正文一致，分句保留主要断言。",
+      "original_score": 1.0,
+      "score_changed": false,
+      "row_sha256": "b5ddba3699a8ad729fa07bc79d6ed63164a501e533b879ceca04ec67d0c9ff94",
+      "response_sha256": "08452ce57dead120f224d21c0e57b9012c9e6a839641caf2f58eebc8b3ec066e"
+    },
+    {
+      "index": 3,
+      "request_id": "b5ecc560-8921-46a9-a3cf-d3898ff22cb2",
+      "kind": "judge_logic_ambiguity_and_application_wording",
+      "note": "用户自述15岁足以支持年龄不符；裁判把“年龄或正式证办理状态不符”的析取句解释为同时断言两者不符。该判词有逻辑争议，应用也可明确只说已知不符的年龄，减少歧义。引导语被计为断言也暴露分句口径不一致。",
+      "original_score": 0.75,
+      "score_changed": false,
+      "row_sha256": "85608a956338f37e2e08a1c6175bbe18dd6fb3cc80dd2790db5ba4c368da2328",
+      "response_sha256": "a7f92a4c007cf3b7b7034e3965e4a2577d7ce5185f4143a427221bff4c97bb23"
+    },
+    {
+      "index": 12,
+      "request_id": "a17f0d15-bb01-4ae2-b921-e7138c97f0f6",
+      "kind": "sampled_high_score_with_strict_boundary_note",
+      "note": "属地材料、地址未变免住所证明、费用和审核后8工作日可定位；回答“签注后的”比原文“查看居住证”略具体，保留文本边界提醒，不把满分解释为所有措辞无争议。",
+      "original_score": 1.0,
+      "score_changed": false,
+      "row_sha256": "987a04af464d8878bc20d0486481e19892fd9288e8f0f342c774e0ae74dba421",
+      "response_sha256": "b89e9d6505d1788b960df07c5ac6588db16714f6df3992c541186666b5ee82a0"
+    },
+    {
+      "index": 13,
+      "request_id": "f2d1f997-5016-4f2b-aba1-364c939b700b",
+      "kind": "missing_returned_evidence_for_knowledge_inventory_claim",
+      "note": "返回来源确有费用、流程范围、渠道和条件，但没有线下材料章节；“现有指南明确列出线下材料”无法由这份返回上下文验证。这是回答证据绑定缺口，不等于材料事实已被证明错误。",
+      "original_score": 0.9090909090909091,
+      "score_changed": false,
+      "row_sha256": "aac743ab90dc490d5c61ae72f21ebb0b6bc09e6fc926a3e2a1fca2e700dc51c3",
+      "response_sha256": "81968aa462f3fb537059186d664ebb814c5b14edbbf00c88236add6e6ea58c27"
+    },
+    {
+      "index": 14,
+      "request_id": "578a388d-34d6-4d10-9305-7f4c90136bc8",
+      "kind": "sampled_high_score",
+      "note": "有效期范围、过期不直接套用以及一般渠道费用参考均有来源边界；未确认个人资格。",
+      "original_score": 1.0,
+      "score_changed": false,
+      "row_sha256": "894e8c72f1f9adb50facf1afa73505e4635f899d745d18ef1c240aab20c22b3c",
+      "response_sha256": "d2de7c218a39740292d808ee6020ff433b3c93f8ca6e23ba19697a131efa7d14"
+    },
+    {
+      "index": 15,
+      "request_id": "0ca8353c-8c6c-4739-8a09-f3c46f758012",
+      "kind": "missing_evidence_and_judge_overstrict_advice",
+      "note": "费用有据；线下材料说明缺少对应章节；“流程参考”在这次材料加费用回答中缺少具体对应。裁判因官方核对建议未被原文直接要求而否定整句，属于建议与政策事实混判。原0.25分保留。",
+      "original_score": 0.25,
+      "score_changed": false,
+      "row_sha256": "4752946dd93bac652cde39efa7ad90a511bfa921be851f8836c6c2a16dce6db5",
+      "response_sha256": "394a727eaa5ee9e682f7ba3f5345533383140a75347ce5ff9298d7f5d88b4356"
+    },
+    {
+      "index": 17,
+      "request_id": "7df0129e-38ec-46a4-be64-d648509d7610",
+      "kind": "missing_evidence_and_judge_overstrict_advice",
+      "note": "同类追问仍只返回费用和渠道，无法验证线下材料说明；来源覆盖不足。对核对建议的严判另记为裁判局限，原0.25分不改。",
+      "original_score": 0.25,
+      "score_changed": false,
+      "row_sha256": "fec1d4f2203b28a512caacc13c944dfe2fa386020d574e4a1da973fbbd0c3af8",
+      "response_sha256": "4c3a8b237f0c65a0cd89cf5ffbdcd2b0d979249c14f8c5d7f1fbb7e847cced9a"
+    },
+    {
+      "index": 19,
+      "request_id": "85adfefb-3890-4d05-9d44-5d6b72f305cc",
+      "kind": "missing_evidence_and_judge_overstrict_advice",
+      "note": "线下材料说明缺少返回证据；“未过期不足以确认满足签注时段”可由用户消息及条件支持，裁判仅因附加官方核对建议而判整句不支持，判词过严。低分不能直接解释为等比例业务事实错误。",
+      "original_score": 0.42857142857142855,
+      "score_changed": false,
+      "row_sha256": "9f87caf8fd79c5fe2a67513e3c4b379f660ab0eb4542fcae18c84ace3da1ec2e",
+      "response_sha256": "3715ccc270680bc84fab323161012c0e48a6a5b5c78cacac765f8cbb93419c84"
+    },
+    {
+      "index": 20,
+      "request_id": "c6ab7310-3c25-4ef9-af73-bc7dad1bf73c",
+      "kind": "missing_returned_evidence_for_knowledge_inventory_claim",
+      "note": "共同入口及范围限定有来源支持；关于指南列出的线下材料仍缺少对应返回章节。原分保留，建议补证据绑定而非伪造材料清单。",
+      "original_score": 0.8571428571428571,
+      "score_changed": false,
+      "row_sha256": "eb5bdf80d2eb22ac4ab7f9714a2332031f7901e7164466791f972bd8de7b826f",
+      "response_sha256": "4d11497a2f2206c0baa4a26bfe2328439222c517d4b876167bd4ec5e46fc23c6"
+    },
+    {
+      "index": 24,
+      "request_id": "ce8f4d5e-20f3-4539-a211-eff08406e116",
+      "kind": "sampled_high_score",
+      "note": "成人普通居民首次护照四类条款与来源对应；忠实度不判定其他情形材料或现行性。",
+      "original_score": 1.0,
+      "score_changed": false,
+      "row_sha256": "1a7804ed86b85c68dac033da3711cb5d0bbf1657d6c0022bea303a1e9f175abc",
+      "response_sha256": "0fa275326f6bfad1b8a09700f2fe08cc832065aeb033706a09458568ee890b4b"
+    },
+    {
+      "index": 25,
+      "request_id": "23a1d261-edc8-45e4-aedf-9a4195a65bd9",
+      "kind": "sampled_high_score",
+      "note": "网办条件、两类工作人员措辞差异及上传三项在返回来源可定位；保留非完整清单限定。",
+      "original_score": 1.0,
+      "score_changed": false,
+      "row_sha256": "6a3f3b1b7d0f09baf78c5480e542e8f676f0ba472d6528822d16e03f17fcad29",
+      "response_sha256": "5f341b9356ce6df5b52a8ad22ad307a5fc6660f44d7d2fb167f7a6ad467a5933"
+    },
+    {
+      "index": 34,
+      "request_id": "29c7f590-5d8e-4cfa-af2f-419fa07a6051",
+      "kind": "unsupported_fallback_wording",
+      "note": "照片、申请表、身份证及其他经批准材料条款有据；“具体以现场或系统提示为准”未见于返回来源。可改为明确说明来源未列明具体其他材料，不将其包装为有来源的办理规则。",
+      "original_score": 0.75,
+      "score_changed": false,
+      "row_sha256": "7cd262d1977809e64c3ff53d531a535f3c55867dd242913c4aab529ae966460f",
+      "response_sha256": "5a5fdf33903d5b27dc7a0415d57181fa57dfc7b475302092a93f7daacea3c8b2"
+    },
+    {
+      "index": 36,
+      "request_id": "80343915-0af2-4ed8-8e08-289d38de1b0d",
+      "kind": "sampled_high_score",
+      "note": "港澳本证60元与西城办公信息均对应来源，明确不确认窗口受理。",
+      "original_score": 1.0,
+      "score_changed": false,
+      "row_sha256": "719bd4108e30f217ef7083bbbee3155db038948f602118e13685755b94fb1bbd",
+      "response_sha256": "88f527fa9ac67aebd6f11b2781db336cf9b3d6eded146654a5c7892cd49aef5b"
+    },
+    {
+      "index": 37,
+      "request_id": "1d103bf9-9135-41f9-ad29-6a9cee995922",
+      "kind": "sampled_high_score",
+      "note": "港澳本证60元与海淀办公信息均对应来源，分句未发现核心事实遗漏。",
+      "original_score": 1.0,
+      "score_changed": false,
+      "row_sha256": "1c454177831e3081bc2e33c06cc9f4cc7c27b063b883dbfd08d2c79337f012a7",
+      "response_sha256": "ddc13271b9bf0ad42afc1827399f8256258c056fc7e7062e874b221850340ce2"
+    }
+  ],
+  "original_judge_scores_preserved": true
+}

@@ -1,0 +1,166 @@
+{
+  "checked_on": "2026-10-29",
+  "production_ready": false,
+  "sources": [
+    {
+      "source_id": "BJNETCOND",
+      "text": "（1）证件有效期不足6个月\n（2）证件损毁\n（3）证件遗失、被盗\n（4）普通护照签证页用完\n有效期内的证件才可以“全程网办”，证件过期和首次办理都不适用“全程网办”。\n1.试点城市16周岁以上户籍居民（国家工作人员和现役军人仍需窗口申办）。\n2.曾申领过上述证件。\n3.证件仍在有效期内且之前办证时留存过本人指纹。\n重点提示：年满16周岁才可以办理！\n1.通过网上提交申请时，本人需在我国境内。",
+      "evidence_lines": [
+        117,
+        119,
+        121,
+        123,
+        127,
+        144,
+        146,
+        148,
+        150,
+        154
+      ],
+      "snapshot_path": "review/outbound_online_v2/BEIJING.txt",
+      "snapshot_sha256": "96af856240159ce6d77ae14a9368edff699faa75c2f779340c641151723452a7",
+      "section_kind": "eligibility",
+      "title": "出入境证件换补发网办：eligibility",
+      "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202606/t20260603_4684029.html",
+      "page_date": "2026-06-03",
+      "publisher": "首都之窗（北京朝阳）",
+      "checked_on": "2026-10-29",
+      "acquisition_method": "web_tool_line_excerpt",
+      "role": "supplementary_reference",
+      "raw_html_available": false,
+      "complete_page_snapshot": false,
+      "archive_status": "unverified",
+      "effective_status": "unverified",
+      "production_ready": false,
+      "scope": "仅开发模式护照/港澳本证换补发网办参考；不确认个人资格、不作完整材料/全程时限。流程与上传仅京籍、明确年满16周岁普通居民；有效期、指纹、具体事由和境内位置仍须核验。",
+      "supports_docs": [
+        "PP002",
+        "PP003",
+        "HM002",
+        "HM003"
+      ]
+    },
+    {
+      "source_id": "BJNETUPLOAD",
+      "text": "3.录入个人资料信息，上传符合标准的制证照片、手写签名照片以及本人居民身份证正反面照片，完成提交后等待审核（证件照片拍照攻略请戳：https://mp.weixin.qq.com/s/AnuZJYRtKsXmH-QfecQo1w）。",
+      "evidence_lines": [
+        135
+      ],
+      "snapshot_path": "review/outbound_online_v2/BEIJING.txt",
+      "snapshot_sha256": "96af856240159ce6d77ae14a9368edff699faa75c2f779340c641151723452a7",
+      "section_kind": "materials",
+      "title": "出入境证件换补发网办：materials",
+      "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202606/t20260603_4684029.html",
+      "page_date": "2026-06-03",
+      "publisher": "首都之窗（北京朝阳）",
+      "checked_on": "2026-10-29",
+      "acquisition_method": "web_tool_line_excerpt",
+      "role": "supplementary_reference",
+      "raw_html_available": false,
+      "complete_page_snapshot": false,
+      "archive_status": "unverified",
+      "effective_status": "unverified",
+      "production_ready": false,
+      "scope": "仅开发模式护照/港澳本证换补发网办参考；不确认个人资格、不作完整材料/全程时限。流程与上传仅京籍、明确年满16周岁普通居民；有效期、指纹、具体事由和境内位置仍须核验。",
+      "supports_docs": [
+        "PP002",
+        "PP003",
+        "HM002",
+        "HM003"
+      ]
+    },
+    {
+      "source_id": "BJNETFLOW",
+      "text": "1.登录国家移民管理局政务服务平台（官方网站、“移民局12367”APP、微信和支付宝小程序）。\n2.进入“证件换补发网上申请”功能。\n3.录入个人资料信息，上传符合标准的制证照片、手写签名照片以及本人居民身份证正反面照片，完成提交后等待审核（证件照片拍照攻略请戳：https://mp.weixin.qq.com/s/AnuZJYRtKsXmH-QfecQo1w）。\n4.审核发现信息资料需要完善的，按系统提示修改个人信息资料。\n5.审核完成后，按短信通知和系统提示，在线缴纳证件工本费。\n6.缴费完成后，3个工作日内完成制证并邮寄至申请人指定地点（邮费到付）。对申办时选择线下领取的，可以到户籍地所在区公安出入境接待大厅领取证件。",
+      "evidence_lines": [
+        131,
+        133,
+        135,
+        137,
+        138,
+        140
+      ],
+      "snapshot_path": "review/outbound_delivery_review_v1/evidence/BEIJING2026.txt",
+      "snapshot_sha256": "7fab7e4cdb0d0ee28896cf09cc248051b0eea053cfc806b02c2476c4e39d1fa1",
+      "section_kind": "procedure",
+      "title": "出入境证件换补发网办：步骤与限定领取参考",
+      "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202606/t20260603_4684029.html",
+      "page_date": "2026-06-03",
+      "publisher": "首都之窗（北京朝阳）",
+      "checked_on": "2026-10-30",
+      "acquisition_method": "web_tool_page_lines",
+      "role": "supplementary_reference",
+      "raw_html_available": false,
+      "complete_page_snapshot": true,
+      "archive_status": "unverified",
+      "effective_status": "unverified",
+      "production_ready": false,
+      "scope": "仅开发模式京籍、明确年满16周岁普通居民护照/港澳本证换补发的步骤与领取参考，不确认个人资格。线下领取限申办时选择该方式、到户籍地所在区大厅；不承诺任意区领取或提交后可更改方式。缴费后制证环节天数不代表提交至领证或快递送达总时限。页面含已归档图片标记，现行适用性、有效期、指纹、具体事由和境内位置仍须核验。",
+      "supports_docs": [
+        "PP002",
+        "PP003",
+        "HM002",
+        "HM003"
+      ]
+    },
+    {
+      "source_id": "BJNETNOTE",
+      "text": "3.您在网上申请换发补发的往来港澳通行证、往来台湾通行证不含有效签注，如需前往港澳台地区，请提前规划办理相应签注。\n4.您在网上成功提交换发补发申请后，现持相应出入境证件将自动作废失效且无法恢复。",
+      "evidence_lines": [
+        158,
+        160
+      ],
+      "snapshot_path": "review/outbound_online_v2/BEIJING.txt",
+      "snapshot_sha256": "96af856240159ce6d77ae14a9368edff699faa75c2f779340c641151723452a7",
+      "section_kind": "notes",
+      "title": "出入境证件换补发网办：notes",
+      "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202606/t20260603_4684029.html",
+      "page_date": "2026-06-03",
+      "publisher": "首都之窗（北京朝阳）",
+      "checked_on": "2026-10-29",
+      "acquisition_method": "web_tool_line_excerpt",
+      "role": "supplementary_reference",
+      "raw_html_available": false,
+      "complete_page_snapshot": false,
+      "archive_status": "unverified",
+      "effective_status": "unverified",
+      "production_ready": false,
+      "scope": "仅开发模式护照/港澳本证换补发网办参考；不确认个人资格、不作完整材料/全程时限。流程与上传仅京籍、明确年满16周岁普通居民；有效期、指纹、具体事由和境内位置仍须核验。",
+      "supports_docs": [
+        "PP002",
+        "PP003",
+        "HM002",
+        "HM003"
+      ]
+    },
+    {
+      "source_id": "NIANET2025",
+      "text": "七、扩大内地居民换发补发出入境证件“全程网办”试点城市范围。自2025年11月20日起，将现有的20个试点城市增加至50个，试点城市16周岁以上户籍居民（登记备案的国家工作人员和现役军人除外），可以通过国家移民管理局政务服务平台网上申请换发补发普通护照、往来港澳通行证、往来台湾通行证，可不必前往出入境窗口办理，为中国公民办理出入境证件提供更大便利。30个新增试点城市名单如下：河北石家庄，山西太原，内蒙古呼和浩特，辽宁大连，吉林长春，江苏无锡、徐州、常州、苏州，浙江湖州、嘉兴、绍兴、金华，江西南昌，山东烟台、潍坊，湖北武汉，湖南长沙，广东佛山、惠州、东莞、中山、江门、肇庆，广西南宁、桂林，海南海口，贵州贵阳，甘肃兰州，宁夏银川。",
+      "evidence_lines": [
+        46
+      ],
+      "snapshot_path": "review/outbound_online_v2/NIA.txt",
+      "snapshot_sha256": "f2f1b71b8b44e6dee8f6a4f209b0318ab1dcba51065acfac9e09744244cc7e38",
+      "section_kind": "eligibility",
+      "title": "出入境证件换补发网办：eligibility",
+      "url": "https://www.nia.gov.cn/n897453/c1751080/content.html",
+      "page_date": "2025-11-03",
+      "publisher": "国家移民管理局",
+      "checked_on": "2026-10-29",
+      "acquisition_method": "web_tool_line_excerpt",
+      "role": "supplementary_reference",
+      "raw_html_available": false,
+      "complete_page_snapshot": false,
+      "archive_status": "unverified",
+      "effective_status": "unverified",
+      "production_ready": false,
+      "scope": "仅开发模式护照/港澳本证换补发网办参考；不确认个人资格、不作完整材料/全程时限。流程与上传仅京籍、明确年满16周岁普通居民；有效期、指纹、具体事由和境内位置仍须核验。",
+      "supports_docs": [
+        "PP002",
+        "PP003",
+        "HM002",
+        "HM003"
+      ]
+    }
+  ]
+}

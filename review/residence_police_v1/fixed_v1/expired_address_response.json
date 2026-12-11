@@ -1,0 +1,220 @@
+{
+  "http_status": 200,
+  "response": {
+    "answer": "根据目前收录的待核验指南：\n- 收录的地址变更指南适用于居住证在有效期内的情形。你已说明居住证过期，需先核对到期后的办理路径，不能直接套用这份材料清单、流程或办理时限。下文若有费用或渠道，仅是有效证地址变更指南的一般参考，不能据此确定你过期后的实际办理事项、费用或受理资格。 [1]\n- 有效证地址变更指南的一般参考：网上办理渠道为“北京市居住证”微信公众号或“京通”小程序，可申请电子居住证。 [2]",
+    "status": "needs_review",
+    "sources": [
+      {
+        "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/blzn/201806/t20180622_1857736.html",
+        "text": "居住证在有效期内，持有人在本市的居住地址发生变化。",
+        "title": "居住地址变更",
+        "doc_id": "BJ003",
+        "heading": "办理条件：",
+        "page_date": "2025-11-04",
+        "source_id": "SCOPE_BJ003:eligibility",
+        "section_id": "BJ003:eligibility",
+        "version_id": "extracted-d74b8a3d0d08c4e0",
+        "review_state": "draft",
+        "section_kind": "eligibility",
+        "snapshot_path": "evidence/BJ003.txt",
+        "evidence_lines": [
+          15
+        ],
+        "citation_number": 1
+      },
+      {
+        "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/blzn/201806/t20180622_1857736.html",
+        "text": "1.通过“北京市居住证”微信公众号、“京通”小程序申请电子居住证。\n2.针对日常不使用智能手机，或不方便申领电子证照人员，我市居住证办理窗口将继续受理证卡申领手续。",
+        "title": "居住地址变更",
+        "doc_id": "BJ003",
+        "heading": "去哪儿办理？",
+        "page_date": "2025-11-04",
+        "source_id": "S1",
+        "section_id": "BJ003:channels",
+        "version_id": "extracted-d74b8a3d0d08c4e0",
+        "review_state": "draft",
+        "section_kind": "channels",
+        "snapshot_path": "evidence/BJ003.txt",
+        "evidence_lines": [
+          48,
+          50
+        ],
+        "citation_number": 2
+      }
+    ],
+    "timings": {
+      "total_seconds": 3.903057061999789,
+      "retrieval_seconds": 0.5026695670003392,
+      "generation_seconds": 1.4665353939999477,
+      "understanding_seconds": 1.632078473000547
+    },
+    "turn_id": "6d7b2260-aecd-4b7c-ad5a-a6c1c9725d92",
+    "data_mode": "draft",
+    "telemetry": {
+      "scope": "dialogue_before_commit",
+      "events": [
+        {
+          "task": "extraction",
+          "model": "qwen-plus",
+          "stage": "model",
+          "repair": false,
+          "outcome": "ok",
+          "seconds": 1.6312251790004666,
+          "total_tokens": 1820,
+          "prompt_tokens": 1762,
+          "usage_available": true,
+          "completion_tokens": 58
+        },
+        {
+          "count": 1,
+          "kinds": [
+            "eligibility"
+          ],
+          "stage": "direct_fetch",
+          "doc_id": "BJ003",
+          "outcome": "ok",
+          "seconds": 0.30158019499958755
+        },
+        {
+          "kinds": [
+            "eligibility"
+          ],
+          "stage": "retrieval",
+          "doc_id": "BJ003",
+          "policy": "direct_fields",
+          "outcome": "ok",
+          "seconds": 0.30163015800008
+        },
+        {
+          "count": 1,
+          "kinds": [
+            "channels"
+          ],
+          "stage": "direct_fetch",
+          "doc_id": "BJ003",
+          "outcome": "ok",
+          "seconds": 0.19689446199936356
+        },
+        {
+          "kinds": [
+            "channels"
+          ],
+          "stage": "retrieval",
+          "doc_id": "BJ003",
+          "policy": "direct_fields",
+          "outcome": "ok",
+          "seconds": 0.1969417620002787
+        },
+        {
+          "stage": "registry_read",
+          "outcome": "ok",
+          "seconds": 0.3055886769998324,
+          "registry": "identity"
+        },
+        {
+          "task": "generation",
+          "model": "qwen-plus",
+          "stage": "model",
+          "repair": false,
+          "outcome": "ok",
+          "seconds": 1.466381870999612,
+          "total_tokens": 1214,
+          "prompt_tokens": 1166,
+          "usage_available": true,
+          "completion_tokens": 48
+        },
+        {
+          "stage": "decision",
+          "status": "needs_review",
+          "outcome": "ok",
+          "seconds": 0.0,
+          "clarification_field": null
+        },
+        {
+          "stage": "dialogue",
+          "outcome": "ok",
+          "seconds": 3.903081729000405
+        }
+      ],
+      "request_id": "6d7b2260-aecd-4b7c-ad5a-a6c1c9725d92",
+      "model_calls": 2,
+      "repair_calls": 0,
+      "stage_seconds": {
+        "model": 3.0976070500000787,
+        "decision": 0.0,
+        "dialogue": 3.903081729000405,
+        "retrieval": 0.49857192000035866,
+        "direct_fetch": 0.4984746569989511,
+        "registry_read": 0.3055886769998324
+      },
+      "dropped_events": 0,
+      "schema_version": 1,
+      "started_at_utc": "2026-10-30T09:13:19.727966+00:00",
+      "counts_complete": true,
+      "paths_attempted": [
+        "direct_fields"
+      ],
+      "observed_seconds": 3.9031663200003095,
+      "known_token_totals": {
+        "total_tokens": 3034,
+        "prompt_tokens": 2928,
+        "completion_tokens": 106
+      },
+      "model_calls_by_task": {
+        "extraction": 1,
+        "generation": 1
+      },
+      "usage_missing_calls": 0,
+      "token_totals_complete": true,
+      "usage_incomplete_calls": 0,
+      "stage_seconds_are_additive": false
+    },
+    "request_id": "6d7b2260-aecd-4b7c-ad5a-a6c1c9725d92",
+    "session_id": "1843f040-0a06-51cd-9a39-a76d455bb4b6",
+    "topic_results": {
+      "channels": {
+        "status": "answer",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      "procedure": {
+        "status": "needs_review",
+        "source_ids": [
+          "SCOPE_BJ003:eligibility"
+        ]
+      }
+    },
+    "evidence_items": [
+      {
+        "text": "收录的地址变更指南适用于居住证在有效期内的情形。你已说明居住证过期，需先核对到期后的办理路径，不能直接套用这份材料清单、流程或办理时限。下文若有费用或渠道，仅是有效证地址变更指南的一般参考，不能据此确定你过期后的实际办理事项、费用或受理资格。",
+        "evidence": [
+          {
+            "quote": "居住证在有效期内，持有人在本市的居住地址发生变化。",
+            "source_id": "SCOPE_BJ003:eligibility"
+          }
+        ]
+      },
+      {
+        "text": "有效证地址变更指南的一般参考：网上办理渠道为“北京市居住证”微信公众号或“京通”小程序，可申请电子居住证。",
+        "evidence": [
+          {
+            "quote": "1.通过“北京市居住证”微信公众号、“京通”小程序申请电子居住证。",
+            "source_id": "S1",
+            "passage_id": "P1"
+          }
+        ]
+      }
+    ],
+    "retrieval_policy": "direct_fields",
+    "unresolved_topics": [
+      "procedure"
+    ],
+    "confirmed_conditions": {
+      "city": "北京市",
+      "matter": "address_change",
+      "channel": "online",
+      "permit_valid": false
+    }
+  }
+}

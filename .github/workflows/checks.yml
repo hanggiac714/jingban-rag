@@ -1,0 +1,26 @@
+name: Offline checks
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements/showcase.txt
+      - name: Install minimal dependencies
+        run: python -m pip install -r requirements/showcase.txt
+      - name: Check dependencies
+        run: python -m pip check
+      - name: Check repository contents
+        run: python deployment/repository_check.py
+      - name: Run offline tests without provider credentials
+        run: python deployment/showcase_tests.py

@@ -1,0 +1,63 @@
+[
+  {
+    "source_id": "BJHMHD_OFFICE",
+    "district": "海淀区",
+    "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110108000000/7e73038b-d6c4-413b-9a2a-8ef86dacd97a.html?locationCode=110108000000&serverType=1001",
+    "snapshot_path": "review/hk_locations/evidence/BJHMHD_OFFICE.txt",
+    "expected_lines": 156,
+    "evidence_lines": [
+      99,
+      100
+    ],
+    "layout": "table",
+    "official_matter_code": "11110000000028935M3000163105004A1"
+  },
+  {
+    "source_id": "BJHMCY_OFFICE",
+    "district": "朝阳区",
+    "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110105000000/9afb92f3-dd8f-4e92-a68d-fe79d0351fae.html?locationCode=110105000000&serverType=1001",
+    "snapshot_path": "review/hk_locations/evidence/BJHMCY_OFFICE.txt",
+    "expected_lines": 156,
+    "evidence_lines": [
+      99,
+      100
+    ],
+    "layout": "table",
+    "official_matter_code": "11110000000028943G3000163105004A1"
+  },
+  {
+    "source_id": "BJHMTZ_OFFICE",
+    "district": "通州区",
+    "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110112000000/3e1ee740-2226-4aad-b523-07ff42b992bf.html?locationCode=110112000000&serverType=1001",
+    "snapshot_path": "review/hk_locations/evidence/BJHMTZ_OFFICE.txt",
+    "expected_lines": 156,
+    "evidence_lines": [
+      99,
+      100
+    ],
+    "layout": "table",
+    "official_matter_code": "11110000000029022F3000163105004A1"
+  },
+  {
+    "source_id":"BJHMXC_OFFICE",
+    "district":"西城区",
+    "url":"https://banshi.beijing.gov.cn/pubtask/task/1/110102000000/d43b6c14-4ad9-4ca7-b2c3-236109624710.html?locationCode=110102000000",
+    "snapshot_path":"review/hk_locations/evidence/BJHMXC_OFFICE.txt",
+    "expected_lines":156,
+    "evidence_lines":[99,100],
+    "layout":"table",
+    "official_matter_code":"1111000000002890033000163105004A1",
+    "checked_on":"2026-10-28"
+  },
+  {
+    "source_id":"BJHMFT_OFFICE",
+    "district":"丰台区",
+    "url":"https://banshi.beijing.gov.cn/pubtask/task/1/110106000000/8ea93e50-8b71-4f82-ace3-de59e34e5c2d.html?locationCode=110106000000&serverType=1003",
+    "snapshot_path":"review/hk_locations/evidence/BJHMFT_OFFICE.txt",
+    "expected_lines":156,
+    "evidence_lines":[99,100],
+    "layout":"table",
+    "official_matter_code":"11110000000028951B3000163105004A1",
+    "checked_on":"2026-10-28"
+  }
+]

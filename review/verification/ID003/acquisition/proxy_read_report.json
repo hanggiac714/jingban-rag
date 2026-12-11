@@ -1,0 +1,18 @@
+[
+  {
+    "name": "guide",
+    "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/sfz/blzn/201806/t20180622_1857526.html",
+    "tls_verification": true,
+    "uses_existing_proxy_configuration": true,
+    "status": 403,
+    "content_type": ""
+  },
+  {
+    "name": "daxing",
+    "url": "https://banshi.beijing.gov.cn/pubtask/task/1/110115000000/997e82c1-a8dd-4451-935b-a0675b72515f.html?locationCode=110115000000",
+    "tls_verification": true,
+    "uses_existing_proxy_configuration": true,
+    "status": 403,
+    "content_type": ""
+  }
+]

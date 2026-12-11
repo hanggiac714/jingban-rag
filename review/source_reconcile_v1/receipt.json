@@ -1,0 +1,17 @@
+{
+  "checked_on": "2026-10-30",
+  "same_url": true,
+  "excerpt_payload_exactly_equals_existing": true,
+  "existing_source_id": "RCONLINE2026",
+  "duplicate_pending_id": "RESAPP2026",
+  "duplicate_candidate_id": "f22d2ed1d74783ab2687f9b00dca39fe111d04563ea0c75c35f0aa023a78bb84",
+  "duplicate_candidate_release_allowed": false,
+  "new_independent_sources": 0,
+  "new_runtime_flow_implementations": 0,
+  "existing_flow_component_readout": true,
+  "full_chat_or_api_tested": false,
+  "model_called": false,
+  "root_runtime_code_changed": false,
+  "active_pointer_sha256": "573e0a33c5c6f06c8506f89a2cae84a0618de236ba9dc62b37a545cf84bf835b",
+  "active_pointer_unchanged": true
+}

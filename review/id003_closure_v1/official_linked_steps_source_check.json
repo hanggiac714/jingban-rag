@@ -1,0 +1,10 @@
+{
+  "matches": [],
+  "matched_records": 0,
+  "checked_documents": 17,
+  "checked_references": 51,
+  "source_url_checked": true,
+  "official_sites_fetched": false,
+  "active_pointer_sha256": "573e0a33c5c6f06c8506f89a2cae84a0618de236ba9dc62b37a545cf84bf835b",
+  "limitations": "仅核查当前活动指南与限定注册表，不扫描历史候选。相同URL不表示正文相同；相同留存文本不等于原始HTML。核查不确认政策现行性，也不自动复用或发布候选。"
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/",
+    "is_index": true,
+    "checked_at": "2026-10-26T15:53:18.579060+08:00",
+    "effective_status": "unverified",
+    "production_ready": false,
+    "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>"
+  },
+  {
+    "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/sfz/",
+    "is_index": true,
+    "checked_at": "2026-10-26T15:53:19.776556+08:00",
+    "effective_status": "unverified",
+    "production_ready": false,
+    "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>"
+  }
+]

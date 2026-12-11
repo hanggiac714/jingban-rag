@@ -1,0 +1,41 @@
+{
+  "sources": [
+    {
+      "source_id": "BJ001",
+      "url": "https://www.beijing.gov.cn/fuwu/bmfw/bmzt/jzz/blzn/201806/t20180622_1857738.html",
+      "attempted_at": "2026-10-30T00:41:18.290323+00:00",
+      "method": "windows_system_curl_default_certificate_verification",
+      "tls_verification": true,
+      "exit_code": 35,
+      "http_status": "000",
+      "content_type": "",
+      "success": false,
+      "error": "curl: (35) schannel: failed to receive handshake, SSL/TLS connection failed\n"
+    },
+    {
+      "source_id": "RESRULE2016",
+      "url": "https://gaj.beijing.gov.cn/wsgs/2024zcwj/xzgfxwj/202407/t20240701_3734654.html",
+      "attempted_at": "2026-10-30T00:41:18.470023+00:00",
+      "method": "windows_system_curl_default_certificate_verification",
+      "tls_verification": true,
+      "exit_code": 35,
+      "http_status": "000",
+      "content_type": "",
+      "success": false,
+      "error": "curl: (35) schannel: failed to receive handshake, SSL/TLS connection failed\n"
+    },
+    {
+      "source_id": "JINGTONG2026",
+      "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202608/t20260820_4829882.html",
+      "attempted_at": "2026-10-30T00:41:18.786006+00:00",
+      "method": "windows_system_curl_default_certificate_verification",
+      "tls_verification": true,
+      "exit_code": 35,
+      "http_status": "000",
+      "content_type": "",
+      "success": false,
+      "error": "curl: (35) schannel: failed to receive handshake, SSL/TLS connection failed\n"
+    }
+  ],
+  "production_ready": false
+}
