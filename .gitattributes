@@ -1,0 +1,3 @@
+# Evidence snapshots and frozen reports use byte-level SHA-256 bindings.
+# Preserve original bytes across Windows/Linux; do not normalize line endings.
+* -text
